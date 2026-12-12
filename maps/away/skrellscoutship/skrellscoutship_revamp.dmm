@@ -1,0 +1,16539 @@
+//MAP CONVERTED BY dmm2tgm.py THIS HEADER COMMENT PREVENTS RECONVERSION, DO NOT REMOVE
+"aa" = (
+/obj/machinery/light/tau{
+	dir = 8
+	},
+/obj/machinery/atmospherics/pipe/simple/hidden/supply,
+/obj/structure/table/rack/dark,
+/obj/item/grenade/chem_grenade/teargas,
+/obj/item/grenade/chem_grenade/teargas,
+/obj/item/grenade/chem_grenade/teargas,
+/obj/item/grenade/chem_grenade/teargas,
+/obj/item/grenade/chem_grenade/incendiary,
+/obj/item/grenade/chem_grenade/incendiary,
+/obj/item/grenade/chem_grenade/incendiary,
+/obj/item/grenade/chem_grenade/incendiary,
+/turf/simulated/floor/tiled/tau/green,
+/area/ship/tauscoutship/command/armory)
+"ab" = (
+/obj/machinery/portable_atmospherics/canister/air,
+/obj/machinery/alarm/tau{
+	pixel_y = 22
+	},
+/turf/simulated/floor/tiled/tau/orange,
+/area/ship/tauscoutship/maintenance/atmos)
+"ac" = (
+/turf/simulated/floor/tiled/tau/orange,
+/area/ship/tauscoutship/maintenance/atmos)
+"ad" = (
+/obj/structure/window/reinforced{
+	dir = 4
+	},
+/obj/machinery/portable_atmospherics/canister/empty,
+/turf/simulated/floor/tiled/tau/orange,
+/area/ship/tauscoutship/maintenance/atmos)
+"ag" = (
+/obj/machinery/atmospherics/pipe/manifold/visible/cyan{
+	dir = 4
+	},
+/turf/simulated/floor/tiled/tau/orange,
+/area/ship/tauscoutship/maintenance/atmos)
+"ah" = (
+/obj/machinery/atmospherics/portables_connector,
+/obj/machinery/portable_atmospherics/canister/empty,
+/turf/simulated/floor/tiled/tau/orange,
+/area/ship/tauscoutship/maintenance/atmos)
+"aj" = (
+/obj/machinery/door/window/brigdoor/northleft{
+	dir = 2
+	},
+/turf/simulated/floor/tiled/tau/orange,
+/area/ship/tauscoutship/maintenance/atmos)
+"ak" = (
+/obj/structure/window/reinforced,
+/obj/structure/window/reinforced,
+/obj/structure/window/reinforced{
+	dir = 4
+	},
+/obj/machinery/portable_atmospherics/canister/empty,
+/turf/simulated/floor/tiled/tau/orange,
+/area/ship/tauscoutship/maintenance/atmos)
+"al" = (
+/obj/machinery/atmospherics/pipe/simple/visible/cyan{
+	dir = 5
+	},
+/turf/simulated/floor/tiled/tau/orange,
+/area/ship/tauscoutship/maintenance/atmos)
+"am" = (
+/obj/machinery/atmospherics/binary/pump/on,
+/turf/simulated/floor/tiled/tau/orange,
+/area/ship/tauscoutship/maintenance/atmos)
+"an" = (
+/obj/machinery/atmospherics/binary/pump,
+/turf/simulated/floor/tiled/tau/orange,
+/area/ship/tauscoutship/maintenance/atmos)
+"ao" = (
+/obj/machinery/atmospherics/binary/pump{
+	dir = 1
+	},
+/turf/simulated/floor/tiled/tau/orange,
+/area/ship/tauscoutship/maintenance/atmos)
+"ar" = (
+/obj/machinery/atmospherics/pipe/simple/visible/red{
+	dir = 9
+	},
+/turf/simulated/floor/tiled/tau/orange,
+/area/ship/tauscoutship/maintenance/atmos)
+"at" = (
+/obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
+	dir = 10
+	},
+/obj/machinery/atmospherics/pipe/simple/hidden/supply{
+	dir = 10
+	},
+/obj/structure/cable{
+	d1 = 2;
+	d2 = 8;
+	icon_state = "2-8"
+	},
+/turf/simulated/floor/tiled/tau/orange,
+/area/ship/tauscoutship/maintenance/atmos)
+"au" = (
+/obj/machinery/atmospherics/unary/vent_pump/on,
+/turf/simulated/floor/tiled/tau/orange,
+/area/ship/tauscoutship/maintenance/atmos)
+"av" = (
+/obj/machinery/atmospherics/pipe/simple/hidden/universal,
+/turf/simulated/floor/tiled/tau/orange,
+/area/ship/tauscoutship/maintenance/atmos)
+"aw" = (
+/obj/machinery/atmospherics/unary/vent_scrubber/on,
+/turf/simulated/floor/tiled/tau/orange,
+/area/ship/tauscoutship/maintenance/atmos)
+"ay" = (
+/obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
+	dir = 4
+	},
+/obj/machinery/atmospherics/pipe/simple/hidden/supply{
+	dir = 4
+	},
+/turf/simulated/floor/tiled/tau/orange,
+/area/ship/tauscoutship/maintenance/atmos)
+"az" = (
+/obj/machinery/atmospherics/pipe/simple/hidden/supply{
+	dir = 4
+	},
+/obj/machinery/atmospherics/pipe/manifold/hidden/scrubbers,
+/turf/simulated/floor/tiled/tau/orange,
+/area/ship/tauscoutship/maintenance/atmos)
+"aA" = (
+/obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
+	dir = 4
+	},
+/obj/machinery/atmospherics/pipe/manifold/hidden/supply,
+/turf/simulated/floor/tiled/tau/orange,
+/area/ship/tauscoutship/maintenance/atmos)
+"aB" = (
+/obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
+	dir = 4
+	},
+/obj/machinery/atmospherics/pipe/simple/hidden/supply{
+	dir = 9
+	},
+/obj/machinery/portable_atmospherics/powered/scrubber,
+/turf/simulated/floor/tiled/tau/orange,
+/area/ship/tauscoutship/maintenance/atmos)
+"aC" = (
+/obj/machinery/portable_atmospherics/powered/scrubber,
+/obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
+	dir = 4
+	},
+/turf/simulated/floor/tiled/tau/orange,
+/area/ship/tauscoutship/maintenance/atmos)
+"aD" = (
+/obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
+	dir = 4
+	},
+/obj/machinery/portable_atmospherics/powered/pump/filled,
+/turf/simulated/floor/tiled/tau/orange,
+/area/ship/tauscoutship/maintenance/atmos)
+"aE" = (
+/obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
+	dir = 9
+	},
+/obj/machinery/portable_atmospherics/powered/pump/filled,
+/turf/simulated/floor/tiled/tau/orange,
+/area/ship/tauscoutship/maintenance/atmos)
+"aF" = (
+/obj/machinery/pipedispenser,
+/turf/simulated/floor/tiled/tau/orange,
+/area/ship/tauscoutship/maintenance/atmos)
+"aI" = (
+/obj/machinery/light/tau{
+	dir = 8
+	},
+/obj/structure/bed/chair/shuttle/blue{
+	dir = 1
+	},
+/mob/living/bot/medbot{
+	mob_size = 40;
+	name = "Anchored Medibot"
+	},
+/turf/simulated/floor/shuttle/black,
+/area/ship/tauscoutshuttle2)
+"aM" = (
+/obj/machinery/atmospherics/unary/vent_pump/on,
+/obj/structure/table/rack/dark,
+/obj/machinery/recharger/wallcharger{
+	pixel_x = -26
+	},
+/turf/simulated/floor/shuttle/black,
+/area/ship/tauscoutshuttle)
+"aO" = (
+/obj/machinery/atmospherics/unary/vent_scrubber/on,
+/obj/structure/table/rack/dark,
+/obj/machinery/recharger/wallcharger{
+	pixel_x = 26
+	},
+/turf/simulated/floor/shuttle/black,
+/area/ship/tauscoutshuttle)
+"aR" = (
+/obj/machinery/atmospherics/pipe/simple/hidden/supply,
+/obj/paint/sun,
+/obj/machinery/atmospherics/pipe/simple/hidden/scrubbers,
+/turf/simulated/wall/ocp_wall,
+/area/ship/tauscoutshuttle)
+"aS" = (
+/obj/paint/sun,
+/obj/machinery/atmospherics/pipe/simple/hidden/black,
+/turf/simulated/wall/ocp_wall,
+/area/ship/tauscoutshuttle2)
+"aT" = (
+/turf/simulated/floor/shuttle/black,
+/area/ship/tauscoutshuttle)
+"aU" = (
+/obj/machinery/atmospherics/pipe/simple/hidden/scrubbers,
+/obj/structure/table/rack/dark,
+/turf/simulated/floor/shuttle/black,
+/area/ship/tauscoutshuttle)
+"aV" = (
+/obj/machinery/atmospherics/unary/vent_pump/high_volume/shuttle{
+	id_tag = "xil_shuttle_pump_out_internal"
+	},
+/obj/structure/cable/yellow{
+	d1 = 1;
+	d2 = 2;
+	icon_state = "1-2"
+	},
+/turf/simulated/floor/shuttle/black,
+/area/ship/tauscoutshuttle2)
+"aX" = (
+/obj/machinery/light/tau{
+	dir = 8
+	},
+/obj/machinery/atmospherics/pipe/simple/hidden/universal{
+	dir = 4
+	},
+/obj/structure/cable/yellow{
+	d1 = 4;
+	d2 = 8;
+	icon_state = "4-8"
+	},
+/turf/simulated/floor/shuttle/black,
+/area/ship/tauscoutshuttle)
+"aY" = (
+/obj/machinery/atmospherics/pipe/simple/hidden/supply{
+	dir = 5
+	},
+/turf/simulated/floor/shuttle/black,
+/area/ship/tauscoutshuttle)
+"aZ" = (
+/obj/machinery/atmospherics/pipe/simple/hidden/supply{
+	dir = 4
+	},
+/obj/structure/cable/cyan{
+	d1 = 1;
+	d2 = 2;
+	icon_state = "1-2"
+	},
+/turf/simulated/floor/shuttle/black,
+/area/ship/tauscoutshuttle)
+"ba" = (
+/obj/machinery/atmospherics/pipe/simple/hidden/supply{
+	dir = 4
+	},
+/obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
+	dir = 5
+	},
+/obj/structure/cable/cyan{
+	d1 = 4;
+	d2 = 8;
+	icon_state = "4-8"
+	},
+/turf/simulated/floor/shuttle/black,
+/area/ship/tauscoutshuttle)
+"bh" = (
+/obj/machinery/power/apc/critical{
+	dir = 1;
+	name = "north bump";
+	pixel_y = 24;
+	req_access = list("ACCESS_TAUSCOUT")
+	},
+/obj/machinery/power/terminal{
+	dir = 1
+	},
+/obj/structure/cable{
+	d2 = 4;
+	icon_state = "0-4"
+	},
+/turf/simulated/floor/tiled/tau/orange,
+/area/ship/tauscoutship/maintenance/power)
+"bi" = (
+/obj/catwalk_plated/dark,
+/obj/structure/cable{
+	d1 = 2;
+	d2 = 4;
+	icon_state = "2-4"
+	},
+/obj/structure/cable{
+	d1 = 4;
+	d2 = 8;
+	icon_state = "4-8"
+	},
+/obj/machinery/alarm/tau{
+	pixel_y = 22
+	},
+/turf/simulated/floor/plating,
+/area/ship/tauscoutship/maintenance/power)
+"bj" = (
+/obj/catwalk_plated/dark,
+/obj/structure/cable/green{
+	d1 = 1;
+	d2 = 2;
+	icon_state = "1-2"
+	},
+/obj/structure/cable{
+	d1 = 4;
+	d2 = 8;
+	icon_state = "4-8"
+	},
+/turf/simulated/floor/plating,
+/area/ship/tauscoutship/maintenance/power)
+"bk" = (
+/obj/catwalk_plated/dark,
+/obj/structure/cable/yellow{
+	d1 = 1;
+	d2 = 4;
+	icon_state = "1-4"
+	},
+/obj/structure/cable{
+	d1 = 1;
+	d2 = 8;
+	icon_state = "1-8"
+	},
+/turf/simulated/floor/plating,
+/area/ship/tauscoutship/maintenance/power)
+"bl" = (
+/obj/catwalk_plated/dark,
+/obj/structure/cable/yellow{
+	d1 = 4;
+	d2 = 8;
+	icon_state = "4-8"
+	},
+/turf/simulated/floor/plating,
+/area/ship/tauscoutship/maintenance/power)
+"bm" = (
+/obj/machinery/atmospherics/portables_connector{
+	dir = 4
+	},
+/obj/machinery/portable_atmospherics/canister/air/airlock,
+/turf/simulated/floor/shuttle/black,
+/area/ship/tauscoutship/dock)
+"bn" = (
+/obj/machinery/atmospherics/pipe/manifold/hidden/supply{
+	dir = 1
+	},
+/obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
+	dir = 10
+	},
+/obj/paint/sun,
+/turf/simulated/wall/ocp_wall,
+/area/ship/tauscoutshuttle)
+"bp" = (
+/obj/machinery/atmospherics/pipe/simple/hidden/supply,
+/obj/paint/sun,
+/obj/machinery/atmospherics/pipe/simple/hidden/scrubbers,
+/turf/simulated/wall/ocp_wall,
+/area/ship/tauscoutshuttle2)
+"bv" = (
+/obj/paint/sun,
+/obj/structure/cable{
+	d1 = 1;
+	d2 = 4;
+	icon_state = "1-4"
+	},
+/turf/simulated/wall/ocp_wall,
+/area/ship/tauscoutship/dock)
+"bw" = (
+/obj/machinery/telecomms/bus/map_preset/tauscoutship,
+/turf/simulated/floor/tiled/tau/orange,
+/area/ship/tauscoutship/maintenance/power)
+"bx" = (
+/obj/machinery/telecomms/hub/map_preset/tauscoutship,
+/turf/simulated/floor/tiled/tau/orange,
+/area/ship/tauscoutship/maintenance/power)
+"by" = (
+/obj/machinery/atmospherics/unary/vent_scrubber/on,
+/turf/simulated/floor/tiled/tau/orange,
+/area/ship/tauscoutship/maintenance/power)
+"bz" = (
+/obj/catwalk_plated/dark,
+/obj/structure/cable{
+	d1 = 1;
+	d2 = 2;
+	icon_state = "1-2"
+	},
+/turf/simulated/floor/plating,
+/area/ship/tauscoutship/maintenance/power)
+"bA" = (
+/obj/structure/window/boron_reinforced{
+	dir = 1
+	},
+/obj/structure/window/boron_reinforced{
+	dir = 8
+	},
+/obj/structure/cable/green{
+	d1 = 1;
+	d2 = 2;
+	icon_state = "1-2"
+	},
+/obj/structure/cable/green{
+	d1 = 2;
+	d2 = 4;
+	icon_state = "2-4"
+	},
+/turf/simulated/floor/tiled/tau/orange,
+/area/ship/tauscoutship/maintenance/power)
+"bB" = (
+/obj/structure/window/boron_reinforced{
+	dir = 1
+	},
+/obj/structure/cable/green{
+	d1 = 4;
+	d2 = 8;
+	icon_state = "4-8"
+	},
+/turf/simulated/floor/tiled/tau/orange,
+/area/ship/tauscoutship/maintenance/power)
+"bC" = (
+/turf/simulated/floor/tiled/tau/green,
+/area/ship/tauscoutship/robotics)
+"bD" = (
+/obj/structure/window/boron_reinforced{
+	dir = 4
+	},
+/obj/structure/window/boron_reinforced{
+	dir = 1
+	},
+/obj/structure/cable/green{
+	d1 = 4;
+	d2 = 8;
+	icon_state = "4-8"
+	},
+/turf/simulated/floor/tiled/tau/orange,
+/area/ship/tauscoutship/maintenance/power)
+"bE" = (
+/obj/catwalk_plated/dark,
+/obj/machinery/power/terminal,
+/obj/structure/cable/green{
+	d2 = 8;
+	icon_state = "0-8"
+	},
+/turf/simulated/floor/plating,
+/area/ship/tauscoutship/maintenance/power)
+"bF" = (
+/obj/structure/flora/pottedplant/large,
+/obj/machinery/alarm/tau{
+	pixel_y = 22
+	},
+/turf/simulated/floor/shuttle/black,
+/area/ship/tauscoutship/wings/port)
+"bH" = (
+/obj/machinery/light/tau{
+	dir = 1;
+	icon_state = "tube1"
+	},
+/obj/structure/cable{
+	d1 = 1;
+	d2 = 2;
+	icon_state = "1-2"
+	},
+/turf/simulated/floor/shuttle/black,
+/area/ship/tauscoutship/command/bridge)
+"bI" = (
+/obj/machinery/atmospherics/unary/vent_pump/high_volume/shuttle{
+	id_tag = "xil_shuttle_pump_out_internal"
+	},
+/turf/simulated/floor/shuttle/black,
+/area/ship/tauscoutshuttle2)
+"bN" = (
+/obj/machinery/atmospherics/unary/vent_pump/high_volume/shuttle{
+	dir = 1;
+	id_tag = "xil_shuttle_pump"
+	},
+/obj/machinery/airlock_sensor{
+	frequency = 1332;
+	id_tag = "xil_shuttle_sensor";
+	pixel_y = 22
+	},
+/turf/simulated/floor/shuttle/black,
+/area/ship/tauscoutshuttle2)
+"bO" = (
+/obj/floor_decal/industrial/outline/blue,
+/obj/machinery/atmospherics/unary/tank/air{
+	dir = 8;
+	start_pressure = 4559.63
+	},
+/turf/simulated/floor/shuttle/black,
+/area/ship/tauscoutshuttle)
+"bP" = (
+/obj/machinery/atmospherics/pipe/simple/hidden/scrubbers,
+/obj/machinery/atmospherics/pipe/simple/hidden/supply,
+/obj/structure/cable{
+	d1 = 1;
+	d2 = 2;
+	icon_state = "1-2"
+	},
+/obj/machinery/door/airlock/maintenance,
+/obj/machinery/door/firedoor/autoset,
+/turf/simulated/floor/tiled/tau/green,
+/area/ship/tauscoutship/forestorage)
+"bQ" = (
+/obj/structure/table/woodentable/ebony,
+/obj/item/folder/blue,
+/obj/machinery/recharger,
+/turf/simulated/floor/shuttle/black,
+/area/ship/tauscoutship/command/bridge)
+"bR" = (
+/obj/machinery/power/apc/critical{
+	dir = 1;
+	name = "north bump";
+	pixel_y = 24;
+	req_access = list("ACCESS_TAUSCOUT")
+	},
+/obj/machinery/power/terminal{
+	dir = 1
+	},
+/obj/structure/cable{
+	d2 = 2;
+	icon_state = "0-2"
+	},
+/turf/simulated/floor/shuttle/black,
+/area/ship/tauscoutship/wings/starboard)
+"bS" = (
+/obj/catwalk_plated/dark,
+/obj/structure/cable{
+	d1 = 4;
+	d2 = 8;
+	icon_state = "4-8"
+	},
+/obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
+	dir = 4
+	},
+/obj/machinery/atmospherics/pipe/simple/hidden/supply{
+	dir = 4
+	},
+/turf/simulated/floor/plating,
+/area/ship/tauscoutship/maintenance/power)
+"bT" = (
+/obj/catwalk_plated/dark,
+/obj/structure/cable{
+	d1 = 4;
+	d2 = 8;
+	icon_state = "4-8"
+	},
+/obj/machinery/atmospherics/pipe/simple/hidden/supply{
+	dir = 4
+	},
+/obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
+	dir = 4
+	},
+/turf/simulated/floor/plating,
+/area/ship/tauscoutship/maintenance/power)
+"bV" = (
+/obj/machinery/light/tau{
+	dir = 1;
+	icon_state = "tube1"
+	},
+/obj/machinery/telecomms/broadcaster/map_preset/tauscoutship,
+/turf/simulated/floor/tiled/tau/orange,
+/area/ship/tauscoutship/maintenance/power)
+"bW" = (
+/obj/catwalk_plated/dark,
+/obj/structure/cable{
+	d1 = 2;
+	d2 = 8;
+	icon_state = "2-8"
+	},
+/obj/structure/cable{
+	d1 = 1;
+	d2 = 8;
+	icon_state = "1-8"
+	},
+/turf/simulated/floor/plating,
+/area/ship/tauscoutship/maintenance/power)
+"bX" = (
+/obj/structure/window/boron_reinforced{
+	dir = 8
+	},
+/obj/structure/cable/green{
+	d1 = 1;
+	d2 = 4;
+	icon_state = "1-4"
+	},
+/obj/structure/cable/green{
+	d1 = 2;
+	d2 = 4;
+	icon_state = "2-4"
+	},
+/turf/simulated/floor/tiled/tau/orange,
+/area/ship/tauscoutship/maintenance/power)
+"bY" = (
+/obj/structure/cable/green{
+	d2 = 8;
+	icon_state = "0-8"
+	},
+/obj/machinery/power/skrell_reactor{
+	color = "null";
+	name = "skrellan advanced fusion drive"
+	},
+/turf/simulated/floor/tiled/tau/orange,
+/area/ship/tauscoutship/maintenance/power)
+"bZ" = (
+/obj/structure/window/boron_reinforced{
+	dir = 4
+	},
+/turf/simulated/floor/tiled/tau/orange,
+/area/ship/tauscoutship/maintenance/power)
+"cb" = (
+/obj/machinery/computer/ship/helm{
+	dir = 4
+	},
+/turf/simulated/floor/shuttle/black,
+/area/ship/tauscoutshuttle)
+"cc" = (
+/obj/machinery/atmospherics/unary/vent_scrubber/on{
+	dir = 4
+	},
+/obj/structure/table/rack/dark,
+/obj/item/storage/toolbox/electrical{
+	pixel_y = 8
+	},
+/obj/item/storage/toolbox/mechanical,
+/turf/simulated/floor/tiled/tau/green,
+/area/ship/tauscoutship/forestorage)
+"cd" = (
+/obj/structure/bed/chair/shuttle/blue{
+	dir = 8
+	},
+/turf/simulated/floor/shuttle/black,
+/area/ship/tauscoutshuttle)
+"ce" = (
+/obj/machinery/hologram/holopad/longrange,
+/turf/simulated/floor/shuttle/black,
+/area/ship/tauscoutshuttle)
+"cf" = (
+/obj/machinery/atmospherics/unary/vent_pump/on,
+/obj/structure/bed/chair/shuttle/blue,
+/turf/simulated/floor/shuttle/black,
+/area/ship/tauscoutshuttle)
+"cl" = (
+/obj/structure/cable/cyan{
+	d1 = 1;
+	d2 = 8;
+	icon_state = "1-8"
+	},
+/obj/machinery/light/tau{
+	dir = 4
+	},
+/obj/machinery/portable_atmospherics/canister/empty,
+/obj/machinery/atmospherics/portables_connector{
+	dir = 8
+	},
+/turf/simulated/floor/shuttle/black,
+/area/ship/tauscoutshuttle)
+"cm" = (
+/obj/machinery/atmospherics/pipe/simple/hidden/scrubbers,
+/obj/machinery/atmospherics/pipe/manifold/hidden/supply{
+	dir = 8
+	},
+/obj/paint/sun,
+/obj/structure/cable/yellow{
+	d1 = 4;
+	d2 = 8;
+	icon_state = "4-8"
+	},
+/turf/simulated/wall/ocp_wall,
+/area/ship/tauscoutshuttle)
+"cp" = (
+/obj/machinery/door/airlock/medical{
+	name = "Medical Bay"
+	},
+/obj/machinery/atmospherics/pipe/simple/hidden/scrubbers,
+/obj/machinery/atmospherics/pipe/simple/hidden/supply,
+/obj/structure/cable{
+	d1 = 1;
+	d2 = 2;
+	icon_state = "1-2"
+	},
+/obj/machinery/door/firedoor/autoset,
+/turf/simulated/floor/tiled/tau/red,
+/area/ship/tauscoutship/crew/medbay)
+"cq" = (
+/obj/machinery/telecomms/receiver/map_preset/tauscoutship,
+/turf/simulated/floor/tiled/tau/orange,
+/area/ship/tauscoutship/maintenance/power)
+"cr" = (
+/obj/machinery/telecomms/server/map_preset/tauscoutship,
+/turf/simulated/floor/tiled/tau/orange,
+/area/ship/tauscoutship/maintenance/power)
+"cs" = (
+/obj/structure/window/boron_reinforced,
+/obj/structure/window/boron_reinforced{
+	dir = 8
+	},
+/obj/structure/cable/green{
+	d1 = 1;
+	d2 = 2;
+	icon_state = "1-2"
+	},
+/turf/simulated/floor/tiled/tau/orange,
+/area/ship/tauscoutship/maintenance/power)
+"cu" = (
+/obj/structure/window/boron_reinforced,
+/turf/simulated/floor/tiled/tau/orange,
+/area/ship/tauscoutship/maintenance/power)
+"cv" = (
+/obj/structure/window/boron_reinforced,
+/obj/structure/window/boron_reinforced{
+	dir = 4
+	},
+/turf/simulated/floor/tiled/tau/orange,
+/area/ship/tauscoutship/maintenance/power)
+"cw" = (
+/obj/structure/cable/cyan{
+	d1 = 1;
+	d2 = 8;
+	icon_state = "1-8"
+	},
+/obj/machinery/light/tau{
+	dir = 4
+	},
+/obj/machinery/portable_atmospherics/canister/empty,
+/obj/machinery/atmospherics/portables_connector{
+	dir = 8
+	},
+/turf/simulated/floor/shuttle/black,
+/area/ship/tauscoutshuttle2)
+"cE" = (
+/obj/machinery/door/airlock{
+	name = "Shuttle Maintenance"
+	},
+/obj/machinery/atmospherics/pipe/simple/hidden/supply{
+	dir = 9
+	},
+/obj/machinery/door/firedoor/autoset,
+/obj/machinery/atmospherics/pipe/manifold4w/hidden/scrubbers,
+/obj/structure/cable/cyan{
+	d1 = 4;
+	d2 = 8;
+	icon_state = "4-8"
+	},
+/turf/simulated/floor/shuttle/black,
+/area/ship/tauscoutshuttle)
+"cF" = (
+/obj/structure/cable/cyan{
+	d1 = 2;
+	d2 = 4;
+	icon_state = "2-4"
+	},
+/obj/machinery/atmospherics/pipe/simple/hidden/universal{
+	dir = 4
+	},
+/obj/structure/cable/cyan{
+	d1 = 2;
+	d2 = 8;
+	icon_state = "2-8"
+	},
+/turf/simulated/floor/shuttle/black,
+/area/ship/tauscoutshuttle)
+"cK" = (
+/obj/machinery/airlock_sensor{
+	frequency = 1332;
+	id_tag = "xil_shuttle_sensor";
+	pixel_y = -21
+	},
+/obj/machinery/atmospherics/unary/vent_pump/high_volume/shuttle{
+	id_tag = "xil_shuttle_pump_out_internal"
+	},
+/turf/simulated/floor/shuttle/black,
+/area/ship/tauscoutshuttle2)
+"cM" = (
+/obj/machinery/atmospherics/unary/vent_pump/on,
+/obj/machinery/power/apc/critical{
+	dir = 1;
+	name = "north bump";
+	pixel_y = 24;
+	req_access = list("ACCESS_TAUSCOUT")
+	},
+/obj/machinery/power/terminal{
+	dir = 1
+	},
+/obj/structure/cable{
+	d2 = 2;
+	icon_state = "0-2"
+	},
+/turf/simulated/floor/tiled/tau/red,
+/area/ship/tauscoutship/crew/medbay)
+"cN" = (
+/obj/machinery/chem_master,
+/obj/structure/window/reinforced{
+	dir = 4
+	},
+/turf/simulated/floor/tiled/tau/red,
+/area/ship/tauscoutship/crew/medbay)
+"cO" = (
+/obj/machinery/portable_atmospherics/canister/oxygen/prechilled,
+/obj/machinery/atmospherics/portables_connector,
+/turf/simulated/floor/tiled/tau/red,
+/area/ship/tauscoutship/crew/medbay)
+"cP" = (
+/obj/machinery/atmospherics/unary/freezer{
+	icon_state = "freezer"
+	},
+/turf/simulated/floor/tiled/tau/red,
+/area/ship/tauscoutship/crew/medbay)
+"cQ" = (
+/obj/machinery/atmospherics/unary/cryo_cell,
+/turf/simulated/floor/tiled/tau/red,
+/area/ship/tauscoutship/crew/medbay)
+"cR" = (
+/obj/machinery/atmospherics/pipe/simple/hidden/scrubbers,
+/obj/machinery/atmospherics/pipe/simple/hidden/supply,
+/obj/structure/cable{
+	d1 = 1;
+	d2 = 2;
+	icon_state = "1-2"
+	},
+/turf/simulated/floor/tiled/tau/red,
+/area/ship/tauscoutship/crew/medbay)
+"cS" = (
+/obj/machinery/body_scanconsole{
+	dir = 4
+	},
+/turf/simulated/floor/tiled/tau/red,
+/area/ship/tauscoutship/crew/medbay)
+"cU" = (
+/obj/machinery/alarm/tau{
+	pixel_y = 22
+	},
+/turf/simulated/floor/tiled/tau/red,
+/area/ship/tauscoutship/crew/medbay)
+"cV" = (
+/obj/machinery/sleeper,
+/turf/simulated/floor/tiled/tau/red,
+/area/ship/tauscoutship/crew/medbay)
+"cX" = (
+/obj/structure/table/woodentable/ebony,
+/obj/item/storage/firstaid/surgery,
+/obj/item/scalpel/ims,
+/turf/simulated/floor/tiled/tau/red,
+/area/ship/tauscoutship/crew/medbay)
+"cY" = (
+/obj/machinery/optable,
+/obj/machinery/body_scan_display{
+	pixel_y = 24
+	},
+/turf/simulated/floor/tiled/tau/red,
+/area/ship/tauscoutship/crew/medbay)
+"da" = (
+/obj/structure/cable{
+	d2 = 4;
+	icon_state = "0-4"
+	},
+/obj/machinery/alarm/tau/server{
+	pixel_x = -32;
+	dir = 4
+	},
+/turf/simulated/floor/tiled/tau/orange,
+/area/ship/tauscoutship/maintenance/power)
+"db" = (
+/obj/catwalk_plated/dark,
+/obj/structure/cable{
+	d1 = 1;
+	d2 = 4;
+	icon_state = "1-4"
+	},
+/obj/structure/cable{
+	d1 = 4;
+	d2 = 8;
+	icon_state = "4-8"
+	},
+/turf/simulated/floor/plating,
+/area/ship/tauscoutship/maintenance/power)
+"dc" = (
+/obj/catwalk_plated/dark,
+/obj/structure/cable{
+	d1 = 2;
+	d2 = 8;
+	icon_state = "2-8"
+	},
+/obj/structure/cable{
+	d1 = 4;
+	d2 = 8;
+	icon_state = "4-8"
+	},
+/turf/simulated/floor/plating,
+/area/ship/tauscoutship/maintenance/power)
+"dg" = (
+/obj/wallframe_spawn/reinforced_phoron/hull,
+/obj/paint/sun,
+/obj/machinery/door/blast/regular/open{
+	dir = 4;
+	id_tag = "xil_shuttle";
+	name = "Blast Doors"
+	},
+/turf/simulated/floor/plating,
+/area/ship/tauscoutshuttle)
+"dh" = (
+/obj/machinery/atmospherics/unary/vent_pump/on{
+	dir = 4
+	},
+/obj/submap_landmark/spawnpoint/tauscoutship,
+/turf/simulated/floor/tiled/tau/blue,
+/area/ship/tauscoutship/crew/quarters)
+"di" = (
+/obj/structure/cable{
+	d1 = 1;
+	d2 = 2;
+	icon_state = "1-2"
+	},
+/obj/machinery/atmospherics/pipe/manifold/hidden/scrubbers{
+	dir = 8
+	},
+/obj/machinery/atmospherics/pipe/manifold/hidden/supply{
+	dir = 4
+	},
+/turf/simulated/floor/tiled/tau/blue,
+/area/ship/tauscoutship/crew/quarters)
+"dj" = (
+/obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
+	dir = 4
+	},
+/obj/submap_landmark/spawnpoint/tauscoutship/scoutvet,
+/obj/machinery/alarm/tau{
+	pixel_y = 22
+	},
+/turf/simulated/floor/tiled/tau/blue,
+/area/ship/tauscoutship/crew/quarters)
+"dk" = (
+/obj/structure/closet/cabinet,
+/obj/item/clothing/accessory/storage/black_vest,
+/obj/machinery/atmospherics/unary/vent_scrubber/on{
+	dir = 8
+	},
+/obj/item/device/radio/headset/map_preset/tauscoutship,
+/obj/item/device/radio/hailing,
+/obj/item/clothing/accessory/storage/holster/thigh,
+/turf/simulated/floor/tiled/tau/blue,
+/area/ship/tauscoutship/crew/quarters)
+"dl" = (
+/turf/simulated/floor/shuttle/black,
+/area/ship/tauscoutship/wings/starboard)
+"dm" = (
+/obj/structure/table/woodentable/ebony,
+/obj/item/storage/box/beakers{
+	pixel_x = 8
+	},
+/obj/item/reagent_containers/glass/beaker/large{
+	pixel_x = -6
+	},
+/obj/item/reagent_containers/glass/beaker/large{
+	pixel_x = 6;
+	pixel_y = 11
+	},
+/obj/item/reagent_containers/glass/beaker/large{
+	pixel_x = -6;
+	pixel_y = 11
+	},
+/turf/simulated/floor/tiled/tau/red,
+/area/ship/tauscoutship/crew/medbay)
+"dn" = (
+/obj/machinery/atmospherics/pipe/simple/hidden/supply,
+/obj/structure/cable{
+	d1 = 1;
+	d2 = 2;
+	icon_state = "1-2"
+	},
+/turf/simulated/floor/tiled/tau/red,
+/area/ship/tauscoutship/crew/medbay)
+"do" = (
+/obj/structure/table/woodentable/ebony,
+/obj/item/bodybag/cryobag{
+	pixel_x = 4;
+	pixel_y = -1
+	},
+/obj/item/bodybag/cryobag{
+	pixel_x = 4;
+	pixel_y = -8
+	},
+/obj/item/bodybag/cryobag{
+	pixel_x = -5;
+	pixel_y = -5
+	},
+/obj/item/storage/box/bodybags{
+	pixel_y = 13
+	},
+/obj/structure/window/reinforced{
+	dir = 4
+	},
+/turf/simulated/floor/tiled/tau/red,
+/area/ship/tauscoutship/crew/medbay)
+"dp" = (
+/obj/machinery/atmospherics/pipe/simple/hidden{
+	dir = 5
+	},
+/turf/simulated/floor/tiled/tau/red,
+/area/ship/tauscoutship/crew/medbay)
+"dq" = (
+/obj/machinery/atmospherics/pipe/manifold/hidden,
+/turf/simulated/floor/tiled/tau/red,
+/area/ship/tauscoutship/crew/medbay)
+"dr" = (
+/obj/machinery/atmospherics/pipe/simple/hidden{
+	dir = 9
+	},
+/turf/simulated/floor/tiled/tau/red,
+/area/ship/tauscoutship/crew/medbay)
+"ds" = (
+/turf/simulated/floor/tiled/tau/red,
+/area/ship/tauscoutship/crew/medbay)
+"dv" = (
+/obj/machinery/power/smes/buildable/preset/tau,
+/obj/structure/cable,
+/turf/simulated/floor/tiled/tau/orange,
+/area/ship/tauscoutship/maintenance/power)
+"dy" = (
+/obj/machinery/atmospherics/pipe/simple/hidden/supply,
+/obj/structure/table/rack/dark,
+/turf/simulated/floor/shuttle/black,
+/area/ship/tauscoutshuttle)
+"dA" = (
+/obj/structure/cable{
+	d1 = 1;
+	d2 = 2;
+	icon_state = "1-2"
+	},
+/turf/simulated/floor/tiled/tau/blue,
+/area/ship/tauscoutship/crew/quarters)
+"dB" = (
+/turf/simulated/floor/tiled/tau/blue,
+/area/ship/tauscoutship/crew/quarters)
+"dC" = (
+/obj/structure/bed/padded,
+/obj/structure/curtain/open/bed,
+/obj/item/bedsheet/hos,
+/turf/simulated/floor/tiled/tau/blue,
+/area/ship/tauscoutship/crew/quarters)
+"dD" = (
+/obj/machinery/reagentgrinder,
+/obj/item/reagent_containers/glass/beaker/large,
+/obj/item/stack/material/phoron/fifty,
+/obj/item/stack/material/phoron/fifty,
+/turf/simulated/floor/tiled/tau/red,
+/area/ship/tauscoutship/crew/medbay)
+"dE" = (
+/obj/machinery/atmospherics/pipe/simple/hidden/scrubbers,
+/obj/machinery/atmospherics/pipe/simple/hidden/supply,
+/obj/structure/cable{
+	d1 = 1;
+	d2 = 2;
+	icon_state = "1-2"
+	},
+/turf/simulated/floor/shuttle/black,
+/area/ship/tauscoutship/wings/starboard)
+"dF" = (
+/obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
+	dir = 6
+	},
+/obj/machinery/atmospherics/pipe/simple/hidden/supply{
+	dir = 5
+	},
+/obj/structure/cable{
+	d1 = 1;
+	d2 = 4;
+	icon_state = "1-4"
+	},
+/turf/simulated/floor/tiled/tau/red,
+/area/ship/tauscoutship/crew/medbay)
+"dG" = (
+/obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
+	dir = 4
+	},
+/obj/machinery/atmospherics/pipe/simple/hidden/supply{
+	dir = 4
+	},
+/obj/structure/cable{
+	d1 = 4;
+	d2 = 8;
+	icon_state = "4-8"
+	},
+/turf/simulated/floor/tiled/tau/red,
+/area/ship/tauscoutship/crew/medbay)
+"dH" = (
+/obj/machinery/atmospherics/pipe/manifold/hidden/scrubbers,
+/obj/machinery/atmospherics/pipe/manifold/hidden/supply,
+/obj/structure/cable{
+	d1 = 1;
+	d2 = 8;
+	icon_state = "1-8"
+	},
+/turf/simulated/floor/tiled/tau/red,
+/area/ship/tauscoutship/crew/medbay)
+"dI" = (
+/obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
+	dir = 4
+	},
+/obj/machinery/atmospherics/pipe/simple/hidden/supply{
+	dir = 4
+	},
+/turf/simulated/floor/tiled/tau/red,
+/area/ship/tauscoutship/crew/medbay)
+"dJ" = (
+/obj/machinery/door/airlock/medical{
+	name = "Surgical Room"
+	},
+/obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
+	dir = 4
+	},
+/obj/machinery/atmospherics/pipe/simple/hidden/supply{
+	dir = 4
+	},
+/turf/simulated/floor/tiled/tau/red,
+/area/ship/tauscoutship/crew/medbay)
+"dK" = (
+/obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
+	dir = 4
+	},
+/obj/machinery/atmospherics/pipe/simple/hidden/supply{
+	dir = 10
+	},
+/turf/simulated/floor/tiled/tau/red,
+/area/ship/tauscoutship/crew/medbay)
+"dL" = (
+/obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
+	dir = 4
+	},
+/turf/simulated/floor/tiled/tau/red,
+/area/ship/tauscoutship/crew/medbay)
+"dM" = (
+/obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
+	dir = 10
+	},
+/turf/simulated/floor/tiled/tau/red,
+/area/ship/tauscoutship/crew/medbay)
+"dP" = (
+/obj/machinery/light/tau{
+	dir = 8
+	},
+/obj/structure/table/rack/dark,
+/obj/item/extinguisher,
+/obj/item/extinguisher,
+/obj/machinery/light/tau{
+	dir = 8
+	},
+/obj/item/tank/oxygen_emergency,
+/obj/item/tank/oxygen_emergency,
+/obj/item/tank/oxygen_emergency,
+/obj/item/clothing/mask/breath/emergency,
+/obj/item/clothing/mask/breath/emergency,
+/obj/item/clothing/mask/breath/emergency,
+/turf/simulated/floor/tiled/tau/green,
+/area/ship/tauscoutship/forestorage)
+"dQ" = (
+/obj/structure/table/woodentable/ebony,
+/obj/machinery/reagent_temperature,
+/obj/machinery/light/tau{
+	dir = 8
+	},
+/obj/item/reagent_containers/hypospray,
+/obj/item/reagent_containers/hypospray{
+	pixel_x = 4
+	},
+/turf/simulated/floor/tiled/tau/red,
+/area/ship/tauscoutship/crew/medbay)
+"dS" = (
+/obj/structure/table/woodentable/ebony,
+/obj/structure/window/reinforced{
+	dir = 4
+	},
+/turf/simulated/floor/tiled/tau/red,
+/area/ship/tauscoutship/crew/medbay)
+"dT" = (
+/obj/machinery/vending/medical/skrell{
+	density = 0;
+	dir = 1
+	},
+/turf/simulated/floor/tiled/tau/red,
+/area/ship/tauscoutship/crew/medbay)
+"dU" = (
+/turf/simulated/floor/tiled/tau/green,
+/area/ship/tauscoutship/forestorage)
+"dV" = (
+/obj/machinery/smartfridge/chemistry,
+/turf/simulated/floor/tiled/tau/red,
+/area/ship/tauscoutship/crew/medbay)
+"dX" = (
+/obj/structure/table/woodentable/ebony,
+/obj/item/auto_cpr,
+/obj/item/reagent_containers/glass/beaker/cryoxadone{
+	pixel_x = -7;
+	pixel_y = 11
+	},
+/turf/simulated/floor/tiled/tau/red,
+/area/ship/tauscoutship/crew/medbay)
+"dY" = (
+/obj/structure/table/woodentable/ebony,
+/obj/item/defibrillator/loaded,
+/obj/item/defibrillator/compact/combat/loaded,
+/turf/simulated/floor/tiled/tau/red,
+/area/ship/tauscoutship/crew/medbay)
+"dZ" = (
+/obj/structure/roller_bed,
+/turf/simulated/floor/tiled/tau/red,
+/area/ship/tauscoutship/crew/medbay)
+"ea" = (
+/obj/structure/hygiene/sink{
+	dir = 4;
+	pixel_x = 11;
+	pixel_y = 5
+	},
+/turf/simulated/floor/tiled/tau/red,
+/area/ship/tauscoutship/crew/medbay)
+"ec" = (
+/obj/structure/table/woodentable/ebony,
+/obj/item/storage/firstaid/adv{
+	pixel_x = -6;
+	pixel_y = 6
+	},
+/obj/item/storage/box/nitrilegloves{
+	pixel_x = 7;
+	pixel_y = -3
+	},
+/turf/simulated/floor/tiled/tau/red,
+/area/ship/tauscoutship/crew/medbay)
+"ed" = (
+/obj/machinery/organ_printer/flesh/mapped,
+/obj/machinery/atmospherics/unary/vent_scrubber/on{
+	dir = 1
+	},
+/turf/simulated/floor/tiled/tau/red,
+/area/ship/tauscoutship/crew/medbay)
+"ee" = (
+/obj/structure/bed/padded{
+	dir = 8
+	},
+/obj/structure/curtain/open/bed,
+/obj/item/bedsheet/hos,
+/turf/simulated/floor/tiled/tau/blue,
+/area/ship/tauscoutship/crew/quarters)
+"en" = (
+/obj/machinery/computer/ship/sensors/skrell{
+	dir = 4
+	},
+/turf/simulated/floor/shuttle/black,
+/area/ship/tauscoutship/command/bridge)
+"eo" = (
+/obj/paint/sun,
+/obj/structure/cable{
+	d1 = 1;
+	d2 = 8;
+	icon_state = "1-8"
+	},
+/turf/simulated/wall/ocp_wall,
+/area/ship/tauscoutship/robotics)
+"ep" = (
+/obj/machinery/power/apc/critical{
+	dir = 1;
+	name = "north bump";
+	pixel_y = 24;
+	req_access = list("ACCESS_TAUSCOUT")
+	},
+/obj/machinery/power/terminal{
+	dir = 1
+	},
+/obj/structure/cable{
+	d2 = 4;
+	icon_state = "0-4"
+	},
+/turf/simulated/floor/tiled/tau/green,
+/area/ship/tauscoutship/command/armory)
+"eq" = (
+/obj/structure/cable{
+	d1 = 2;
+	d2 = 8;
+	desc = "A flexible superconducting cable for heavy-duty power transfer. It's been labeled 'chaos reigns'.";
+	icon_state = "2-8"
+	},
+/turf/simulated/floor/tiled/tau/green,
+/area/ship/tauscoutship/command/armory)
+"er" = (
+/obj/machinery/atmospherics/pipe/manifold/hidden/cyan{
+	dir = 1
+	},
+/turf/simulated/floor/shuttle/black,
+/area/ship/tauscoutship/dock)
+"es" = (
+/obj/structure/table/rack/dark,
+/obj/item/clothing/suit/armor/tau/breacher{
+	pixel_y = 4
+	},
+/obj/item/clothing/head/helmet/tau/breacher{
+	pixel_x = 4;
+	pixel_y = -5
+	},
+/obj/machinery/alarm/tau{
+	pixel_y = 22
+	},
+/turf/simulated/floor/tiled/tau/green,
+/area/ship/tauscoutship/command/armory)
+"eu" = (
+/turf/simulated/floor/tiled/tau/green,
+/area/ship/tauscoutship/command/armory)
+"ev" = (
+/obj/machinery/atmospherics/unary/vent_pump/on,
+/turf/simulated/floor/tiled/tau/green,
+/area/ship/tauscoutship/command/armory)
+"ew" = (
+/obj/structure/cable{
+	d1 = 1;
+	d2 = 2;
+	icon_state = "1-2"
+	},
+/turf/simulated/floor/tiled/tau/green,
+/area/ship/tauscoutship/command/armory)
+"ey" = (
+/obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
+	dir = 4
+	},
+/obj/machinery/atmospherics/pipe/simple/hidden/supply{
+	dir = 4
+	},
+/obj/structure/cable{
+	d1 = 4;
+	d2 = 8;
+	icon_state = "4-8"
+	},
+/obj/machinery/door/airlock/glass{
+	name = "Auxillary Storage"
+	},
+/obj/machinery/door/firedoor/autoset,
+/turf/simulated/floor/shuttle/black,
+/area/ship/tauscoutship/command/armory)
+"ez" = (
+/obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
+	dir = 4
+	},
+/obj/structure/cable{
+	d1 = 4;
+	d2 = 8;
+	icon_state = "4-8"
+	},
+/obj/machinery/atmospherics/pipe/manifold/hidden/supply,
+/turf/simulated/floor/tiled/tau/green,
+/area/ship/tauscoutship/command/armory)
+"eA" = (
+/obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
+	dir = 10
+	},
+/obj/machinery/atmospherics/pipe/simple/hidden/supply{
+	dir = 9
+	},
+/obj/structure/cable{
+	d1 = 4;
+	d2 = 8;
+	icon_state = "4-8"
+	},
+/turf/simulated/floor/tiled/tau/green,
+/area/ship/tauscoutship/command/armory)
+"eC" = (
+/obj/structure/cable{
+	d1 = 1;
+	d2 = 8;
+	icon_state = "1-8"
+	},
+/obj/structure/table/rack/dark,
+/obj/item/gun/energy/tau/pulsepistol,
+/obj/item/gun/energy/tau/pulsepistol,
+/obj/random/loot/raresidearmbundle,
+/turf/simulated/floor/tiled/tau/green,
+/area/ship/tauscoutship/command/armory)
+"eD" = (
+/obj/structure/table/rack/dark,
+/obj/item/device/binoculars,
+/obj/item/device/binoculars,
+/obj/structure/window/boron_reinforced{
+	dir = 8
+	},
+/obj/random/loot/randomsupply/engineering,
+/obj/random/loot/randomsupply/tech,
+/turf/simulated/floor/tiled/tau/green,
+/area/ship/tauscoutship/command/armory)
+"eF" = (
+/obj/item/device/gps,
+/obj/item/device/gps,
+/obj/item/device/gps,
+/obj/item/device/gps,
+/obj/item/device/gps,
+/obj/item/device/scanner/gas{
+	pixel_x = 8
+	},
+/obj/item/device/gps,
+/obj/item/device/scanner/gas{
+	pixel_x = 8
+	},
+/obj/item/device/scanner/gas{
+	pixel_x = 8
+	},
+/obj/random/loot/raregunsenergy,
+/obj/random/loot/swordmelee,
+/obj/structure/table/warhammer/shrine,
+/turf/simulated/floor/tiled/tau/green,
+/area/ship/tauscoutship/command/armory)
+"eG" = (
+/obj/machinery/portable_atmospherics/canister/oxygen,
+/turf/simulated/floor/tiled/tau/green,
+/area/ship/tauscoutship/command/armory)
+"eH" = (
+/obj/machinery/atmospherics/pipe/simple/hidden/scrubbers,
+/turf/simulated/floor/tiled/tau/green,
+/area/ship/tauscoutship/command/armory)
+"eI" = (
+/obj/machinery/hologram/holopad/longrange/voxcaster,
+/turf/simulated/floor/tiled/tau/green,
+/area/ship/tauscoutship/command/armory)
+"eL" = (
+/obj/structure/table/rack/dark,
+/obj/random/loot/lootartifacts,
+/obj/random/loot/lootcontraband,
+/obj/random/loot/rigloot,
+/turf/simulated/floor/tiled/tau/green,
+/area/ship/tauscoutship/command/armory)
+"eN" = (
+/obj/structure/dispenser/oxygen,
+/turf/simulated/floor/tiled/tau/green,
+/area/ship/tauscoutship/command/armory)
+"eP" = (
+/obj/item/tank/jetpack/carbondioxide,
+/obj/item/tank/jetpack/carbondioxide,
+/obj/item/tank/jetpack/carbondioxide,
+/obj/structure/table/warhammer/shrine,
+/turf/simulated/floor/tiled/tau/green,
+/area/ship/tauscoutship/command/armory)
+"eQ" = (
+/obj/structure/table/warhammer/shrine,
+/obj/item/gun/energy/tau/ionrifle,
+/turf/simulated/floor/tiled/tau/green,
+/area/ship/tauscoutship/command/armory)
+"eS" = (
+/obj/structure/table/warhammer/shrine,
+/obj/item/gun/energy/tau/pulserifle,
+/obj/item/gun/energy/tau/pulserifle,
+/turf/simulated/floor/tiled/tau/green,
+/area/ship/tauscoutship/command/armory)
+"eT" = (
+/obj/item/gun/energy/tau/pulserifle,
+/obj/structure/table/warhammer/shrine,
+/obj/item/gun/energy/tau/pulserifle,
+/turf/simulated/floor/tiled/tau/green,
+/area/ship/tauscoutship/command/armory)
+"eU" = (
+/obj/item/cell/device/high/xenos,
+/obj/item/gun/energy/tau/railgun,
+/obj/structure/table/warhammer/shrine,
+/turf/simulated/floor/tiled/tau/green,
+/area/ship/tauscoutship/command/armory)
+"eV" = (
+/obj/structure/reagent_dispensers/fueltank,
+/turf/simulated/floor/tiled/tau/green,
+/area/ship/tauscoutship/robotics)
+"eW" = (
+/obj/machinery/vending/engineering{
+	req_access = list("ACCESS_TAUSCOUT")
+	},
+/turf/simulated/floor/tiled/tau/green,
+/area/ship/tauscoutship/robotics)
+"eZ" = (
+/obj/machinery/atmospherics/pipe/simple/hidden/supply,
+/turf/simulated/floor/tiled/tau/green,
+/area/ship/tauscoutship/forestorage)
+"fa" = (
+/obj/floor_decal/industrial/outline/grey,
+/obj/machinery/alarm/tau{
+	pixel_y = 22
+	},
+/turf/simulated/floor/shuttle/black,
+/area/ship/tauscoutship/dock)
+"fb" = (
+/obj/machinery/fabricator/hacked,
+/turf/simulated/floor/tiled/tau/green,
+/area/ship/tauscoutship/robotics)
+"fe" = (
+/obj/machinery/atmospherics/pipe/manifold4w/hidden/cyan,
+/turf/simulated/floor/shuttle/black,
+/area/ship/tauscoutship/dock)
+"fg" = (
+/obj/machinery/atmospherics/pipe/simple/hidden/cyan,
+/obj/machinery/door/blast/regular/open{
+	dir = 4;
+	id_tag = "main_airlock_door"
+	},
+/obj/machinery/door/airlock/external/glass/bolted_open{
+	frequency = 1331;
+	id_tag = "xil_scoutship_fore_internal"
+	},
+/turf/simulated/floor/shuttle/black,
+/area/ship/tauscoutship/dock)
+"fh" = (
+/obj/structure/dispenser/oxygen,
+/turf/simulated/floor/tiled/tau/green,
+/area/ship/tauscoutship/robotics)
+"fj" = (
+/obj/structure/window/boron_reinforced,
+/obj/machinery/atmospherics/pipe/simple/hidden/supply{
+	dir = 6
+	},
+/obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
+	dir = 6
+	},
+/obj/machinery/light/tau{
+	dir = 8
+	},
+/turf/simulated/floor/shuttle/black,
+/area/ship/tauscoutship/dock)
+"fk" = (
+/obj/machinery/door/window/brigdoor/northleft{
+	dir = 2
+	},
+/obj/machinery/atmospherics/pipe/simple/hidden/supply{
+	dir = 9
+	},
+/obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
+	dir = 4
+	},
+/turf/simulated/floor/shuttle/black,
+/area/ship/tauscoutship/dock)
+"fp" = (
+/obj/machinery/atmospherics/pipe/simple/hidden/cyan{
+	dir = 9
+	},
+/turf/simulated/floor/shuttle/black,
+/area/ship/tauscoutship/dock)
+"fq" = (
+/obj/machinery/atmospherics/unary/vent_pump/on,
+/obj/machinery/access_button/airlock_interior{
+	frequency = 1331;
+	master_tag = "xil_scoutship_fore_dock_controller";
+	pixel_x = -4;
+	pixel_y = 24
+	},
+/turf/simulated/floor/shuttle/black,
+/area/ship/tauscoutship/dock)
+"fr" = (
+/obj/machinery/atmospherics/unary/vent_scrubber/on,
+/obj/machinery/light/tau{
+	dir = 4
+	},
+/turf/simulated/floor/shuttle/black,
+/area/ship/tauscoutship/dock)
+"fs" = (
+/obj/machinery/door/airlock/command,
+/obj/machinery/door/firedoor/autoset,
+/turf/simulated/floor/shuttle/black,
+/area/ship/tauscoutship/command/bridge)
+"ft" = (
+/obj/structure/table/rack/dark,
+/obj/item/storage/box/lights/tubes/tau{
+	pixel_x = 8;
+	pixel_y = -5
+	},
+/obj/item/storage/toolbox/electrical{
+	pixel_y = 6
+	},
+/obj/item/device/encryptionkey/map_preset/tauscoutship,
+/obj/item/device/encryptionkey/map_preset/tauscoutship,
+/obj/item/device/encryptionkey/map_preset/tauscoutship,
+/obj/item/device/encryptionkey/map_preset/tauscoutship,
+/turf/simulated/floor/shuttle/black,
+/area/ship/tauscoutship/wings/starboard)
+"fu" = (
+/obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
+	dir = 6
+	},
+/obj/machinery/atmospherics/pipe/manifold/hidden/supply{
+	dir = 8
+	},
+/turf/simulated/floor/shuttle/black,
+/area/ship/tauscoutship/dock)
+"fv" = (
+/obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
+	dir = 4
+	},
+/obj/machinery/atmospherics/pipe/simple/hidden/supply{
+	dir = 4
+	},
+/turf/simulated/floor/shuttle/black,
+/area/ship/tauscoutship/dock)
+"fw" = (
+/obj/structure/table/rack/dark,
+/obj/item/extinguisher,
+/obj/item/extinguisher,
+/obj/item/extinguisher,
+/obj/item/extinguisher,
+/obj/item/extinguisher,
+/obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
+	dir = 9
+	},
+/obj/item/device/gps,
+/obj/item/device/gps,
+/obj/item/device/gps,
+/obj/item/device/scanner/gas,
+/obj/item/device/scanner/gas,
+/obj/item/device/scanner/gas,
+/turf/simulated/floor/tiled/tau/green,
+/area/ship/tauscoutship/robotics)
+"fx" = (
+/obj/structure/table/rack/dark,
+/obj/item/storage/toolbox/electrical{
+	pixel_y = 5
+	},
+/obj/item/storage/toolbox/electrical{
+	pixel_y = 5
+	},
+/obj/item/storage/toolbox/electrical{
+	pixel_y = 5
+	},
+/obj/item/storage/toolbox/mechanical{
+	pixel_y = -6
+	},
+/obj/item/storage/toolbox/mechanical{
+	pixel_y = -5
+	},
+/obj/item/storage/toolbox/mechanical{
+	pixel_y = -5
+	},
+/turf/simulated/floor/tiled/tau/green,
+/area/ship/tauscoutship/robotics)
+"fy" = (
+/obj/machinery/stasis_cage,
+/obj/structure/cable{
+	d1 = 1;
+	d2 = 2;
+	icon_state = "1-2"
+	},
+/turf/simulated/floor/tiled/tau/green,
+/area/ship/tauscoutship/robotics)
+"fA" = (
+/obj/wallframe_spawn/reinforced_phoron/hull,
+/obj/paint/sun,
+/obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
+	dir = 6
+	},
+/turf/simulated/floor/shuttle/black,
+/area/ship/tauscoutship/dock)
+"fB" = (
+/obj/machinery/atmospherics/unary/vent_scrubber/on{
+	dir = 8
+	},
+/turf/simulated/floor/shuttle/black,
+/area/ship/tauscoutship/dock)
+"fC" = (
+/obj/machinery/light/tau{
+	dir = 8
+	},
+/obj/structure/cable{
+	d1 = 1;
+	d2 = 4;
+	icon_state = "1-4"
+	},
+/turf/simulated/floor/shuttle/black,
+/area/ship/tauscoutship/dock)
+"fD" = (
+/obj/machinery/atmospherics/pipe/simple/hidden/scrubbers,
+/obj/machinery/atmospherics/pipe/simple/hidden/supply,
+/turf/simulated/floor/shuttle/black,
+/area/ship/tauscoutship/dock)
+"fE" = (
+/obj/structure/bed/padded,
+/obj/item/bedsheet/brown,
+/obj/machinery/light/tau{
+	dir = 4
+	},
+/turf/simulated/floor/shuttle/black,
+/area/ship/tauscoutship/dock)
+"fF" = (
+/obj/machinery/ion_engine{
+	dir = 8
+	},
+/turf/simulated/floor/reinforced,
+/area/ship/tauscoutship/maintenance/atmos)
+"fH" = (
+/obj/structure/table/rack/dark,
+/obj/item/rcd,
+/obj/item/rcd_ammo,
+/obj/item/rcd_ammo,
+/obj/item/rcd_ammo,
+/obj/item/rcd_ammo,
+/obj/item/rcd_ammo,
+/turf/simulated/floor/tiled/tau/green,
+/area/ship/tauscoutship/robotics)
+"fL" = (
+/obj/machinery/atmospherics/pipe/simple/hidden/scrubbers,
+/obj/machinery/atmospherics/pipe/simple/hidden/supply,
+/obj/structure/cable{
+	d1 = 2;
+	d2 = 4;
+	icon_state = "2-4"
+	},
+/obj/structure/cable{
+	d1 = 4;
+	d2 = 8;
+	icon_state = "4-8"
+	},
+/turf/simulated/floor/shuttle/black,
+/area/ship/tauscoutship/dock)
+"fM" = (
+/obj/structure/cable{
+	d1 = 4;
+	d2 = 8;
+	icon_state = "4-8"
+	},
+/turf/simulated/floor/tiled/tau/green,
+/area/ship/tauscoutship/robotics)
+"fN" = (
+/obj/machinery/power/apc/critical{
+	dir = 4;
+	name = "east bump";
+	pixel_x = 24;
+	req_access = list("ACCESS_TAUSCOUT")
+	},
+/obj/machinery/power/terminal{
+	dir = 4
+	},
+/obj/structure/cable{
+	d2 = 8;
+	icon_state = "0-8"
+	},
+/turf/simulated/floor/shuttle/black,
+/area/ship/tauscoutship/dock)
+"fP" = (
+/obj/machinery/light/tau{
+	dir = 1
+	},
+/obj/machinery/atmospherics/pipe/simple/hidden/cyan{
+	dir = 10
+	},
+/turf/simulated/floor/shuttle/black,
+/area/ship/tauscoutship/dock)
+"fR" = (
+/obj/floor_decal/industrial/outline/blue,
+/obj/machinery/atmospherics/portables_connector,
+/turf/simulated/floor/shuttle/black,
+/area/ship/tauscoutshuttle)
+"fS" = (
+/turf/simulated/floor/shuttle/black,
+/area/ship/tauscoutshuttle2)
+"fZ" = (
+/obj/machinery/atmospherics/binary/pump/on{
+	dir = 8
+	},
+/obj/structure/cable/yellow{
+	d1 = 4;
+	d2 = 8;
+	icon_state = "4-8"
+	},
+/turf/simulated/floor/shuttle/black,
+/area/ship/tauscoutshuttle)
+"ga" = (
+/obj/machinery/computer/ship/sensors/skrell,
+/turf/simulated/floor/shuttle/black,
+/area/ship/tauscoutshuttle)
+"gd" = (
+/obj/structure/cable{
+	d1 = 1;
+	d2 = 4;
+	icon_state = "1-4"
+	},
+/turf/simulated/floor/shuttle/black,
+/area/ship/tauscoutship/wings/starboard)
+"gf" = (
+/obj/machinery/atmospherics/pipe/simple/hidden/supply{
+	dir = 5
+	},
+/obj/machinery/light/tau{
+	dir = 8
+	},
+/turf/simulated/floor/shuttle/black,
+/area/ship/tauscoutshuttle)
+"gi" = (
+/obj/machinery/power/apc/critical{
+	dir = 8;
+	name = "west bump";
+	pixel_x = -24;
+	req_access = list("ACCESS_TAUSCOUT")
+	},
+/obj/machinery/power/terminal{
+	dir = 8
+	},
+/obj/structure/cable,
+/turf/simulated/floor/tiled/tau/blue,
+/area/ship/tauscoutship/crew/quarters)
+"gj" = (
+/obj/paint/sun,
+/obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
+	dir = 6
+	},
+/turf/simulated/wall/ocp_wall,
+/area/ship/tauscoutshuttle2)
+"gn" = (
+/obj/machinery/atmospherics/pipe/simple/hidden/supply{
+	dir = 4
+	},
+/obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
+	dir = 5
+	},
+/obj/machinery/light/tau{
+	dir = 4
+	},
+/turf/simulated/floor/shuttle/black,
+/area/ship/tauscoutshuttle)
+"go" = (
+/obj/structure/bed/chair/shuttle/blue{
+	dir = 1
+	},
+/turf/simulated/floor/shuttle/black,
+/area/ship/tauscoutshuttle)
+"gp" = (
+/obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
+	dir = 5
+	},
+/obj/structure/cable{
+	d1 = 4;
+	d2 = 8;
+	icon_state = "4-8"
+	},
+/obj/structure/table/steel,
+/obj/item/hand_labeler,
+/turf/simulated/floor/shuttle/black,
+/area/ship/tauscoutship/wings/starboard)
+"gr" = (
+/obj/wallframe_spawn/reinforced_phoron/hull,
+/obj/paint/sun,
+/obj/machinery/door/blast/regular/open{
+	dir = 2;
+	id_tag = "xil_shuttle";
+	name = "Blast Doors"
+	},
+/turf/simulated/floor/plating,
+/area/ship/tauscoutshuttle)
+"gt" = (
+/obj/wallframe_spawn/reinforced_phoron/hull,
+/obj/paint/sun,
+/turf/simulated/floor/plating,
+/area/ship/tauscoutshuttle2)
+"gw" = (
+/obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
+	dir = 4
+	},
+/obj/structure/cable{
+	d1 = 4;
+	d2 = 8;
+	icon_state = "4-8"
+	},
+/obj/structure/table/steel,
+/obj/item/tape_roll/tau,
+/turf/simulated/floor/shuttle/black,
+/area/ship/tauscoutship/wings/starboard)
+"gx" = (
+/obj/machinery/atmospherics/pipe/manifold4w/hidden/scrubbers,
+/obj/machinery/atmospherics/pipe/manifold/hidden/supply{
+	dir = 8
+	},
+/obj/structure/cable{
+	d1 = 1;
+	d2 = 2;
+	icon_state = "1-2"
+	},
+/obj/structure/cable{
+	d1 = 2;
+	d2 = 8;
+	icon_state = "2-8"
+	},
+/obj/structure/cable{
+	d1 = 2;
+	d2 = 4;
+	icon_state = "2-4"
+	},
+/turf/simulated/floor/shuttle/black,
+/area/ship/tauscoutship/wings/starboard)
+"gy" = (
+/obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
+	dir = 4
+	},
+/obj/machinery/atmospherics/pipe/simple/hidden/supply{
+	dir = 4
+	},
+/obj/structure/cable{
+	d1 = 4;
+	d2 = 8;
+	icon_state = "4-8"
+	},
+/turf/simulated/floor/shuttle/black,
+/area/ship/tauscoutship/wings/starboard)
+"gz" = (
+/obj/structure/bed/chair/office/comfy/black{
+	dir = 1
+	},
+/turf/simulated/floor/tiled/tau/blue,
+/area/ship/tauscoutship/crew/rec)
+"gA" = (
+/obj/structure/table/woodentable/ebony,
+/obj/item/reagent_containers/food/drinks/glass2/coffeecup{
+	pixel_x = -6
+	},
+/obj/item/pen/blue{
+	pixel_x = 9;
+	pixel_y = 7
+	},
+/obj/item/paper_bin{
+	pixel_x = 5;
+	pixel_y = 4
+	},
+/turf/simulated/floor/tiled/tau/blue,
+/area/ship/tauscoutship/crew/rec)
+"gB" = (
+/obj/machinery/atmospherics/unary/vent_pump/on{
+	dir = 4
+	},
+/obj/structure/reagent_dispensers/watertank,
+/turf/simulated/floor/shuttle/black,
+/area/ship/tauscoutship/wings/starboard)
+"gE" = (
+/obj/structure/table/steel,
+/obj/item/paper_bin{
+	pixel_x = -1;
+	pixel_y = 5
+	},
+/obj/item/pen{
+	pixel_x = 1;
+	pixel_y = 7
+	},
+/turf/simulated/floor/shuttle/black,
+/area/ship/tauscoutship/wings/starboard)
+"gF" = (
+/turf/simulated/floor/tiled/tau/blue,
+/area/ship/tauscoutship/crew/rec)
+"gH" = (
+/obj/structure/cable{
+	d1 = 2;
+	d2 = 8;
+	desc = "A flexible superconducting cable for heavy-duty power transfer. It's been labeled 'chaos reigns'.";
+	icon_state = "2-8"
+	},
+/turf/simulated/floor/tiled/tau/blue,
+/area/ship/tauscoutship/crew/rec)
+"gI" = (
+/obj/machinery/vending/dinnerware,
+/obj/machinery/light/tau{
+	dir = 1;
+	icon_state = "tube1"
+	},
+/turf/simulated/floor/tiled/tau/blue,
+/area/ship/tauscoutship/crew/rec)
+"gK" = (
+/obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
+	dir = 6
+	},
+/obj/machinery/atmospherics/pipe/simple/hidden/supply{
+	dir = 6
+	},
+/obj/structure/cable{
+	d1 = 2;
+	d2 = 4;
+	icon_state = "2-4"
+	},
+/turf/simulated/floor/shuttle/black,
+/area/ship/tauscoutship/wings/starboard)
+"gL" = (
+/obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
+	dir = 4
+	},
+/obj/machinery/atmospherics/pipe/manifold/hidden/supply,
+/obj/structure/cable{
+	d1 = 4;
+	d2 = 8;
+	icon_state = "4-8"
+	},
+/turf/simulated/floor/shuttle/black,
+/area/ship/tauscoutship/wings/starboard)
+"gM" = (
+/obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
+	dir = 9
+	},
+/obj/machinery/atmospherics/pipe/simple/hidden/supply{
+	dir = 9
+	},
+/obj/structure/cable{
+	d1 = 1;
+	d2 = 8;
+	icon_state = "1-8"
+	},
+/turf/simulated/floor/shuttle/black,
+/area/ship/tauscoutship/wings/starboard)
+"gO" = (
+/obj/paint/sun,
+/obj/structure/cable{
+	d2 = 4;
+	icon_state = "0-4"
+	},
+/obj/machinery/pointdefense{
+	initial_id_tag = "Tau"
+	},
+/turf/simulated/wall/ocp_wall,
+/area/ship/tauscoutship/dock)
+"gP" = (
+/obj/machinery/light/tau,
+/obj/item/storage/belt/holster/tau,
+/obj/item/storage/belt/holster/tau,
+/obj/item/storage/belt/holster/tau,
+/obj/item/material/twohanded/ravenor/knife/tau,
+/obj/item/material/twohanded/ravenor/knife/tau,
+/obj/structure/table/warhammer/shrine,
+/turf/simulated/floor/tiled/tau/green,
+/area/ship/tauscoutship/command/armory)
+"gQ" = (
+/obj/item/flora/pottedplantsmall/fern,
+/turf/simulated/floor/shuttle/black,
+/area/ship/tauscoutship/wings/starboard)
+"gS" = (
+/obj/structure/bed/chair/office/comfy/black,
+/turf/simulated/floor/tiled/tau/blue,
+/area/ship/tauscoutship/crew/rec)
+"gT" = (
+/obj/machinery/atmospherics/pipe/simple/hidden/supply{
+	dir = 6
+	},
+/obj/structure/cable{
+	d1 = 1;
+	d2 = 2;
+	icon_state = "1-2"
+	},
+/obj/structure/cable{
+	d1 = 2;
+	d2 = 4;
+	icon_state = "2-4"
+	},
+/turf/simulated/floor/tiled/tau/blue,
+/area/ship/tauscoutship/crew/rec)
+"gU" = (
+/obj/machinery/atmospherics/pipe/simple/hidden/supply{
+	dir = 4
+	},
+/obj/structure/cable{
+	d1 = 4;
+	d2 = 8;
+	icon_state = "4-8"
+	},
+/turf/simulated/floor/tiled/tau/blue,
+/area/ship/tauscoutship/crew/rec)
+"gV" = (
+/obj/machinery/atmospherics/unary/vent_pump/on{
+	dir = 8;
+	level = 2
+	},
+/obj/structure/table/steel,
+/obj/item/reagent_containers/food/drinks/bottle/thoom{
+	pixel_x = 4;
+	pixel_y = 8
+	},
+/obj/item/reagent_containers/food/drinks/bottle/thoom,
+/obj/structure/cable{
+	d1 = 1;
+	d2 = 8;
+	icon_state = "1-8"
+	},
+/turf/simulated/floor/tiled/tau/blue,
+/area/ship/tauscoutship/crew/rec)
+"gX" = (
+/obj/machinery/atmospherics/pipe/simple/hidden/scrubbers,
+/obj/machinery/computer/ship/sensors/skrell{
+	dir = 4
+	},
+/obj/structure/window/reinforced{
+	dir = 8
+	},
+/obj/structure/window/reinforced,
+/turf/simulated/floor/shuttle/black,
+/area/ship/tauscoutship/command/bridge)
+"gY" = (
+/obj/machinery/atmospherics/unary/vent_scrubber/on{
+	dir = 4
+	},
+/turf/simulated/floor/tiled/tau/blue,
+/area/ship/tauscoutship/crew/rec)
+"ha" = (
+/obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
+	dir = 4
+	},
+/obj/structure/bed/chair/office/comfy/black{
+	dir = 4
+	},
+/turf/simulated/floor/tiled/tau/blue,
+/area/ship/tauscoutship/crew/rec)
+"hb" = (
+/obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
+	dir = 4
+	},
+/obj/structure/table/woodentable/ebony,
+/obj/item/toy/plushie/thoom,
+/turf/simulated/floor/tiled/tau/blue,
+/area/ship/tauscoutship/crew/rec)
+"hc" = (
+/obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
+	dir = 4
+	},
+/turf/simulated/floor/tiled/tau/blue,
+/area/ship/tauscoutship/crew/rec)
+"hd" = (
+/obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
+	dir = 10
+	},
+/obj/machinery/atmospherics/pipe/simple/hidden/supply,
+/obj/structure/cable{
+	d1 = 1;
+	d2 = 2;
+	icon_state = "1-2"
+	},
+/turf/simulated/floor/tiled/tau/blue,
+/area/ship/tauscoutship/crew/rec)
+"he" = (
+/obj/structure/table/steel,
+/turf/simulated/floor/tiled/tau/blue,
+/area/ship/tauscoutship/crew/rec)
+"hf" = (
+/obj/structure/table/steel,
+/obj/machinery/chemical_dispenser/bar_soft/full,
+/obj/machinery/light/tau{
+	dir = 4;
+	icon_state = "tube1"
+	},
+/turf/simulated/floor/tiled/tau/red,
+/area/ship/tauscoutship/crew/rec)
+"hi" = (
+/obj/structure/table/steel,
+/obj/item/device/integrated_circuit_printer,
+/obj/item/stack/cable_coil/yellow,
+/obj/structure/window/reinforced{
+	dir = 1;
+	color = "grey"
+	},
+/turf/simulated/floor/tiled/tau/orange,
+/area/ship/tauscoutship/wings/starboard)
+"hk" = (
+/obj/paint/sun,
+/obj/shuttle_landmark/tauscoutship/start,
+/obj/machinery/door/airlock/external/glass{
+	frequency = 1331;
+	id_tag = "xil_scoutship_fore_external";
+	locked = 1
+	},
+/obj/machinery/atmospherics/pipe/simple/hidden/black{
+	dir = 4
+	},
+/obj/machinery/door/blast/regular/open{
+	dir = 4;
+	id_tag = "main_airlock_door"
+	},
+/obj/machinery/access_button/airlock_interior{
+	command = "cycle_exterior";
+	frequency = 1331;
+	master_tag = "xil_scoutship_fore_dock_controller";
+	pixel_x = 24;
+	pixel_y = 12
+	},
+/turf/simulated/floor/shuttle/black,
+/area/ship/tauscoutship/dock)
+"hl" = (
+/obj/structure/hygiene/toilet{
+	dir = 1
+	},
+/obj/structure/curtain/open/privacy,
+/obj/structure/handrail{
+	dir = 1
+	},
+/turf/simulated/floor/tiled/tau/blue,
+/area/ship/tauscoutship/crew/rec)
+"hm" = (
+/obj/structure/table/woodentable/ebony,
+/obj/item/deck/cards{
+	pixel_x = -6;
+	pixel_y = -3
+	},
+/obj/item/reagent_containers/food/drinks/cans/waterbottle{
+	pixel_x = 5
+	},
+/turf/simulated/floor/tiled/tau/blue,
+/area/ship/tauscoutship/crew/rec)
+"hn" = (
+/obj/machinery/atmospherics/pipe/simple/hidden/scrubbers,
+/obj/machinery/atmospherics/pipe/simple/hidden/supply,
+/obj/structure/cable{
+	d1 = 1;
+	d2 = 2;
+	icon_state = "1-2"
+	},
+/turf/simulated/floor/tiled/tau/blue,
+/area/ship/tauscoutship/crew/rec)
+"ho" = (
+/obj/machinery/cooker/oven,
+/obj/machinery/alarm/tau{
+	pixel_y = 22
+	},
+/turf/simulated/floor/tiled/tau/blue,
+/area/ship/tauscoutship/crew/rec)
+"hp" = (
+/obj/machinery/seed_extractor,
+/obj/machinery/light/tau,
+/turf/simulated/floor/tiled/tau/red,
+/area/ship/tauscoutship/crew/labs)
+"hr" = (
+/obj/structure/table/rack/dark,
+/obj/item/stock_parts/capacitor/super,
+/obj/item/stock_parts/capacitor/super,
+/obj/item/stock_parts/capacitor/super,
+/obj/item/stock_parts/manipulator/pico,
+/obj/item/stock_parts/manipulator/pico,
+/obj/item/stock_parts/manipulator/pico,
+/obj/item/stock_parts/matter_bin/super,
+/obj/item/stock_parts/matter_bin/super,
+/obj/item/stock_parts/matter_bin/super,
+/obj/item/stock_parts/console_screen,
+/obj/item/stock_parts/console_screen,
+/obj/item/stock_parts/console_screen,
+/obj/item/stock_parts/micro_laser/ultra,
+/obj/item/stock_parts/micro_laser/ultra,
+/obj/item/stock_parts/micro_laser/ultra,
+/obj/item/stock_parts/computer/tesla_link,
+/obj/item/stock_parts/computer/tesla_link,
+/obj/item/stock_parts/computer/tesla_link,
+/obj/item/stock_parts/scanning_module/phasic,
+/obj/item/stock_parts/subspace/ansible,
+/obj/item/stock_parts/subspace/crystal,
+/obj/item/stock_parts/subspace/filter,
+/obj/item/stock_parts/subspace/transmitter,
+/obj/item/stock_parts/subspace/treatment,
+/obj/item/stock_parts/computer/hard_drive/advanced,
+/obj/item/stock_parts/computer/nano_printer,
+/obj/item/stock_parts/computer/processor_unit/photonic,
+/obj/item/anobattery{
+	pixel_x = -2;
+	pixel_y = -2
+	},
+/obj/item/stock_parts/scanning_module,
+/obj/machinery/light/tau{
+	dir = 1
+	},
+/turf/simulated/floor/tiled/tau/red,
+/area/ship/tauscoutship/crew/labs)
+"hs" = (
+/obj/machinery/anomaly_container,
+/obj/floor_decal/industrial/hatch/red,
+/turf/simulated/floor/tiled/tau/red,
+/area/ship/tauscoutship/crew/labs)
+"ht" = (
+/obj/structure/window/boron_reinforced{
+	dir = 8
+	},
+/obj/structure/reagent_dispensers/coolanttank,
+/turf/simulated/floor/tiled/tau/red,
+/area/ship/tauscoutship/crew/labs)
+"hu" = (
+/obj/machinery/radiocarbon_spectrometer,
+/obj/machinery/light/tau{
+	dir = 1
+	},
+/turf/simulated/floor/tiled/tau/red,
+/area/ship/tauscoutship/crew/labs)
+"hv" = (
+/obj/machinery/atmospherics/unary/vent_pump/on,
+/obj/machinery/computer/ship/navigation,
+/obj/machinery/alarm/tau{
+	pixel_y = 22
+	},
+/turf/simulated/floor/shuttle/black,
+/area/ship/tauscoutship/command/bridge)
+"hx" = (
+/obj/paint/sun,
+/obj/structure/cable{
+	d1 = 4;
+	d2 = 8;
+	icon_state = "4-8"
+	},
+/turf/simulated/wall/ocp_wall,
+/area/ship/tauscoutship/robotics)
+"hy" = (
+/obj/machinery/suspension_gen,
+/turf/simulated/floor/shuttle/black,
+/area/ship/tauscoutshuttle)
+"hz" = (
+/obj/machinery/atmospherics/pipe/simple/hidden/supply{
+	dir = 4
+	},
+/turf/simulated/floor/tiled/tau/red,
+/area/ship/tauscoutship/crew/labs)
+"hA" = (
+/obj/machinery/atmospherics/pipe/simple/hidden/supply{
+	dir = 10
+	},
+/obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
+	dir = 6
+	},
+/turf/simulated/floor/tiled/tau/red,
+/area/ship/tauscoutship/crew/labs)
+"hB" = (
+/obj/structure/flora/pottedplant,
+/turf/simulated/floor/tiled/tau/blue,
+/area/ship/tauscoutship/crew/rec)
+"hF" = (
+/obj/machinery/atmospherics/pipe/simple/hidden/supply,
+/obj/structure/cable{
+	d1 = 4;
+	d2 = 8;
+	icon_state = "4-8"
+	},
+/turf/simulated/floor/shuttle/black,
+/area/ship/tauscoutship/command/bridge)
+"hI" = (
+/obj/structure/flora/pottedplant/unusual,
+/obj/machinery/light/tau{
+	dir = 8;
+	icon_state = "tube1"
+	},
+/turf/simulated/floor/tiled/tau/blue,
+/area/ship/tauscoutship/crew/rec)
+"hJ" = (
+/obj/structure/table/woodentable/ebony,
+/obj/machinery/recharger,
+/turf/simulated/floor/tiled/tau/blue,
+/area/ship/tauscoutship/crew/rec)
+"hL" = (
+/obj/structure/table/woodentable/ebony,
+/obj/item/storage/box/glasses/mug,
+/obj/item/storage/box/glasses/wine{
+	pixel_y = 8
+	},
+/turf/simulated/floor/tiled/tau/blue,
+/area/ship/tauscoutship/crew/rec)
+"hO" = (
+/obj/machinery/smartfridge,
+/turf/simulated/floor/tiled/tau/blue,
+/area/ship/tauscoutship/crew/rec)
+"hP" = (
+/obj/machinery/atmospherics/pipe/simple/hidden/supply{
+	dir = 6
+	},
+/obj/structure/table/rack/dark,
+/obj/item/device/taperecorder,
+/obj/item/device/camera,
+/obj/item/storage/briefcase/crimekit,
+/turf/simulated/floor/tiled/tau/red,
+/area/ship/tauscoutship/crew/labs)
+"hQ" = (
+/obj/machinery/atmospherics/pipe/simple/hidden/supply{
+	dir = 5
+	},
+/obj/structure/table/rack/dark,
+/obj/item/storage/belt/archaeology,
+/obj/item/storage/belt/archaeology,
+/obj/item/pickaxe/xeno/drill/plasma,
+/obj/item/clothing/glasses/hud/science,
+/obj/item/storage/excavation,
+/obj/item/device/scanner/xenobio,
+/obj/item/device/measuring_tape,
+/obj/item/storage/box/evidence,
+/obj/item/device/scanner/mining,
+/turf/simulated/floor/tiled/tau/red,
+/area/ship/tauscoutship/crew/labs)
+"hR" = (
+/obj/machinery/atmospherics/pipe/simple/hidden/scrubbers,
+/obj/machinery/atmospherics/pipe/simple/hidden/supply,
+/obj/structure/cable{
+	d1 = 2;
+	d2 = 4;
+	icon_state = "2-4"
+	},
+/turf/simulated/floor/tiled/tau/red,
+/area/ship/tauscoutship/crew/labs)
+"hS" = (
+/obj/structure/cable{
+	d1 = 4;
+	d2 = 8;
+	icon_state = "4-8"
+	},
+/turf/simulated/floor/tiled/tau/red,
+/area/ship/tauscoutship/crew/labs)
+"hT" = (
+/obj/machinery/power/apc/critical{
+	name = "south bump";
+	pixel_y = -24;
+	req_access = list("ACCESS_TAUSCOUT")
+	},
+/obj/machinery/power/terminal,
+/obj/structure/cable{
+	d2 = 8;
+	icon_state = "0-8"
+	},
+/turf/simulated/floor/tiled/tau/red,
+/area/ship/tauscoutship/crew/labs)
+"hU" = (
+/obj/structure/window/boron_reinforced{
+	dir = 8
+	},
+/obj/structure/closet/toolcloset/excavation,
+/turf/simulated/floor/tiled/tau/red,
+/area/ship/tauscoutship/crew/labs)
+"hX" = (
+/obj/machinery/power/apc/critical{
+	dir = 4;
+	name = "east bump";
+	pixel_x = 24;
+	req_access = list("ACCESS_TAUSCOUT")
+	},
+/obj/machinery/power/terminal{
+	dir = 4
+	},
+/obj/structure/cable{
+	d2 = 2;
+	icon_state = "0-2"
+	},
+/obj/structure/table/woodentable/ebony,
+/obj/item/folder/red{
+	pixel_x = 7
+	},
+/obj/item/reagent_containers/food/drinks/cans/waterbottle{
+	pixel_x = -5;
+	pixel_y = 9
+	},
+/obj/item/reagent_containers/food/drinks/glass2/pint,
+/turf/simulated/floor/shuttle/black,
+/area/ship/tauscoutship/command/bridge)
+"hY" = (
+/obj/machinery/door/airlock{
+	name = "Laboratory"
+	},
+/obj/machinery/atmospherics/pipe/simple/hidden/scrubbers,
+/obj/machinery/atmospherics/pipe/simple/hidden/supply,
+/obj/structure/cable{
+	d1 = 1;
+	d2 = 2;
+	icon_state = "1-2"
+	},
+/obj/machinery/door/firedoor/autoset,
+/turf/simulated/floor/tiled/tau/red,
+/area/ship/tauscoutship/crew/labs)
+"hZ" = (
+/obj/machinery/atmospherics/pipe/simple/hidden/scrubbers,
+/obj/machinery/atmospherics/pipe/simple/hidden/supply,
+/obj/structure/cable{
+	d1 = 1;
+	d2 = 2;
+	icon_state = "1-2"
+	},
+/obj/machinery/door/airlock/multi_tile/glass{
+	name = "Hall"
+	},
+/obj/machinery/door/firedoor/autoset,
+/turf/simulated/floor/shuttle/black,
+/area/ship/tauscoutship/wings/starboard)
+"ia" = (
+/obj/machinery/atmospherics/pipe/simple/hidden/supply,
+/obj/structure/bed/chair/comfy/red{
+	dir = 1
+	},
+/turf/simulated/floor/shuttle/black,
+/area/ship/tauscoutship/command/bridge)
+"ib" = (
+/obj/structure/cable{
+	d1 = 1;
+	d2 = 2;
+	icon_state = "1-2"
+	},
+/turf/simulated/floor/shuttle/black,
+/area/ship/tauscoutship/command/bridge)
+"ic" = (
+/obj/structure/table/woodentable/ebony,
+/obj/item/folder/red,
+/turf/simulated/floor/shuttle/black,
+/area/ship/tauscoutship/command/bridge)
+"id" = (
+/obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
+	dir = 6
+	},
+/obj/machinery/atmospherics/pipe/simple/hidden/supply{
+	dir = 5
+	},
+/obj/machinery/computer/ship/helm{
+	dir = 4
+	},
+/obj/structure/window/reinforced{
+	dir = 8
+	},
+/turf/simulated/floor/shuttle/black,
+/area/ship/tauscoutship/command/bridge)
+"ie" = (
+/obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
+	dir = 4
+	},
+/obj/machinery/atmospherics/pipe/simple/hidden/supply{
+	dir = 4
+	},
+/obj/overmap/visitable/ship/landable/tauscoutship,
+/obj/structure/bed/chair/comfy/red{
+	dir = 8
+	},
+/turf/simulated/floor/shuttle/black,
+/area/ship/tauscoutship/command/bridge)
+"if" = (
+/obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
+	dir = 4
+	},
+/obj/machinery/atmospherics/pipe/simple/hidden/supply{
+	dir = 4
+	},
+/turf/simulated/floor/shuttle/black,
+/area/ship/tauscoutship/command/bridge)
+"ig" = (
+/obj/structure/cable{
+	d1 = 4;
+	d2 = 8;
+	icon_state = "4-8"
+	},
+/obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
+	dir = 4
+	},
+/obj/machinery/atmospherics/pipe/simple/hidden/supply{
+	dir = 4
+	},
+/turf/simulated/floor/shuttle/black,
+/area/ship/tauscoutship/command/bridge)
+"ih" = (
+/obj/structure/cable{
+	d1 = 4;
+	d2 = 8;
+	icon_state = "4-8"
+	},
+/obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
+	dir = 4
+	},
+/obj/machinery/atmospherics/pipe/simple/hidden/supply{
+	dir = 4
+	},
+/obj/structure/cable{
+	d1 = 1;
+	d2 = 4;
+	icon_state = "1-4"
+	},
+/obj/structure/cable{
+	d1 = 2;
+	d2 = 4;
+	icon_state = "2-4"
+	},
+/turf/simulated/floor/shuttle/black,
+/area/ship/tauscoutship/command/bridge)
+"ii" = (
+/obj/machinery/computer/ship/navigation{
+	dir = 4
+	},
+/turf/simulated/floor/shuttle/black,
+/area/ship/tauscoutship/command/bridge{
+	dir = 4
+	})
+"ij" = (
+/obj/machinery/atmospherics/pipe/simple/hidden/scrubbers,
+/turf/simulated/floor/shuttle/black,
+/area/ship/tauscoutship/command/bridge)
+"il" = (
+/turf/simulated/floor/shuttle/black,
+/area/ship/tauscoutship/wings/port)
+"im" = (
+/obj/machinery/atmospherics/pipe/simple/hidden/scrubbers,
+/obj/machinery/atmospherics/pipe/simple/hidden/supply,
+/obj/structure/cable{
+	d1 = 1;
+	d2 = 2;
+	icon_state = "1-2"
+	},
+/turf/simulated/floor/shuttle/black,
+/area/ship/tauscoutship/wings/port)
+"ip" = (
+/obj/machinery/atmospherics/unary/vent_scrubber/on{
+	dir = 1
+	},
+/obj/structure/cable{
+	d1 = 1;
+	d2 = 8;
+	icon_state = "1-8"
+	},
+/turf/simulated/floor/shuttle/black,
+/area/ship/tauscoutship/command/bridge)
+"ir" = (
+/obj/structure/flora/pottedplant/large,
+/turf/simulated/floor/shuttle/black,
+/area/ship/tauscoutship/wings/port)
+"is" = (
+/obj/structure/flora/pottedplant/aquatic,
+/turf/simulated/floor/shuttle/black,
+/area/ship/tauscoutship/wings/port)
+"iu" = (
+/obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
+	dir = 5
+	},
+/obj/machinery/atmospherics/pipe/simple/hidden/supply{
+	dir = 5
+	},
+/obj/structure/cable{
+	d1 = 1;
+	d2 = 4;
+	icon_state = "1-4"
+	},
+/turf/simulated/floor/shuttle/black,
+/area/ship/tauscoutship/wings/port)
+"iv" = (
+/obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
+	dir = 4
+	},
+/obj/machinery/atmospherics/pipe/simple/hidden/supply{
+	dir = 4
+	},
+/obj/structure/cable{
+	d1 = 4;
+	d2 = 8;
+	icon_state = "4-8"
+	},
+/turf/simulated/floor/shuttle/black,
+/area/ship/tauscoutship/wings/port)
+"ix" = (
+/obj/structure/table/steel,
+/obj/item/pen,
+/obj/item/paper_bin{
+	pixel_x = -3;
+	pixel_y = 7
+	},
+/obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
+	dir = 10
+	},
+/obj/machinery/atmospherics/pipe/simple/hidden/supply{
+	dir = 10
+	},
+/obj/structure/cable{
+	d1 = 2;
+	d2 = 8;
+	desc = "A flexible superconducting cable for heavy-duty power transfer. It's been labeled 'chaos reigns'.";
+	icon_state = "2-8"
+	},
+/turf/simulated/floor/shuttle/black,
+/area/ship/tauscoutship/wings/port)
+"iz" = (
+/obj/structure/table/steel,
+/obj/item/folder,
+/obj/item/folder,
+/obj/item/pen,
+/turf/simulated/floor/shuttle/black,
+/area/ship/tauscoutship/wings/port)
+"iE" = (
+/obj/machinery/shipsensors,
+/turf/simulated/floor/reinforced{
+	map_airless = 1
+	},
+/area/ship/tauscoutship/wings/port)
+"iG" = (
+/obj/structure/table/woodentable/ebony,
+/obj/item/spacecash/bundle/c1000,
+/obj/item/spacecash/bundle/c1000,
+/obj/item/spacecash/bundle/c1000,
+/obj/item/spacecash/bundle/c1000,
+/obj/item/spacecash/bundle/c1000,
+/turf/simulated/floor/shuttle/black,
+/area/ship/tauscoutship/wings/port)
+"iH" = (
+/obj/structure/table/woodentable/ebony,
+/obj/random/clipboard,
+/obj/item/pen,
+/turf/simulated/floor/shuttle/black,
+/area/ship/tauscoutship/wings/port)
+"iJ" = (
+/obj/structure/table/steel,
+/obj/item/paper_bin{
+	pixel_x = -3;
+	pixel_y = 7
+	},
+/obj/item/pen,
+/turf/simulated/floor/shuttle/black,
+/area/ship/tauscoutship/wings/port)
+"iL" = (
+/obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
+	dir = 4
+	},
+/obj/machinery/atmospherics/pipe/manifold/hidden/supply{
+	dir = 1
+	},
+/obj/structure/cable{
+	d1 = 4;
+	d2 = 8;
+	icon_state = "4-8"
+	},
+/turf/simulated/floor/shuttle/black,
+/area/ship/tauscoutship/wings/port)
+"iN" = (
+/obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
+	dir = 4
+	},
+/obj/machinery/atmospherics/pipe/simple/hidden/supply{
+	dir = 4
+	},
+/obj/structure/cable{
+	d1 = 4;
+	d2 = 8;
+	icon_state = "4-8"
+	},
+/obj/structure/cable{
+	d1 = 2;
+	d2 = 8;
+	icon_state = "2-8"
+	},
+/turf/simulated/floor/shuttle/black,
+/area/ship/tauscoutship/wings/port)
+"iO" = (
+/obj/machinery/atmospherics/pipe/simple/hidden/supply{
+	dir = 4
+	},
+/obj/machinery/atmospherics/pipe/manifold/hidden/scrubbers{
+	dir = 1
+	},
+/obj/structure/cable{
+	d1 = 4;
+	d2 = 8;
+	icon_state = "4-8"
+	},
+/turf/simulated/floor/shuttle/black,
+/area/ship/tauscoutship/wings/port)
+"iQ" = (
+/obj/structure/table/steel,
+/obj/item/folder,
+/obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
+	dir = 10
+	},
+/obj/machinery/atmospherics/pipe/simple/hidden/supply{
+	dir = 10
+	},
+/obj/structure/cable{
+	d1 = 2;
+	d2 = 8;
+	icon_state = "2-8"
+	},
+/obj/machinery/recharger,
+/turf/simulated/floor/shuttle/black,
+/area/ship/tauscoutship/wings/port)
+"iR" = (
+/obj/machinery/atmospherics/unary/vent_pump/on{
+	dir = 4
+	},
+/turf/simulated/floor/shuttle/black,
+/area/ship/tauscoutship/wings/port)
+"iT" = (
+/obj/structure/cable{
+	d1 = 1;
+	d2 = 2;
+	icon_state = "1-2"
+	},
+/turf/simulated/floor/shuttle/black,
+/area/ship/tauscoutship/wings/port)
+"iV" = (
+/obj/machinery/atmospherics/pipe/simple/hidden/scrubbers,
+/turf/simulated/floor/shuttle/black,
+/area/ship/tauscoutship/wings/port)
+"iW" = (
+/obj/structure/reagent_dispensers/water_cooler{
+	dir = 4
+	},
+/turf/simulated/floor/shuttle/black,
+/area/ship/tauscoutship/wings/port)
+"iY" = (
+/obj/machinery/atmospherics/unary/vent_scrubber/on{
+	dir = 1
+	},
+/turf/simulated/floor/shuttle/black,
+/area/ship/tauscoutship/wings/port)
+"iZ" = (
+/obj/machinery/atmospherics/pipe/manifold/hidden/scrubbers{
+	dir = 8
+	},
+/obj/machinery/atmospherics/pipe/manifold/hidden/supply{
+	dir = 8
+	},
+/obj/structure/cable{
+	d1 = 1;
+	d2 = 2;
+	icon_state = "1-2"
+	},
+/obj/structure/cable{
+	d1 = 1;
+	d2 = 4;
+	icon_state = "1-4"
+	},
+/turf/simulated/floor/shuttle/black,
+/area/ship/tauscoutship/wings/port)
+"jd" = (
+/obj/machinery/atmospherics/pipe/simple/hidden/supply{
+	dir = 6
+	},
+/obj/structure/cable{
+	d1 = 4;
+	d2 = 8;
+	icon_state = "4-8"
+	},
+/turf/simulated/floor/tiled/tau/green,
+/area/ship/tauscoutship/robotics)
+"jf" = (
+/obj/machinery/atmospherics/pipe/simple/hidden/scrubbers,
+/obj/machinery/atmospherics/pipe/simple/hidden/supply{
+	dir = 9
+	},
+/obj/structure/cable{
+	d1 = 1;
+	d2 = 2;
+	icon_state = "1-2"
+	},
+/obj/structure/cable{
+	d1 = 1;
+	d2 = 8;
+	icon_state = "1-8"
+	},
+/turf/simulated/floor/tiled/tau/green,
+/area/ship/tauscoutship/robotics)
+"jg" = (
+/turf/simulated/floor/shuttle/black,
+/area/ship/tauscoutship/dock)
+"jh" = (
+/obj/machinery/atmospherics/pipe/simple/hidden/scrubbers,
+/obj/machinery/atmospherics/pipe/manifold/hidden/supply{
+	dir = 4
+	},
+/obj/structure/cable{
+	d1 = 1;
+	d2 = 2;
+	icon_state = "1-2"
+	},
+/turf/simulated/floor/shuttle/black,
+/area/ship/tauscoutship/corridor)
+"ji" = (
+/obj/machinery/atmospherics/unary/vent_scrubber/on{
+	dir = 1
+	},
+/obj/structure/cable{
+	d1 = 1;
+	d2 = 4;
+	icon_state = "1-4"
+	},
+/turf/simulated/floor/tiled/tau/green,
+/area/ship/tauscoutship/robotics)
+"jn" = (
+/obj/machinery/cryopod{
+	dir = 4
+	},
+/obj/machinery/computer/cryopod{
+	pixel_x = -32
+	},
+/turf/simulated/floor/tiled/tau/blue,
+/area/ship/tauscoutship/crew/quarters)
+"jo" = (
+/obj/structure/table/rack/dark,
+/obj/item/tank/oxygen,
+/obj/item/tank/oxygen,
+/obj/item/tank/oxygen,
+/obj/item/clothing/mask/breath,
+/obj/item/clothing/mask/breath,
+/obj/item/clothing/mask/breath,
+/obj/item/inflatable_dispenser,
+/turf/simulated/floor/tiled/tau/green,
+/area/ship/tauscoutship/forestorage)
+"jp" = (
+/obj/machinery/atmospherics/unary/vent_pump/on{
+	dir = 4
+	},
+/turf/simulated/floor/tiled/tau/green,
+/area/ship/tauscoutship/forestorage)
+"jq" = (
+/obj/machinery/atmospherics/pipe/simple/hidden/supply{
+	dir = 9
+	},
+/obj/machinery/light/tau{
+	dir = 4
+	},
+/obj/machinery/portable_atmospherics/powered/pump/filled,
+/turf/simulated/floor/tiled/tau/green,
+/area/ship/tauscoutship/forestorage)
+"jr" = (
+/obj/machinery/atmospherics/pipe/simple/hidden/supply,
+/obj/machinery/computer/shuttle_control/explore/tauscoutship{
+	dir = 4
+	},
+/obj/structure/window/reinforced{
+	dir = 8
+	},
+/obj/structure/window/reinforced{
+	dir = 1;
+	color = "grey"
+	},
+/turf/simulated/floor/shuttle/black,
+/area/ship/tauscoutship/command/bridge)
+"js" = (
+/obj/structure/cable/cyan{
+	d1 = 1;
+	d2 = 4;
+	icon_state = "1-4"
+	},
+/turf/simulated/floor/shuttle/black,
+/area/ship/tauscoutshuttle2)
+"ju" = (
+/obj/structure/closet/secure_closet/brig{
+	id = "Cell 1";
+	name = "Cell Locker";
+	req_access = list("ACCESS_TAUSCOUT")
+	},
+/obj/machinery/atmospherics/pipe/manifold/hidden/supply{
+	dir = 4
+	},
+/obj/machinery/atmospherics/pipe/manifold/hidden/scrubbers{
+	dir = 4
+	},
+/obj/machinery/light/tau{
+	dir = 8
+	},
+/turf/simulated/floor/shuttle/black,
+/area/ship/tauscoutship/dock)
+"jx" = (
+/obj/machinery/light/tau{
+	dir = 4
+	},
+/obj/structure/reagent_dispensers/water_cooler{
+	dir = 1
+	},
+/turf/simulated/floor/tiled/tau/blue,
+/area/ship/tauscoutship/crew/quarters)
+"jB" = (
+/obj/machinery/vending/engivend{
+	scan_id = 0
+	},
+/obj/machinery/light/tau{
+	dir = 1
+	},
+/turf/simulated/floor/tiled/tau/green,
+/area/ship/tauscoutship/robotics)
+"jD" = (
+/obj/structure/table/rack/dark,
+/obj/structure/window/basic{
+	dir = 8
+	},
+/obj/floor_decal/industrial/outline/yellow,
+/obj/item/stack/material/aluminium/fifty,
+/obj/item/stack/material/aluminium/fifty,
+/turf/simulated/floor/tiled/tau/green,
+/area/ship/tauscoutship/robotics)
+"jE" = (
+/obj/structure/table/rack/dark,
+/obj/item/stack/material/steel/fifty,
+/obj/item/stack/material/steel/fifty,
+/obj/item/stack/material/steel/fifty,
+/obj/floor_decal/industrial/outline/yellow,
+/turf/simulated/floor/tiled/tau/green,
+/area/ship/tauscoutship/robotics)
+"jF" = (
+/obj/structure/table/rack/dark,
+/obj/structure/window/basic,
+/obj/structure/window/basic{
+	dir = 8
+	},
+/obj/item/stack/material/plasteel/fifty,
+/obj/floor_decal/industrial/outline/yellow,
+/turf/simulated/floor/tiled/tau/green,
+/area/ship/tauscoutship/robotics)
+"jG" = (
+/obj/structure/table/rack/dark,
+/obj/floor_decal/industrial/outline/yellow,
+/obj/item/stack/material/glass/reinforced/fifty,
+/obj/item/stack/material/glass/reinforced/fifty,
+/turf/simulated/floor/tiled/tau/green,
+/area/ship/tauscoutship/robotics)
+"jO" = (
+/obj/machinery/power/terminal{
+	dir = 4
+	},
+/obj/machinery/power/apc/critical{
+	dir = 4;
+	name = "east bump";
+	pixel_x = 24;
+	req_access = list("ACCESS_TAUSCOUT")
+	},
+/obj/structure/cable{
+	d2 = 8;
+	icon_state = "0-8"
+	},
+/turf/simulated/floor/tiled/tau/green,
+/area/ship/tauscoutship/robotics)
+"jP" = (
+/obj/structure/table/rack/dark,
+/obj/machinery/light/tau{
+	dir = 8
+	},
+/obj/item/rig/hazard,
+/obj/item/rig_module/electrowarfare_suite,
+/obj/item/rig_module/personal_shield,
+/obj/item/rig_module/vision/multi,
+/obj/item/rig_module/datajack,
+/obj/item/rig_module/ai_container,
+/obj/structure/cable{
+	d1 = 1;
+	d2 = 2;
+	icon_state = "1-2"
+	},
+/turf/simulated/floor/tiled/tau/green,
+/area/ship/tauscoutship/robotics)
+"jQ" = (
+/obj/structure/window/boron_reinforced{
+	dir = 1
+	},
+/turf/simulated/floor/tiled/tau/green,
+/area/ship/tauscoutship/robotics)
+"jU" = (
+/obj/structure/table/rack/dark,
+/obj/structure/window/basic,
+/obj/floor_decal/industrial/outline/yellow,
+/obj/item/stack/material/glass/boron_reinforced/ten,
+/turf/simulated/floor/tiled/tau/green,
+/area/ship/tauscoutship/robotics)
+"jV" = (
+/obj/structure/table/rack/dark,
+/obj/structure/window/basic,
+/obj/item/stack/material/titanium/fifty,
+/obj/floor_decal/industrial/outline/yellow,
+/turf/simulated/floor/tiled/tau/green,
+/area/ship/tauscoutship/robotics)
+"jW" = (
+/obj/structure/table/rack/dark,
+/obj/item/rig/hazmat,
+/obj/item/rig_module/mounted/energy/energy_blade,
+/obj/item/rig_module/vision/meson,
+/obj/item/rig_module/device/multitool/skrell,
+/obj/item/rig_module/device/clustertool/skrell,
+/turf/simulated/floor/tiled/tau/green,
+/area/ship/tauscoutship/robotics)
+"kc" = (
+/obj/structure/table/woodentable/ebony,
+/obj/item/storage/firstaid/adv{
+	pixel_x = -9;
+	pixel_y = -2
+	},
+/obj/item/storage/firstaid/adv{
+	pixel_x = -9;
+	pixel_y = 10
+	},
+/turf/simulated/floor/tiled/tau/red,
+/area/ship/tauscoutship/crew/medbay)
+"kd" = (
+/obj/paint/sun,
+/obj/structure/cable{
+	d1 = 1;
+	d2 = 2;
+	icon_state = "1-2"
+	},
+/turf/simulated/wall/ocp_wall,
+/area/ship/tauscoutship/command/bridge)
+"ke" = (
+/obj/structure/table/rack/dark,
+/obj/item/tank/jetpack/carbondioxide,
+/obj/random/loot/basicarmorbundle,
+/turf/simulated/floor/tiled/tau/green,
+/area/ship/tauscoutship/robotics)
+"kh" = (
+/obj/structure/table/rack/dark,
+/obj/structure/window/boron_reinforced{
+	dir = 4
+	},
+/obj/item/tank/jetpack/oxygen,
+/turf/simulated/floor/tiled/tau/green,
+/area/ship/tauscoutship/robotics)
+"kj" = (
+/obj/machinery/atmospherics/pipe/simple/hidden/scrubbers,
+/obj/paint/sun,
+/turf/simulated/wall/ocp_wall,
+/area/ship/tauscoutshuttle2)
+"km" = (
+/obj/structure/table/rack/dark,
+/obj/random/loot/tech2,
+/obj/random/loot/tech2,
+/obj/random/loot/valuableloot,
+/obj/random/loot/valuableloot,
+/turf/simulated/floor/tiled/tau/green,
+/area/ship/tauscoutship/robotics)
+"kn" = (
+/obj/machinery/alarm/tau{
+	pixel_y = 22
+	},
+/turf/simulated/floor/shuttle/black,
+/area/ship/tauscoutship/dock)
+"kq" = (
+/turf/simulated/floor/shuttle/black,
+/area/ship/tauscoutship/corridor)
+"kr" = (
+/obj/machinery/atmospherics/pipe/simple/hidden/scrubbers,
+/obj/machinery/atmospherics/pipe/simple/hidden/supply,
+/obj/structure/cable{
+	d1 = 1;
+	d2 = 2;
+	icon_state = "1-2"
+	},
+/turf/simulated/floor/shuttle/black,
+/area/ship/tauscoutship/corridor)
+"ks" = (
+/obj/structure/cable{
+	d1 = 4;
+	d2 = 8;
+	icon_state = "4-8"
+	},
+/obj/machinery/door/airlock/multi_tile/glass/command{
+	dir = 8;
+	id_tag = "mainbridge";
+	name = "Bridge Access"
+	},
+/obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
+	dir = 4
+	},
+/obj/machinery/atmospherics/pipe/simple/hidden/supply{
+	dir = 4
+	},
+/obj/machinery/door/firedoor/autoset,
+/turf/simulated/floor/shuttle/black,
+/area/ship/tauscoutship/command/bridge)
+"kt" = (
+/obj/structure/cable{
+	d1 = 4;
+	d2 = 8;
+	icon_state = "4-8"
+	},
+/obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
+	dir = 4
+	},
+/obj/machinery/atmospherics/pipe/simple/hidden/supply{
+	dir = 4
+	},
+/turf/simulated/floor/shuttle/black,
+/area/ship/tauscoutship/corridor)
+"ku" = (
+/obj/structure/cable{
+	d1 = 4;
+	d2 = 8;
+	icon_state = "4-8"
+	},
+/obj/machinery/atmospherics/pipe/manifold/hidden/scrubbers{
+	dir = 1
+	},
+/obj/structure/cable{
+	d1 = 2;
+	d2 = 4;
+	icon_state = "2-4"
+	},
+/obj/machinery/atmospherics/pipe/manifold/hidden/supply{
+	dir = 1
+	},
+/turf/simulated/floor/shuttle/black,
+/area/ship/tauscoutship/corridor)
+"kv" = (
+/obj/structure/cable{
+	d1 = 4;
+	d2 = 8;
+	icon_state = "4-8"
+	},
+/obj/machinery/atmospherics/pipe/manifold4w/hidden/scrubbers,
+/obj/machinery/atmospherics/pipe/manifold4w/hidden/supply,
+/obj/structure/cable{
+	d1 = 2;
+	d2 = 4;
+	icon_state = "2-4"
+	},
+/obj/structure/cable{
+	d1 = 1;
+	d2 = 4;
+	icon_state = "1-4"
+	},
+/turf/simulated/floor/shuttle/black,
+/area/ship/tauscoutship/corridor)
+"kw" = (
+/obj/structure/cable{
+	d1 = 4;
+	d2 = 8;
+	icon_state = "4-8"
+	},
+/obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
+	dir = 4
+	},
+/obj/machinery/atmospherics/pipe/simple/hidden/supply{
+	dir = 4
+	},
+/obj/structure/cable{
+	d1 = 2;
+	d2 = 4;
+	icon_state = "2-4"
+	},
+/turf/simulated/floor/shuttle/black,
+/area/ship/tauscoutship/corridor)
+"kx" = (
+/obj/structure/cable{
+	d1 = 4;
+	d2 = 8;
+	icon_state = "4-8"
+	},
+/obj/machinery/atmospherics/pipe/manifold/hidden/scrubbers{
+	dir = 1
+	},
+/obj/machinery/atmospherics/pipe/manifold/hidden/supply{
+	dir = 1
+	},
+/obj/structure/cable{
+	d1 = 2;
+	d2 = 4;
+	icon_state = "2-4"
+	},
+/turf/simulated/floor/shuttle/black,
+/area/ship/tauscoutship/corridor)
+"ky" = (
+/obj/structure/cable{
+	d1 = 4;
+	d2 = 8;
+	icon_state = "4-8"
+	},
+/obj/machinery/atmospherics/pipe/manifold/hidden/scrubbers,
+/obj/machinery/atmospherics/pipe/manifold/hidden/supply,
+/obj/structure/cable{
+	d1 = 1;
+	d2 = 4;
+	icon_state = "1-4"
+	},
+/turf/simulated/floor/shuttle/black,
+/area/ship/tauscoutship/corridor)
+"kz" = (
+/obj/structure/cable{
+	d1 = 4;
+	d2 = 8;
+	icon_state = "4-8"
+	},
+/obj/machinery/atmospherics/pipe/manifold4w/hidden/scrubbers,
+/obj/machinery/atmospherics/pipe/manifold4w/hidden/supply,
+/obj/structure/cable{
+	d1 = 1;
+	d2 = 4;
+	icon_state = "1-4"
+	},
+/obj/structure/cable{
+	d1 = 2;
+	d2 = 4;
+	icon_state = "2-4"
+	},
+/turf/simulated/floor/shuttle/black,
+/area/ship/tauscoutship/corridor)
+"kA" = (
+/obj/machinery/atmospherics/unary/vent_scrubber/on{
+	dir = 4
+	},
+/turf/simulated/floor/shuttle/black,
+/area/ship/tauscoutship/corridor)
+"kB" = (
+/obj/machinery/atmospherics/pipe/manifold/hidden/scrubbers{
+	dir = 4
+	},
+/obj/machinery/atmospherics/pipe/simple/hidden/supply,
+/obj/structure/cable{
+	d1 = 1;
+	d2 = 2;
+	icon_state = "1-2"
+	},
+/turf/simulated/floor/shuttle/black,
+/area/ship/tauscoutship/corridor)
+"kE" = (
+/obj/structure/cable{
+	d2 = 2;
+	icon_state = "0-2"
+	},
+/obj/machinery/pointdefense{
+	initial_id_tag = "Tau"
+	},
+/turf/simulated/floor,
+/area/ship/tauscoutship/command/bridge)
+"kF" = (
+/obj/machinery/ion_engine{
+	dir = 8
+	},
+/turf/simulated/floor/reinforced,
+/area/ship/tauscoutship/command/armory)
+"kG" = (
+/obj/landmark/map_data,
+/obj/overmap/visitable/sector/tauscoutspace,
+/turf/space,
+/area/space)
+"kH" = (
+/obj/machinery/atmospherics/pipe/manifold/hidden/supply{
+	dir = 1
+	},
+/obj/structure/cable/cyan{
+	d1 = 1;
+	d2 = 4;
+	icon_state = "1-4"
+	},
+/obj/structure/cable/yellow{
+	d1 = 1;
+	d2 = 2;
+	icon_state = "1-2"
+	},
+/turf/simulated/floor/shuttle/black,
+/area/ship/tauscoutshuttle)
+"kI" = (
+/obj/structure/cable/yellow{
+	d1 = 1;
+	d2 = 2;
+	icon_state = "1-2"
+	},
+/turf/simulated/floor/shuttle/black,
+/area/ship/tauscoutshuttle)
+"kQ" = (
+/obj/machinery/atmospherics/unary/vent_pump/on{
+	dir = 8;
+	level = 2
+	},
+/obj/machinery/light/tau{
+	dir = 1
+	},
+/turf/simulated/floor/shuttle/black,
+/area/ship/tauscoutshuttle)
+"kR" = (
+/obj/structure/table/steel,
+/obj/item/device/scanner/spectrometer/adv,
+/obj/item/device/scanner/reagent,
+/obj/machinery/recharger,
+/turf/simulated/floor/tiled/tau/red,
+/area/ship/tauscoutship/crew/labs)
+"kV" = (
+/obj/machinery/light/tau,
+/obj/structure/table/woodentable/ebony,
+/obj/item/paper_bin{
+	pixel_x = 5;
+	pixel_y = 4
+	},
+/obj/item/pen,
+/obj/item/storage/toolbox/emergency,
+/obj/item/device/binoculars{
+	pixel_y = 9
+	},
+/turf/simulated/floor/shuttle/black,
+/area/ship/tauscoutship/command/bridge)
+"kZ" = (
+/obj/overmap/visitable/ship/landable/tauscoutshuttle,
+/obj/structure/cable/cyan{
+	d1 = 1;
+	d2 = 2;
+	icon_state = "1-2"
+	},
+/obj/structure/cable/yellow{
+	d1 = 1;
+	d2 = 2;
+	icon_state = "1-2"
+	},
+/turf/simulated/floor/shuttle/black,
+/area/ship/tauscoutshuttle)
+"la" = (
+/obj/machinery/power/apc/critical{
+	dir = 1;
+	name = "north bump";
+	pixel_y = 24;
+	req_access = list("ACCESS_TAUSCOUT")
+	},
+/obj/machinery/power/terminal{
+	dir = 1
+	},
+/obj/structure/cable{
+	d2 = 4;
+	icon_state = "0-4"
+	},
+/turf/simulated/floor/tiled/tau/blue,
+/area/ship/tauscoutship/crew/rec)
+"lc" = (
+/obj/machinery/atmospherics/pipe/simple/hidden/scrubbers,
+/obj/machinery/atmospherics/pipe/simple/hidden/supply,
+/obj/structure/cable{
+	d1 = 1;
+	d2 = 2;
+	icon_state = "1-2"
+	},
+/obj/machinery/door/airlock/multi_tile/glass{
+	name = "Hall"
+	},
+/obj/machinery/door/firedoor/autoset,
+/turf/simulated/floor/shuttle/black,
+/area/ship/tauscoutship/dock)
+"li" = (
+/obj/machinery/light/tau{
+	dir = 8;
+	icon_state = "tube1"
+	},
+/turf/simulated/floor/tiled/tau/blue,
+/area/ship/tauscoutship/crew/rec)
+"lq" = (
+/obj/structure/cable/cyan{
+	d1 = 4;
+	d2 = 8;
+	icon_state = "4-8"
+	},
+/turf/simulated/floor/shuttle/black,
+/area/ship/tauscoutshuttle2)
+"ly" = (
+/obj/machinery/atmospherics/pipe/simple/hidden/supply,
+/obj/structure/cable/yellow{
+	d1 = 1;
+	d2 = 2;
+	icon_state = "1-2"
+	},
+/turf/simulated/floor/shuttle/black,
+/area/ship/tauscoutshuttle)
+"lG" = (
+/obj/structure/bed/padded,
+/obj/item/bedsheet/brown,
+/turf/simulated/floor/shuttle/black,
+/area/ship/tauscoutship/dock)
+"lQ" = (
+/obj/structure/bed/chair/comfy/yellow{
+	dir = 1
+	},
+/turf/simulated/floor/tiled/tau/orange,
+/area/ship/tauscoutship/wings/starboard)
+"mi" = (
+/obj/machinery/door/airlock{
+	name = "Shuttle Hangar"
+	},
+/obj/shuttle_landmark/tauscoutshuttle/start,
+/turf/simulated/floor/shuttle/black,
+/area/ship/tauscoutship/wings/starboard)
+"mn" = (
+/obj/machinery/power/smes/buildable/max_cap_in_out,
+/obj/structure/cable/cyan{
+	d2 = 2;
+	icon_state = "0-2"
+	},
+/turf/simulated/floor/shuttle/black,
+/area/ship/tauscoutshuttle)
+"mt" = (
+/obj/structure/closet/cabinet,
+/obj/item/clothing/accessory/storage/black_vest,
+/obj/machinery/light/tau{
+	dir = 4
+	},
+/obj/item/device/radio/headset/map_preset/tauscoutship,
+/obj/item/device/radio/hailing,
+/obj/item/clothing/accessory/storage/holster/thigh,
+/turf/simulated/floor/tiled/tau/blue,
+/area/ship/tauscoutship/crew/quarters)
+"mx" = (
+/obj/machinery/light/tau,
+/turf/simulated/floor/tiled/tau/green,
+/area/ship/tauscoutship/robotics)
+"my" = (
+/obj/machinery/door/airlock/security{
+	name = "Brig"
+	},
+/obj/machinery/door/firedoor/autoset,
+/turf/simulated/floor/shuttle/black,
+/area/ship/tauscoutship/dock)
+"mz" = (
+/obj/machinery/computer/shuttle_control/explore/tauscoutshuttle{
+	dir = 4
+	},
+/turf/simulated/floor/shuttle/black,
+/area/ship/tauscoutshuttle)
+"mI" = (
+/obj/paint/sun,
+/turf/simulated/wall/ocp_wall,
+/area/ship/tauscoutship/maintenance/power)
+"mL" = (
+/obj/machinery/computer/operating,
+/obj/machinery/light/tau{
+	dir = 1
+	},
+/turf/simulated/floor/tiled/tau/red,
+/area/ship/tauscoutship/crew/medbay)
+"mR" = (
+/obj/structure/cable/cyan{
+	d1 = 1;
+	d2 = 2;
+	icon_state = "1-2"
+	},
+/obj/structure/cable/yellow{
+	d1 = 1;
+	d2 = 2;
+	icon_state = "1-2"
+	},
+/obj/machinery/atmospherics/pipe/simple/hidden/supply,
+/obj/overmap/visitable/ship/landable/tauscoutshuttle2,
+/turf/simulated/floor/shuttle/black,
+/area/ship/tauscoutshuttle2)
+"nc" = (
+/obj/machinery/atmospherics/unary/vent_pump/on{
+	dir = 8;
+	level = 2
+	},
+/turf/simulated/floor/tiled/tau/red,
+/area/ship/tauscoutship/crew/labs)
+"ng" = (
+/obj/machinery/light/tau{
+	dir = 1
+	},
+/turf/simulated/floor/shuttle/black,
+/area/ship/tauscoutship/dock)
+"ni" = (
+/obj/machinery/atmospherics/unary/vent_pump/high_volume/shuttle{
+	id_tag = "xil_shuttle_pump_out_internal"
+	},
+/obj/machinery/embedded_controller/radio/airlock/docking_port{
+	cycle_to_external_air = 1;
+	frequency = 1332;
+	id_tag = "xil_shuttle";
+	pixel_y = -24;
+	req_access = list("ACCESS_TAUSCOUT");
+	tag_exterior_sensor = "xil_shuttle_sensor_external"
+	},
+/turf/simulated/floor/shuttle/black,
+/area/ship/tauscoutshuttle2)
+"nj" = (
+/obj/machinery/atmospherics/pipe/simple/hidden/scrubbers,
+/obj/machinery/atmospherics/pipe/simple/hidden/supply,
+/obj/structure/cable{
+	d1 = 1;
+	d2 = 2;
+	icon_state = "1-2"
+	},
+/obj/machinery/door/airlock/glass/civilian{
+	name = "Living Area"
+	},
+/obj/machinery/door/firedoor/autoset,
+/turf/simulated/floor/tiled/tau/blue,
+/area/ship/tauscoutship/crew/rec)
+"nr" = (
+/obj/structure/cable{
+	d1 = 4;
+	d2 = 8;
+	icon_state = "4-8"
+	},
+/obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
+	dir = 4
+	},
+/obj/machinery/atmospherics/pipe/simple/hidden/supply{
+	dir = 4
+	},
+/obj/machinery/door/airlock/engineering,
+/obj/machinery/door/firedoor/autoset,
+/turf/simulated/floor/tiled/tau/orange,
+/area/ship/tauscoutship/maintenance/power)
+"nw" = (
+/obj/machinery/light/tau,
+/obj/machinery/radio_beacon,
+/turf/simulated/floor/tiled/tau/red,
+/area/ship/tauscoutship/command/bridge)
+"nD" = (
+/obj/machinery/atmospherics/portables_connector{
+	dir = 1
+	},
+/obj/machinery/portable_atmospherics/canister/empty,
+/turf/simulated/floor/shuttle/black,
+/area/ship/tauscoutshuttle)
+"nG" = (
+/obj/structure/table/rack/dark,
+/obj/item/storage/box/lights/tubes/tau,
+/obj/item/storage/box/lights/tubes/tau,
+/turf/simulated/floor/tiled/tau/green,
+/area/ship/tauscoutship/robotics)
+"nK" = (
+/obj/machinery/atmospherics/pipe/simple/hidden/supply{
+	dir = 4
+	},
+/obj/structure/bed/chair/warhammer/stoolw,
+/obj/structure/cable{
+	d1 = 4;
+	d2 = 8;
+	icon_state = "4-8"
+	},
+/turf/simulated/floor/tiled/tau/blue,
+/area/ship/tauscoutship/crew/rec)
+"oa" = (
+/obj/machinery/door/airlock/external/bolted_open{
+	frequency = 1332;
+	id_tag = "xil_shuttle_outer";
+	name = "Shuttle One Airlock";
+	locked = 0
+	},
+/obj/structure/cable/yellow{
+	d1 = 1;
+	d2 = 2;
+	icon_state = "1-2"
+	},
+/obj/machinery/access_button/airlock_exterior{
+	frequency = 1332;
+	master_tag = "xil_shuttle";
+	pixel_x = 32;
+	pixel_y = 7;
+	req_access = list("ACCESS_TAUSCOUT")
+	},
+/turf/simulated/floor/shuttle/black,
+/area/ship/tauscoutshuttle2)
+"oj" = (
+/obj/machinery/light/tau,
+/turf/simulated/floor/shuttle/black,
+/area/ship/tauscoutship/wings/starboard)
+"or" = (
+/obj/structure/table/woodentable/ebony,
+/obj/item/reagent_containers/food/condiment/psilocybin{
+	pixel_x = 4;
+	pixel_y = 4
+	},
+/obj/item/reagent_containers/food/condiment/mindbreaker,
+/obj/machinery/light/tau,
+/turf/simulated/floor/tiled/tau/blue,
+/area/ship/tauscoutship/crew/rec)
+"ot" = (
+/obj/machinery/atmospherics/unary/vent_pump/high_volume/shuttle{
+	dir = 1;
+	id_tag = "xil_shuttle_pump"
+	},
+/obj/structure/cable/yellow{
+	d1 = 1;
+	d2 = 2;
+	icon_state = "1-2"
+	},
+/turf/simulated/floor/shuttle/black,
+/area/ship/tauscoutshuttle)
+"oB" = (
+/obj/machinery/atmospherics/portables_connector{
+	dir = 1
+	},
+/obj/floor_decal/industrial/outline/blue,
+/turf/simulated/floor/tiled/tau/orange,
+/area/ship/tauscoutship/maintenance/atmos)
+"pa" = (
+/obj/structure/cable/cyan{
+	d1 = 4;
+	d2 = 8;
+	icon_state = "4-8"
+	},
+/obj/machinery/atmospherics/pipe/manifold/visible/red{
+	dir = 1
+	},
+/obj/machinery/meter,
+/turf/simulated/floor/shuttle/black,
+/area/ship/tauscoutshuttle)
+"pb" = (
+/obj/machinery/atmospherics/pipe/manifold/hidden/cyan{
+	dir = 4
+	},
+/turf/simulated/floor/shuttle/black,
+/area/ship/tauscoutship/dock)
+"pe" = (
+/obj/machinery/power/terminal{
+	dir = 4
+	},
+/obj/structure/cable/green,
+/obj/machinery/light/tau,
+/turf/simulated/floor/tiled/tau/orange,
+/area/ship/tauscoutship/maintenance/power)
+"pj" = (
+/obj/machinery/computer/ship/navigation{
+	dir = 8
+	},
+/obj/structure/window/reinforced,
+/obj/structure/window/reinforced{
+	dir = 4
+	},
+/turf/simulated/floor/shuttle/black,
+/area/ship/tauscoutship/command/bridge)
+"pm" = (
+/obj/machinery/atmospherics/pipe/simple/hidden/cyan{
+	dir = 4
+	},
+/obj/structure/cable{
+	d1 = 1;
+	d2 = 2;
+	icon_state = "1-2"
+	},
+/turf/simulated/floor/shuttle/black,
+/area/ship/tauscoutship/dock)
+"py" = (
+/obj/machinery/light/tau,
+/turf/simulated/floor/tiled/tau/red,
+/area/ship/tauscoutship/crew/labs)
+"pz" = (
+/obj/machinery/atmospherics/unary/vent_pump/high_volume/shuttle{
+	dir = 1;
+	id_tag = "xil_shuttle_pump"
+	},
+/obj/machinery/airlock_sensor{
+	frequency = 1331;
+	id_tag = "xil_shuttle_sensor";
+	pixel_y = 22
+	},
+/turf/simulated/floor/shuttle/black,
+/area/ship/tauscoutshuttle)
+"pK" = (
+/obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
+	dir = 4
+	},
+/obj/machinery/atmospherics/pipe/simple/hidden/supply{
+	dir = 4
+	},
+/turf/simulated/floor/tiled/tau/blue,
+/area/ship/tauscoutship/crew/quarters)
+"pY" = (
+/obj/wallframe_spawn/reinforced,
+/obj/paint/sun,
+/turf/simulated/floor/tiled/tau/white,
+/area/ship/tauscoutship/crew/medbay)
+"qe" = (
+/turf/simulated/floor/shuttle/black,
+/area/ship/tauscoutship/crew/quarters)
+"qm" = (
+/obj/structure/cable{
+	d1 = 1;
+	d2 = 2;
+	icon_state = "1-2"
+	},
+/obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
+	dir = 9
+	},
+/obj/machinery/atmospherics/pipe/simple/hidden/supply{
+	dir = 9
+	},
+/turf/simulated/floor/tiled/tau/blue,
+/area/ship/tauscoutship/crew/quarters)
+"qs" = (
+/obj/machinery/light/tau{
+	dir = 8
+	},
+/obj/structure/flora/pottedplant/aquatic,
+/obj/structure/cable{
+	d1 = 1;
+	d2 = 2;
+	icon_state = "1-2"
+	},
+/turf/simulated/floor/shuttle/black,
+/area/ship/tauscoutship/dock)
+"qu" = (
+/obj/machinery/door/airlock/glass{
+	name = "Gym"
+	},
+/obj/machinery/door/firedoor/autoset,
+/obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
+	dir = 4
+	},
+/obj/machinery/atmospherics/pipe/simple/hidden/supply{
+	dir = 4
+	},
+/turf/simulated/floor/shuttle/black,
+/area/ship/tauscoutship/crew/quarters)
+"qC" = (
+/obj/structure/table/rack/dark,
+/obj/item/inflatable_dispenser,
+/obj/item/inflatable_dispenser,
+/obj/item/inflatable_dispenser,
+/obj/item/inflatable_dispenser,
+/obj/machinery/light/tau{
+	dir = 8
+	},
+/obj/structure/cable{
+	d1 = 4;
+	d2 = 8;
+	icon_state = "4-8"
+	},
+/turf/simulated/floor/tiled/tau/green,
+/area/ship/tauscoutship/robotics)
+"qD" = (
+/obj/machinery/light/tau{
+	dir = 1;
+	icon_state = "tube1"
+	},
+/turf/simulated/floor/tiled/tau/blue,
+/area/ship/tauscoutship/crew/quarters)
+"qG" = (
+/obj/machinery/light/tau,
+/turf/simulated/floor/shuttle/black,
+/area/ship/tauscoutship/wings/port)
+"qM" = (
+/obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
+	dir = 4
+	},
+/obj/machinery/atmospherics/pipe/simple/hidden/supply{
+	dir = 4
+	},
+/obj/structure/cable{
+	d1 = 4;
+	d2 = 8;
+	icon_state = "4-8"
+	},
+/obj/paint/sun,
+/turf/simulated/wall/ocp_wall,
+/area/ship/tauscoutship/wings/port)
+"qT" = (
+/obj/machinery/chemical_dispenser/full,
+/obj/machinery/light/tau{
+	dir = 8
+	},
+/turf/simulated/floor/tiled/tau/red,
+/area/ship/tauscoutship/crew/medbay)
+"rc" = (
+/obj/machinery/computer/ship/helm{
+	dir = 4
+	},
+/turf/simulated/floor/shuttle/black,
+/area/ship/tauscoutshuttle2)
+"rl" = (
+/obj/structure/fitness/punchingbag,
+/obj/machinery/atmospherics/pipe/simple/hidden/supply{
+	dir = 6
+	},
+/turf/simulated/floor/tiled/tau/blue,
+/area/ship/tauscoutship/crew/quarters)
+"rv" = (
+/obj/machinery/door/airlock{
+	name = "Shuttle Storage"
+	},
+/obj/machinery/door/firedoor/autoset,
+/obj/structure/cable/cyan{
+	d1 = 1;
+	d2 = 2;
+	icon_state = "1-2"
+	},
+/obj/structure/cable/yellow{
+	d1 = 2;
+	d2 = 4;
+	icon_state = "2-4"
+	},
+/turf/simulated/floor/shuttle/black,
+/area/ship/tauscoutshuttle)
+"rx" = (
+/obj/machinery/atmospherics/pipe/simple/hidden/supply{
+	dir = 4
+	},
+/obj/structure/cable{
+	d1 = 4;
+	d2 = 8;
+	icon_state = "4-8"
+	},
+/obj/paint/sun,
+/obj/machinery/door/airlock/atmos{
+	name = "Atmospherics"
+	},
+/obj/machinery/door/firedoor/autoset,
+/obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
+	dir = 4
+	},
+/turf/simulated/floor/shuttle/black,
+/area/ship/tauscoutship/maintenance/atmos)
+"ry" = (
+/obj/machinery/seed_storage/garden,
+/turf/simulated/floor/tiled/tau/green,
+/area/ship/tauscoutship/robotics)
+"rz" = (
+/obj/structure/table/rack/dark,
+/obj/structure/window/basic,
+/obj/floor_decal/industrial/outline/yellow,
+/obj/item/stack/material/plastic/fifty,
+/obj/item/stack/material/plastic/fifty,
+/turf/simulated/floor/tiled/tau/green,
+/area/ship/tauscoutship/robotics)
+"sr" = (
+/obj/structure/bed/chair/shuttle/blue,
+/obj/machinery/light/tau{
+	dir = 1
+	},
+/obj/machinery/portable_atmospherics/canister/empty/air,
+/turf/simulated/floor/shuttle/black,
+/area/ship/tauscoutshuttle)
+"su" = (
+/obj/structure/bed/chair/office/comfy/black{
+	dir = 8
+	},
+/turf/simulated/floor/tiled/tau/blue,
+/area/ship/tauscoutship/crew/rec)
+"sD" = (
+/obj/structure/cable{
+	d1 = 1;
+	d2 = 2;
+	icon_state = "1-2"
+	},
+/turf/simulated/floor/shuttle/black,
+/area/ship/tauscoutship/dock)
+"sG" = (
+/obj/machinery/ion_engine{
+	dir = 8
+	},
+/turf/simulated/floor/plating,
+/area/space)
+"sP" = (
+/turf/simulated/floor/shuttle/black,
+/area/ship/tauscoutship/command/bridge)
+"sQ" = (
+/obj/machinery/atmospherics/unary/vent_pump/on,
+/turf/simulated/floor/shuttle/black,
+/area/ship/tauscoutship/dock)
+"th" = (
+/obj/machinery/computer/ship/sensors/skrell,
+/turf/simulated/floor/shuttle/black,
+/area/ship/tauscoutshuttle2)
+"tl" = (
+/obj/structure/cable{
+	d1 = 4;
+	d2 = 8;
+	icon_state = "4-8"
+	},
+/obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
+	dir = 4
+	},
+/obj/machinery/atmospherics/pipe/simple/hidden/supply{
+	dir = 4
+	},
+/obj/machinery/light/tau,
+/turf/simulated/floor/shuttle/black,
+/area/ship/tauscoutship/corridor)
+"tN" = (
+/obj/machinery/ion_engine{
+	dir = 8
+	},
+/turf/simulated/floor/plating,
+/area/ship/tauscoutshuttle)
+"tY" = (
+/obj/machinery/atmospherics/pipe/simple/hidden/scrubbers,
+/obj/machinery/atmospherics/pipe/simple/hidden/supply,
+/obj/structure/cable{
+	d1 = 1;
+	d2 = 2;
+	icon_state = "1-2"
+	},
+/turf/simulated/floor/tiled/tau/green,
+/area/ship/tauscoutship/robotics)
+"tZ" = (
+/obj/machinery/light/tau,
+/turf/simulated/floor/shuttle/black,
+/area/ship/tauscoutship/corridor)
+"uk" = (
+/obj/paint/sun,
+/turf/simulated/wall/ocp_wall,
+/area/ship/tauscoutship/crew/medbay)
+"ur" = (
+/obj/structure/bed/chair/warhammer/stoolw,
+/turf/simulated/floor/tiled/tau/blue,
+/area/ship/tauscoutship/crew/rec)
+"uB" = (
+/obj/paint/sun,
+/obj/wallframe_spawn/reinforced_phoron/hull,
+/obj/machinery/door/blast/regular/open{
+	dir = 2;
+	id_tag = "xil_shuttle";
+	name = "Blast Doors"
+	},
+/turf/simulated/floor/plating,
+/area/ship/tauscoutshuttle)
+"uD" = (
+/obj/structure/table/woodentable/ebony,
+/obj/item/clothing/head/helmet/sisterofbattle/repentia{
+	name = "ornate hood"
+	},
+/obj/item/clothing/shoes/jackboots/sisterofbattle/repentia{
+	name = "ornate sandals"
+	},
+/obj/item/clothing/suit/armor/sister/repentia{
+	name = "ornate armor"
+	},
+/turf/simulated/floor/tiled/tau/blue,
+/area/ship/tauscoutship/crew/rec)
+"uI" = (
+/obj/machinery/door/airlock{
+	name = "Head"
+	},
+/obj/machinery/door/firedoor/autoset,
+/turf/simulated/floor/tiled/tau/blue,
+/area/ship/tauscoutship/crew/rec)
+"uJ" = (
+/obj/machinery/door/firedoor/autoset,
+/obj/machinery/door/airlock/engineering,
+/obj/machinery/atmospherics/pipe/simple/hidden/cyan,
+/obj/structure/cable{
+	d1 = 4;
+	d2 = 8;
+	icon_state = "4-8"
+	},
+/turf/simulated/floor/shuttle/black,
+/area/ship/tauscoutship/dock)
+"uK" = (
+/obj/paint/sun,
+/obj/machinery/atmospherics/pipe/simple/hidden/supply{
+	dir = 10
+	},
+/turf/simulated/wall/ocp_wall,
+/area/ship/tauscoutshuttle)
+"uN" = (
+/turf/simulated/floor/plating,
+/area/ship/tauscoutshuttle)
+"uP" = (
+/obj/structure/cable/yellow{
+	d1 = 1;
+	d2 = 2;
+	icon_state = "1-2"
+	},
+/turf/simulated/floor/shuttle/black,
+/area/ship/tauscoutshuttle2)
+"uQ" = (
+/obj/machinery/atmospherics/pipe/manifold4w/visible/cyan,
+/obj/machinery/meter,
+/turf/simulated/floor/tiled/tau/orange,
+/area/ship/tauscoutship/maintenance/atmos)
+"uU" = (
+/obj/structure/cable{
+	d1 = 1;
+	d2 = 2;
+	icon_state = "1-2"
+	},
+/obj/structure/cable{
+	d1 = 1;
+	d2 = 4;
+	icon_state = "1-4"
+	},
+/turf/simulated/floor/tiled/tau/blue,
+/area/ship/tauscoutship/crew/quarters)
+"uX" = (
+/obj/machinery/door/firedoor/autoset,
+/turf/simulated/floor/shuttle/black,
+/area/ship/tauscoutship/dock)
+"uZ" = (
+/obj/machinery/light/tau,
+/obj/structure/table/rack/dark,
+/turf/simulated/floor/tiled/tau/orange,
+/area/ship/tauscoutship/wings/starboard)
+"va" = (
+/obj/catwalk_plated/dark,
+/obj/structure/cable{
+	d1 = 4;
+	d2 = 8;
+	icon_state = "4-8"
+	},
+/turf/simulated/floor/plating,
+/area/ship/tauscoutship/maintenance/power)
+"vh" = (
+/obj/machinery/light/tau{
+	dir = 4
+	},
+/obj/item/cell/device/high/xenos,
+/obj/item/gun/energy/tau/railgun,
+/obj/structure/table/warhammer/shrine,
+/turf/simulated/floor/tiled/tau/green,
+/area/ship/tauscoutship/command/armory)
+"vq" = (
+/obj/item/device/boombox,
+/obj/item/device/cassette/sombre,
+/turf/simulated/floor/shuttle/black,
+/area/ship/tauscoutship/command/bridge)
+"vx" = (
+/obj/structure/cable{
+	d1 = 1;
+	d2 = 2;
+	icon_state = "1-2"
+	},
+/turf/simulated/floor/tiled/tau/green,
+/area/ship/tauscoutship/robotics)
+"vI" = (
+/obj/paint/sun,
+/turf/simulated/wall/ocp_wall,
+/area/ship/tauscoutship/maintenance/atmos)
+"vP" = (
+/obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
+	dir = 4
+	},
+/obj/machinery/atmospherics/pipe/simple/hidden/supply{
+	dir = 4
+	},
+/obj/structure/cable{
+	d1 = 4;
+	d2 = 8;
+	icon_state = "4-8"
+	},
+/obj/paint/sun,
+/turf/simulated/wall/ocp_wall,
+/area/ship/tauscoutship/wings/starboard)
+"wb" = (
+/obj/machinery/atmospherics/pipe/manifold/visible/cyan,
+/obj/machinery/meter,
+/obj/structure/cable/yellow{
+	d1 = 2;
+	d2 = 8;
+	icon_state = "2-8"
+	},
+/turf/simulated/floor/shuttle/black,
+/area/ship/tauscoutshuttle)
+"wg" = (
+/obj/machinery/pointdefense{
+	initial_id_tag = "Tau"
+	},
+/obj/structure/cable,
+/turf/simulated/floor,
+/area/ship/tauscoutship/externalwing/port)
+"wi" = (
+/turf/simulated/floor/tiled/tau/red,
+/area/ship/tauscoutship/crew/labs)
+"wk" = (
+/obj/machinery/door/airlock/multi_tile/glass/engineering{
+	name = "Storage"
+	},
+/obj/machinery/door/firedoor/autoset,
+/turf/simulated/floor/shuttle/black,
+/area/ship/tauscoutship/robotics)
+"wo" = (
+/obj/paint/sun,
+/obj/wallframe_spawn/reinforced_phoron/hull,
+/obj/paint/sun,
+/obj/machinery/atmospherics/pipe/simple/hidden/supply{
+	dir = 4
+	},
+/turf/simulated/floor/shuttle/black,
+/area/ship/tauscoutship/dock)
+"wu" = (
+/obj/machinery/light/tau,
+/obj/machinery/portable_atmospherics/hydroponics,
+/turf/simulated/floor/tiled/tau/blue,
+/area/ship/tauscoutship/crew/rec)
+"wy" = (
+/obj/machinery/atmospherics/pipe/simple/hidden/supply{
+	dir = 9
+	},
+/obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
+	dir = 4
+	},
+/turf/simulated/floor/shuttle/black,
+/area/ship/tauscoutship/dock)
+"wL" = (
+/obj/machinery/light/tau{
+	dir = 4
+	},
+/turf/simulated/floor/tiled/tau/orange,
+/area/ship/tauscoutship/maintenance/atmos)
+"wN" = (
+/obj/structure/bed/chair/comfy/red{
+	dir = 1
+	},
+/obj/structure/cable{
+	d1 = 1;
+	d2 = 8;
+	icon_state = "1-8"
+	},
+/turf/simulated/floor/shuttle/black,
+/area/ship/tauscoutship/command/bridge)
+"xa" = (
+/obj/structure/table/steel,
+/obj/item/folder/blue,
+/obj/item/folder/blue,
+/obj/machinery/light/tau{
+	dir = 1;
+	icon_state = "tube1"
+	},
+/obj/item/pen,
+/turf/simulated/floor/shuttle/black,
+/area/ship/tauscoutship/wings/port)
+"xj" = (
+/obj/structure/reagent_dispensers/water_cooler,
+/turf/simulated/floor/tiled/tau/blue,
+/area/ship/tauscoutship/crew/rec)
+"xo" = (
+/obj/machinery/light/tau{
+	dir = 8
+	},
+/obj/machinery/atmospherics/unary/vent_pump/high_volume/shuttle{
+	dir = 4;
+	id_tag = "xil_scoutship_fore_pumps"
+	},
+/turf/simulated/floor/shuttle/black,
+/area/ship/tauscoutship/dock)
+"xA" = (
+/obj/machinery/embedded_controller/radio/airlock/docking_port{
+	cycle_to_external_air = 1;
+	frequency = 1332;
+	id_tag = "xil_shuttle";
+	pixel_y = -30;
+	req_access = list("ACCESS_TAUSCOUT");
+	tag_exterior_sensor = "xil_shuttle_sensor_external";
+	pixel_x = -7
+	},
+/obj/machinery/atmospherics/unary/vent_pump/high_volume/shuttle{
+	id_tag = "xil_shuttle_pump_out_internal"
+	},
+/turf/simulated/floor/shuttle/black,
+/area/ship/tauscoutshuttle2)
+"xF" = (
+/obj/structure/table/steel,
+/obj/machinery/microwave,
+/turf/simulated/floor/tiled/tau/blue,
+/area/ship/tauscoutship/crew/rec)
+"xI" = (
+/obj/structure/cable{
+	d1 = 4;
+	d2 = 8;
+	icon_state = "4-8"
+	},
+/turf/simulated/floor/shuttle/black,
+/area/ship/tauscoutship/dock)
+"xL" = (
+/obj/machinery/atmospherics/pipe/simple/hidden/supply,
+/obj/machinery/atmospherics/pipe/simple/hidden/scrubbers,
+/obj/paint/sun,
+/turf/simulated/wall/ocp_wall,
+/area/ship/tauscoutshuttle)
+"xW" = (
+/obj/structure/cable{
+	d2 = 2;
+	icon_state = "0-2"
+	},
+/obj/machinery/pointdefense{
+	initial_id_tag = "Tau"
+	},
+/turf/simulated/floor,
+/area/ship/tauscoutship/crew/rec)
+"yc" = (
+/obj/machinery/light/tau,
+/turf/simulated/floor/shuttle/black,
+/area/ship/tauscoutshuttle2)
+"ye" = (
+/obj/machinery/atmospherics/pipe/simple/hidden/cyan{
+	dir = 4
+	},
+/turf/simulated/floor/shuttle/black,
+/area/ship/tauscoutship/dock)
+"yf" = (
+/obj/structure/hygiene/sink{
+	dir = 1;
+	pixel_y = 16
+	},
+/obj/machinery/light/tau{
+	dir = 4
+	},
+/turf/simulated/floor/shuttle/black,
+/area/ship/tauscoutship/dock)
+"yl" = (
+/obj/paint/sun,
+/obj/machinery/atmospherics/pipe/simple/hidden/black,
+/turf/simulated/wall/ocp_wall,
+/area/ship/tauscoutshuttle)
+"yo" = (
+/obj/structure/hygiene/shower{
+	dir = 1
+	},
+/obj/structure/curtain/open/shower/security,
+/obj/structure/handrail{
+	dir = 1
+	},
+/turf/simulated/floor/tiled/tau/blue,
+/area/ship/tauscoutship/crew/rec)
+"yr" = (
+/obj/machinery/light/tau{
+	dir = 4;
+	icon_state = "tube1"
+	},
+/turf/simulated/floor/shuttle/black,
+/area/ship/tauscoutship/wings/port)
+"ys" = (
+/obj/structure/cable{
+	d1 = 1;
+	d2 = 2;
+	icon_state = "1-2"
+	},
+/obj/structure/cable{
+	d1 = 2;
+	d2 = 8;
+	desc = "A flexible superconducting cable for heavy-duty power transfer. It's been labeled 'chaos reigns'.";
+	icon_state = "2-8"
+	},
+/turf/simulated/floor/shuttle/black,
+/area/ship/tauscoutship/command/bridge)
+"yx" = (
+/obj/paint/sun,
+/turf/simulated/wall/ocp_wall,
+/area/ship/tauscoutship/command/bridge)
+"yF" = (
+/obj/structure/table/rack/dark,
+/obj/structure/window/boron_reinforced{
+	dir = 4
+	},
+/obj/item/rig_module/grenade_launcher,
+/obj/item/rig_module/vision/nvg,
+/obj/item/rig_module/device/defib,
+/obj/item/rig_module/device/cable_coil/skrell,
+/obj/item/rig_module/chem_dispenser/skrell,
+/turf/simulated/floor/tiled/tau/green,
+/area/ship/tauscoutship/robotics)
+"yN" = (
+/obj/machinery/pointdefense{
+	initial_id_tag = "Tau"
+	},
+/obj/structure/cable,
+/turf/simulated/floor,
+/area/ship/tauscoutship/command/bridge)
+"yS" = (
+/obj/structure/cable/cyan{
+	d1 = 2;
+	d2 = 4;
+	icon_state = "2-4"
+	},
+/obj/machinery/atmospherics/pipe/simple/hidden/universal{
+	dir = 4
+	},
+/obj/structure/cable/cyan{
+	d1 = 2;
+	d2 = 8;
+	icon_state = "2-8"
+	},
+/turf/simulated/floor/shuttle/black,
+/area/ship/tauscoutshuttle2)
+"yU" = (
+/obj/paint/sun,
+/obj/structure/cable{
+	d1 = 2;
+	d2 = 8;
+	icon_state = "2-8"
+	},
+/turf/simulated/wall/ocp_wall,
+/area/ship/tauscoutship/externalwing/port)
+"zl" = (
+/obj/structure/fitness/weightlifter,
+/turf/simulated/floor/tiled/tau/blue,
+/area/ship/tauscoutship/crew/quarters)
+"zv" = (
+/obj/structure/table/woodentable/ebony,
+/obj/item/storage/firstaid/o2,
+/turf/simulated/floor/shuttle/black,
+/area/ship/tauscoutship/command/bridge)
+"zy" = (
+/obj/machinery/atmospherics/unary/vent_scrubber/on{
+	dir = 8
+	},
+/turf/simulated/floor/tiled/tau/blue,
+/area/ship/tauscoutship/crew/quarters)
+"zK" = (
+/obj/paint/sun,
+/turf/simulated/wall/ocp_wall,
+/area/ship/tauscoutship/crew/labs)
+"zO" = (
+/obj/structure/closet/cabinet,
+/obj/item/clothing/accessory/storage/black_vest,
+/obj/item/gun/energy/tau/pulsepistol,
+/obj/item/device/radio/headset/map_preset/tauscoutship,
+/obj/item/device/radio/hailing,
+/obj/item/clothing/accessory/storage/holster/thigh,
+/turf/simulated/floor/shuttle/black,
+/area/ship/tauscoutship/crew/quarters)
+"zT" = (
+/obj/machinery/atmospherics/pipe/manifold/hidden/supply{
+	dir = 8
+	},
+/obj/machinery/atmospherics/pipe/simple/hidden/scrubbers,
+/obj/structure/closet/secure_closet/brig{
+	id = "Cell 1";
+	name = "Cell Locker";
+	req_access = list("ACCESS_TAUSCOUT")
+	},
+/turf/simulated/floor/shuttle/black,
+/area/ship/tauscoutship/dock)
+"zV" = (
+/obj/submap_landmark/joinable_submap/tauscoutship,
+/obj/machinery/light/tau{
+	dir = 1
+	},
+/turf/simulated/floor/shuttle/black,
+/area/ship/tauscoutship/crew/quarters)
+"zX" = (
+/obj/machinery/atmospherics/pipe/simple/hidden/scrubbers,
+/obj/machinery/atmospherics/pipe/manifold/hidden/supply{
+	dir = 8
+	},
+/obj/paint/sun,
+/obj/structure/cable/yellow{
+	d1 = 4;
+	d2 = 8;
+	icon_state = "4-8"
+	},
+/turf/simulated/wall/ocp_wall,
+/area/ship/tauscoutshuttle2)
+"zZ" = (
+/obj/machinery/access_button{
+	command = "cycle_interior";
+	frequency = 1331;
+	master_tag = "xil_shuttle";
+	pixel_y = -24
+	},
+/obj/structure/bed/chair/shuttle/blue{
+	dir = 1
+	},
+/turf/simulated/floor/shuttle/black,
+/area/ship/tauscoutshuttle)
+"Ac" = (
+/obj/wallframe_spawn/reinforced_phoron/hull,
+/obj/machinery/door/blast/regular/open{
+	dir = 4;
+	id_tag = "main_airlock_window"
+	},
+/obj/paint/sun,
+/turf/simulated/floor/shuttle/black,
+/area/ship/tauscoutship/dock)
+"Aj" = (
+/obj/paint/sun,
+/turf/simulated/wall/ocp_wall,
+/area/space)
+"Ak" = (
+/obj/machinery/sleeper,
+/obj/machinery/light/tau{
+	dir = 1
+	},
+/turf/simulated/floor/tiled/tau/red,
+/area/ship/tauscoutship/crew/medbay)
+"Al" = (
+/obj/structure/table/steel,
+/turf/simulated/floor/tiled/tau/red,
+/area/ship/tauscoutship/crew/labs)
+"An" = (
+/obj/structure/closet/cabinet,
+/obj/item/clothing/accessory/storage/black_vest,
+/obj/machinery/light/tau{
+	dir = 8;
+	icon_state = "tube1"
+	},
+/obj/item/device/radio/headset/map_preset/tauscoutship,
+/obj/item/device/radio/hailing,
+/obj/item/clothing/accessory/storage/holster/thigh,
+/turf/simulated/floor/tiled/tau/blue,
+/area/ship/tauscoutship/crew/quarters)
+"Ap" = (
+/obj/machinery/light/tau{
+	dir = 1;
+	icon_state = "tube1"
+	},
+/turf/simulated/floor/tiled/tau/blue,
+/area/ship/tauscoutship/crew/rec)
+"Aq" = (
+/obj/machinery/light/tau{
+	dir = 4
+	},
+/obj/structure/table/rack/dark,
+/obj/item/grenade/chem_grenade/metalfoam,
+/obj/item/grenade/chem_grenade/metalfoam,
+/obj/item/grenade/chem_grenade/metalfoam,
+/obj/item/grenade/chem_grenade/metalfoam,
+/obj/item/grenade/frag/high_yield/plasma,
+/obj/item/grenade/frag/high_yield/plasma,
+/obj/item/grenade/frag/high_yield/plasma,
+/obj/item/plastique,
+/obj/item/plastique,
+/turf/simulated/floor/tiled/tau/green,
+/area/ship/tauscoutship/command/armory)
+"Av" = (
+/obj/machinery/light/tau,
+/turf/simulated/floor/shuttle/black,
+/area/ship/tauscoutshuttle)
+"Ax" = (
+/obj/floor_decal/industrial/outline/blue,
+/obj/machinery/atmospherics/unary/tank/air{
+	start_pressure = 4559.63
+	},
+/turf/simulated/floor/tiled/tau/orange,
+/area/ship/tauscoutship/maintenance/atmos)
+"AQ" = (
+/obj/structure/cable{
+	d1 = 1;
+	d2 = 4;
+	icon_state = "1-4"
+	},
+/turf/simulated/floor/shuttle/black,
+/area/ship/tauscoutship/command/bridge)
+"AT" = (
+/obj/machinery/atmospherics/pipe/simple/hidden/supply{
+	dir = 4
+	},
+/turf/simulated/floor/shuttle/black,
+/area/ship/tauscoutship/dock)
+"AU" = (
+/obj/paint/sun,
+/turf/simulated/wall/ocp_wall,
+/area/ship/tauscoutship/crew/rec)
+"Bo" = (
+/obj/machinery/airlock_sensor{
+	frequency = 1331;
+	id_tag = "xil_shuttle_sensor";
+	pixel_y = 22
+	},
+/obj/machinery/atmospherics/unary/vent_pump/high_volume/shuttle{
+	dir = 4;
+	id_tag = "xil_shuttle_pump_out_external"
+	},
+/turf/simulated/floor/shuttle/black,
+/area/ship/tauscoutshuttle)
+"BH" = (
+/obj/structure/table/steel,
+/obj/machinery/reagent_temperature,
+/turf/simulated/floor/tiled/tau/red,
+/area/ship/tauscoutship/crew/labs)
+"BK" = (
+/obj/machinery/atmospherics/pipe/simple/hidden/supply,
+/obj/machinery/atmospherics/pipe/simple/hidden/scrubbers,
+/obj/paint/sun,
+/turf/simulated/wall/ocp_wall,
+/area/ship/tauscoutshuttle2)
+"BR" = (
+/obj/machinery/atmospherics/unary/vent_pump/on{
+	dir = 8;
+	level = 2
+	},
+/obj/machinery/light/tau{
+	dir = 1
+	},
+/turf/simulated/floor/shuttle/black,
+/area/ship/tauscoutshuttle2)
+"Cd" = (
+/obj/item/reagent_containers/chem_disp_cartridge/acetone,
+/obj/item/reagent_containers/chem_disp_cartridge/ammonia,
+/obj/item/reagent_containers/chem_disp_cartridge/carbon,
+/obj/item/scalpel/ims,
+/obj/item/storage/firstaid/surgery,
+/obj/structure/closet/crate/medical,
+/obj/item/storage/firstaid/combat,
+/obj/item/storage/firstaid/adv,
+/obj/item/storage/firstaid/regular,
+/obj/item/bodybag/cryobag,
+/obj/item/bodybag/cryobag,
+/obj/item/autopsy_scanner,
+/obj/item/stack/material/phoron/fifty,
+/turf/simulated/floor/tiled/tau/green,
+/area/ship/tauscoutship/robotics)
+"Ce" = (
+/obj/paint/sun,
+/obj/machinery/atmospherics/pipe/simple/hidden/supply{
+	dir = 9
+	},
+/turf/simulated/wall/ocp_wall,
+/area/ship/tauscoutshuttle2)
+"Cj" = (
+/obj/machinery/atmospherics/pipe/simple/hidden/supply{
+	dir = 9
+	},
+/turf/simulated/floor/tiled/tau/blue,
+/area/ship/tauscoutship/crew/quarters)
+"Cm" = (
+/obj/wallframe_spawn/reinforced_phoron/hull,
+/obj/paint/sun,
+/turf/simulated/floor/plating,
+/area/ship/tauscoutship/command/bridge)
+"Cv" = (
+/obj/machinery/atmospherics/pipe/simple/hidden/scrubbers,
+/obj/machinery/atmospherics/pipe/simple/hidden/supply,
+/obj/structure/cable{
+	d1 = 1;
+	d2 = 2;
+	icon_state = "1-2"
+	},
+/obj/paint/sun,
+/obj/machinery/door/firedoor/autoset,
+/turf/simulated/floor/shuttle/black,
+/area/ship/tauscoutship/robotics)
+"CA" = (
+/obj/structure/table/steel,
+/obj/machinery/chemical_dispenser/bar_alc/full,
+/turf/simulated/floor/tiled/tau/blue,
+/area/ship/tauscoutship/crew/rec)
+"CH" = (
+/obj/machinery/atmospherics/unary/vent_pump/high_volume/shuttle{
+	dir = 1;
+	id_tag = "xil_shuttle_pump"
+	},
+/turf/simulated/floor/shuttle/black,
+/area/ship/tauscoutshuttle2)
+"CX" = (
+/obj/paint/sun,
+/turf/simulated/wall/ocp_wall,
+/area/ship/tauscoutship/forestorage)
+"Di" = (
+/obj/machinery/shipsensors/upgraded,
+/turf/simulated/floor/plating,
+/area/ship/tauscoutshuttle2)
+"Ds" = (
+/obj/structure/table/woodentable/ebony,
+/obj/item/storage/box/nitrilegloves,
+/obj/item/storage/box/syringes{
+	pixel_x = 4;
+	pixel_y = 4
+	},
+/obj/machinery/light/tau,
+/obj/item/clothing/glasses/hud/health,
+/obj/item/clothing/glasses/hud/health,
+/obj/item/clothing/glasses/hud/health,
+/obj/item/storage/belt/medical/emt,
+/obj/item/storage/belt/medical/emt,
+/turf/simulated/floor/tiled/tau/red,
+/area/ship/tauscoutship/crew/medbay)
+"Dy" = (
+/obj/paint/sun,
+/turf/simulated/wall/ocp_wall,
+/area/ship/tauscoutship/wings/port)
+"DB" = (
+/obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
+	dir = 9
+	},
+/obj/machinery/atmospherics/pipe/simple/hidden/supply,
+/obj/machinery/power/apc/critical{
+	dir = 4;
+	name = "east bump";
+	pixel_x = 24;
+	req_access = list("ACCESS_TAUSCOUT")
+	},
+/obj/machinery/power/terminal{
+	dir = 4
+	},
+/obj/structure/cable,
+/turf/simulated/floor/tiled/tau/green,
+/area/ship/tauscoutship/forestorage)
+"DD" = (
+/obj/machinery/atmospherics/pipe/simple/hidden/supply{
+	dir = 4
+	},
+/obj/machinery/atmospherics/pipe/manifold/hidden/scrubbers,
+/obj/structure/flora/pottedplant/large,
+/turf/simulated/floor/shuttle/black,
+/area/ship/tauscoutship/dock)
+"Ee" = (
+/obj/structure/cable{
+	d1 = 2;
+	d2 = 4;
+	icon_state = "2-4"
+	},
+/turf/simulated/floor/shuttle/black,
+/area/ship/tauscoutship/command/bridge)
+"Eg" = (
+/obj/machinery/light/tau{
+	dir = 1;
+	icon_state = "tube1"
+	},
+/obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
+	dir = 6
+	},
+/obj/machinery/atmospherics/pipe/simple/hidden/supply{
+	dir = 4
+	},
+/turf/simulated/floor/tiled/tau/blue,
+/area/ship/tauscoutship/crew/quarters)
+"Ep" = (
+/obj/machinery/light/tau{
+	dir = 8;
+	icon_state = "tube1"
+	},
+/obj/submap_landmark/spawnpoint/tauscoutship/leader,
+/turf/simulated/floor/tiled/tau/blue,
+/area/ship/tauscoutship/crew/quarters)
+"Eq" = (
+/obj/machinery/light/tau{
+	dir = 1;
+	icon_state = "tube1"
+	},
+/turf/simulated/floor/shuttle/black,
+/area/ship/tauscoutship/command/bridge)
+"Ex" = (
+/obj/structure/cable/yellow{
+	d1 = 1;
+	d2 = 2;
+	icon_state = "1-2"
+	},
+/turf/simulated/floor/shuttle/black,
+/area/ship/tauscoutship/wings/starboard)
+"EO" = (
+/obj/machinery/light/tau{
+	dir = 1
+	},
+/obj/machinery/vending/security{
+	scan_id = 0
+	},
+/turf/simulated/floor/shuttle/black,
+/area/ship/tauscoutshuttle)
+"EQ" = (
+/obj/machinery/atmospherics/pipe/simple/hidden/supply{
+	dir = 5
+	},
+/turf/simulated/floor/shuttle/black,
+/area/ship/tauscoutshuttle2)
+"EY" = (
+/obj/machinery/atmospherics/pipe/manifold4w/visible/red,
+/obj/machinery/meter,
+/turf/simulated/floor/tiled/tau/orange,
+/area/ship/tauscoutship/maintenance/atmos)
+"EZ" = (
+/obj/machinery/computer/ship/engines{
+	dir = 8
+	},
+/obj/structure/window/reinforced{
+	dir = 1;
+	color = "grey"
+	},
+/obj/structure/window/reinforced{
+	dir = 4
+	},
+/turf/simulated/floor/shuttle/black,
+/area/ship/tauscoutship/command/bridge)
+"Fc" = (
+/obj/machinery/computer/ship/navigation{
+	dir = 4
+	},
+/turf/simulated/floor/shuttle/black,
+/area/ship/tauscoutshuttle2)
+"Fl" = (
+/obj/paint/sun,
+/turf/simulated/wall/ocp_wall,
+/area/ship/tauscoutship/command/armory)
+"Fo" = (
+/obj/structure/bed/chair/shuttle/blue{
+	dir = 8
+	},
+/turf/simulated/floor/shuttle/black,
+/area/ship/tauscoutshuttle2)
+"FM" = (
+/obj/machinery/hologram/holopad/longrange,
+/turf/simulated/floor/shuttle/black,
+/area/ship/tauscoutshuttle2)
+"FQ" = (
+/obj/machinery/light/tau{
+	dir = 1
+	},
+/turf/simulated/floor/shuttle/black,
+/area/ship/tauscoutship/wings/starboard)
+"FX" = (
+/obj/structure/cable/yellow{
+	d1 = 1;
+	d2 = 2;
+	icon_state = "1-2"
+	},
+/turf/simulated/floor/shuttle/black,
+/area/ship/tauscoutship/wings/port)
+"FY" = (
+/obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
+	dir = 4
+	},
+/obj/machinery/atmospherics/pipe/simple/hidden/supply{
+	dir = 4
+	},
+/obj/structure/cable{
+	d1 = 4;
+	d2 = 8;
+	icon_state = "4-8"
+	},
+/obj/machinery/alarm/tau{
+	pixel_y = 22
+	},
+/turf/simulated/floor/shuttle/black,
+/area/ship/tauscoutship/wings/starboard)
+"Gq" = (
+/obj/structure/table/rack/dark,
+/obj/item/clothing/head/helmet/tau,
+/obj/item/clothing/suit/armor/tau,
+/obj/item/tank/jetpack/carbondioxide,
+/turf/simulated/floor/tiled/tau/green,
+/area/ship/tauscoutship/command/armory)
+"Gw" = (
+/turf/space,
+/area/space)
+"GL" = (
+/obj/structure/cable{
+	d1 = 4;
+	d2 = 8;
+	icon_state = "4-8"
+	},
+/obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
+	dir = 4
+	},
+/obj/machinery/atmospherics/pipe/simple/hidden/supply{
+	dir = 4
+	},
+/obj/machinery/hologram/holopad/longrange/remoteship,
+/turf/simulated/floor/shuttle/black,
+/area/ship/tauscoutship/command/bridge)
+"GN" = (
+/obj/machinery/space_heater/tau,
+/turf/simulated/floor/shuttle/black,
+/area/ship/tauscoutship/wings/starboard)
+"Hf" = (
+/obj/machinery/atmospherics/pipe/simple/hidden/supply{
+	dir = 10
+	},
+/obj/machinery/light/tau{
+	dir = 1
+	},
+/obj/structure/closet,
+/obj/item/mop/advanced,
+/obj/item/reagent_containers/spray/cleaner,
+/obj/item/grenade/chem_grenade/cleaner,
+/obj/item/grenade/chem_grenade/cleaner,
+/turf/simulated/floor/shuttle/black,
+/area/ship/tauscoutship/wings/starboard)
+"Hu" = (
+/obj/structure/cable/yellow{
+	d1 = 1;
+	d2 = 2;
+	icon_state = "1-2"
+	},
+/obj/machinery/atmospherics/pipe/manifold/hidden/supply,
+/obj/structure/cable/yellow{
+	d1 = 1;
+	d2 = 4;
+	icon_state = "1-4"
+	},
+/turf/simulated/floor/shuttle/black,
+/area/ship/tauscoutshuttle2)
+"Hv" = (
+/obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
+	dir = 5
+	},
+/obj/paint/sun,
+/turf/simulated/wall/ocp_wall,
+/area/ship/tauscoutshuttle2)
+"HG" = (
+/obj/catwalk_plated/dark,
+/obj/machinery/power/smes/buildable/preset/tau,
+/obj/structure/cable{
+	d2 = 2;
+	icon_state = "0-2"
+	},
+/turf/simulated/floor/plating,
+/area/ship/tauscoutship/maintenance/power)
+"HR" = (
+/obj/machinery/atmospherics/portables_connector{
+	dir = 1
+	},
+/obj/machinery/portable_atmospherics/canister/empty,
+/turf/simulated/floor/shuttle/black,
+/area/ship/tauscoutshuttle2)
+"Ii" = (
+/obj/machinery/power/terminal{
+	dir = 8
+	},
+/obj/structure/cable/cyan,
+/obj/machinery/power/apc/debug/skrell{
+	dir = 8;
+	pixel_x = -22
+	},
+/turf/simulated/floor/shuttle/black,
+/area/ship/tauscoutshuttle)
+"It" = (
+/obj/machinery/atmospherics/pipe/manifold4w/hidden/supply,
+/obj/machinery/door/airlock/external/bolted_open{
+	frequency = 1331;
+	id_tag = "xil_shuttle_inner";
+	name = "Shuttle One Airlock";
+	locked = 0
+	},
+/obj/structure/cable/yellow{
+	d1 = 1;
+	d2 = 2;
+	icon_state = "1-2"
+	},
+/turf/simulated/floor/shuttle/black,
+/area/ship/tauscoutshuttle)
+"Iu" = (
+/obj/paint/sun,
+/obj/structure/cable{
+	d1 = 1;
+	d2 = 2;
+	icon_state = "1-2"
+	},
+/turf/simulated/wall/ocp_wall,
+/area/ship/tauscoutship/robotics)
+"IC" = (
+/obj/machinery/door/airlock{
+	name = "Shuttle Maintenance"
+	},
+/obj/machinery/atmospherics/pipe/simple/hidden/supply{
+	dir = 9
+	},
+/obj/machinery/door/firedoor/autoset,
+/obj/machinery/atmospherics/pipe/manifold4w/hidden/scrubbers,
+/obj/structure/cable/cyan{
+	d1 = 4;
+	d2 = 8;
+	icon_state = "4-8"
+	},
+/turf/simulated/floor/shuttle/black,
+/area/ship/tauscoutshuttle2)
+"II" = (
+/obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
+	dir = 5
+	},
+/turf/simulated/floor/tiled/tau/blue,
+/area/ship/tauscoutship/crew/quarters)
+"IJ" = (
+/obj/machinery/atmospherics/pipe/simple/hidden/supply{
+	dir = 5
+	},
+/obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
+	dir = 5
+	},
+/turf/simulated/floor/shuttle/black,
+/area/ship/tauscoutship/dock)
+"IO" = (
+/obj/machinery/atmospherics/unary/vent_scrubber/on,
+/obj/structure/bed/chair/shuttle/blue,
+/turf/simulated/floor/shuttle/black,
+/area/ship/tauscoutshuttle2)
+"IQ" = (
+/obj/machinery/light/tau,
+/obj/machinery/telecomms/processor/map_preset/tauscoutship,
+/turf/simulated/floor/tiled/tau/orange,
+/area/ship/tauscoutship/maintenance/power)
+"IS" = (
+/obj/machinery/power/apc/critical{
+	name = "south bump";
+	pixel_y = -24;
+	req_access = list("ACCESS_TAUSCOUT")
+	},
+/obj/machinery/power/terminal,
+/obj/structure/cable,
+/turf/simulated/floor/shuttle/black,
+/area/ship/tauscoutship/wings/port)
+"IT" = (
+/obj/structure/bed/chair/shuttle/blue{
+	dir = 1
+	},
+/obj/machinery/button/blast_door{
+	id_tag = "xil_shuttle";
+	name = "Shuttle Blast Doors";
+	pixel_x = 24
+	},
+/turf/simulated/floor/shuttle/black,
+/area/ship/tauscoutshuttle)
+"Ji" = (
+/obj/machinery/power/terminal{
+	dir = 4
+	},
+/obj/structure/cable/green{
+	d2 = 2;
+	icon_state = "0-2"
+	},
+/obj/machinery/light/tau{
+	dir = 1;
+	icon_state = "tube1"
+	},
+/turf/simulated/floor/tiled/tau/orange,
+/area/ship/tauscoutship/maintenance/power)
+"JE" = (
+/obj/machinery/computer/shuttle_control/explore/tauscoutshuttle2{
+	dir = 4
+	},
+/turf/simulated/floor/shuttle/black,
+/area/ship/tauscoutshuttle2)
+"JI" = (
+/obj/machinery/atmospherics/pipe/simple/hidden/scrubbers,
+/obj/machinery/atmospherics/pipe/simple/hidden/supply,
+/obj/structure/cable{
+	d1 = 1;
+	d2 = 2;
+	icon_state = "1-2"
+	},
+/obj/machinery/door/airlock/multi_tile/glass{
+	name = "Hall"
+	},
+/obj/machinery/door/firedoor/autoset,
+/turf/simulated/floor/shuttle/black,
+/area/ship/tauscoutship/wings/port)
+"JN" = (
+/obj/structure/table/steel,
+/obj/machinery/cell_charger,
+/obj/item/cell/hyper{
+	pixel_x = 6;
+	pixel_y = -5
+	},
+/obj/item/cell/hyper{
+	pixel_x = 7;
+	pixel_y = 5
+	},
+/obj/structure/window/reinforced{
+	dir = 1;
+	color = "grey"
+	},
+/obj/item/disk/integrated_circuit/upgrade/clone{
+	pixel_x = 7
+	},
+/obj/item/disk/integrated_circuit/upgrade/advanced,
+/turf/simulated/floor/tiled/tau/orange,
+/area/ship/tauscoutship/wings/starboard)
+"JT" = (
+/obj/machinery/light/tau,
+/turf/simulated/floor/tiled/tau/blue,
+/area/ship/tauscoutship/crew/rec)
+"JX" = (
+/obj/machinery/light/tau{
+	dir = 4
+	},
+/obj/structure/bed/chair/shuttle/blue{
+	dir = 1
+	},
+/turf/simulated/floor/shuttle/black,
+/area/ship/tauscoutshuttle)
+"JZ" = (
+/obj/machinery/airlock_sensor{
+	frequency = 1331;
+	id_tag = "xil_scoutship_fore_dock_sensor";
+	pixel_x = -24
+	},
+/obj/machinery/embedded_controller/radio/airlock/docking_port{
+	airflow_dest = "xil_scoutship_fore_dock_controller";
+	cycle_to_external_air = 1;
+	frequency = 1331;
+	id_tag = "xil_scoutship_fore_dock_controller";
+	pixel_y = 24;
+	req_access = list("ACCESS_TAUSCOUT");
+	tag_airpump = "xil_scoutship_fore_pumps";
+	tag_chamber_sensor = "xil_scoutship_fore_dock_sensor";
+	tag_exterior_door = "xil_scoutship_fore_external";
+	tag_interior_door = "xil_scoutship_fore_internal"
+	},
+/obj/machinery/atmospherics/unary/vent_pump/high_volume/shuttle{
+	dir = 4;
+	id_tag = "xil_scoutship_fore_pumps"
+	},
+/turf/simulated/floor/shuttle/black,
+/area/ship/tauscoutship/dock)
+"Ka" = (
+/obj/machinery/atmospherics/unary/vent_pump/on{
+	dir = 4
+	},
+/turf/simulated/floor/tiled/tau/blue,
+/area/ship/tauscoutship/crew/quarters)
+"Kh" = (
+/obj/machinery/sleeper{
+	dir = 8
+	},
+/turf/simulated/floor/shuttle/black,
+/area/ship/tauscoutshuttle)
+"Ki" = (
+/obj/structure/cable{
+	d1 = 4;
+	d2 = 8;
+	icon_state = "4-8"
+	},
+/turf/simulated/floor/tiled/tau/blue,
+/area/ship/tauscoutship/crew/quarters)
+"Kn" = (
+/obj/machinery/atmospherics/unary/vent_pump/on{
+	dir = 1
+	},
+/turf/simulated/floor/tiled/tau/green,
+/area/ship/tauscoutship/robotics)
+"Kr" = (
+/obj/structure/window/reinforced,
+/obj/machinery/portable_atmospherics/canister/air,
+/obj/machinery/light/tau{
+	dir = 8
+	},
+/turf/simulated/floor/tiled/tau/orange,
+/area/ship/tauscoutship/maintenance/atmos)
+"KD" = (
+/obj/machinery/atmospherics/unary/vent_scrubber/on{
+	dir = 1
+	},
+/turf/simulated/floor/tiled/tau/red,
+/area/ship/tauscoutship/crew/medbay)
+"KN" = (
+/obj/machinery/door/firedoor/autoset,
+/turf/simulated/floor/shuttle/black,
+/area/ship/tauscoutship/command/bridge)
+"KR" = (
+/obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
+	dir = 4
+	},
+/obj/structure/bed/chair/office/comfy/black{
+	dir = 8
+	},
+/turf/simulated/floor/tiled/tau/blue,
+/area/ship/tauscoutship/crew/rec)
+"KV" = (
+/obj/machinery/light/tau{
+	dir = 4
+	},
+/turf/simulated/floor/shuttle/black,
+/area/ship/tauscoutship/dock)
+"Le" = (
+/obj/structure/bed/chair/shuttle/blue{
+	dir = 1
+	},
+/turf/simulated/floor/shuttle/black,
+/area/ship/tauscoutshuttle2)
+"Lj" = (
+/obj/structure/closet/radiation,
+/turf/simulated/floor/tiled/tau/red,
+/area/ship/tauscoutship/crew/labs)
+"Lr" = (
+/obj/structure/flora/pottedplant/mysterious,
+/turf/simulated/floor/shuttle/black,
+/area/ship/tauscoutship/wings/starboard)
+"Lv" = (
+/obj/machinery/light/tau,
+/turf/simulated/floor/tiled/tau/red,
+/area/ship/tauscoutship/crew/medbay)
+"Lw" = (
+/obj/machinery/atmospherics/unary/vent_pump/on{
+	dir = 1
+	},
+/turf/simulated/floor/tiled/tau/orange,
+/area/ship/tauscoutship/maintenance/power)
+"Ly" = (
+/obj/machinery/access_button/airlock_exterior{
+	frequency = 1331;
+	master_tag = "xil_shuttle";
+	pixel_x = 32;
+	pixel_y = -4;
+	req_access = list("ACCESS_TAUSCOUT")
+	},
+/obj/machinery/door/airlock/external/bolted_open{
+	frequency = 1331;
+	id_tag = "xil_shuttle_outer";
+	name = "Shuttle One Airlock";
+	locked = 0
+	},
+/obj/structure/cable/yellow{
+	d1 = 1;
+	d2 = 2;
+	icon_state = "1-2"
+	},
+/turf/simulated/floor/shuttle/black,
+/area/ship/tauscoutshuttle)
+"Lz" = (
+/obj/machinery/light/tau{
+	dir = 1
+	},
+/obj/machinery/space_heater/tau,
+/turf/simulated/floor/shuttle/black,
+/area/ship/tauscoutship/wings/starboard)
+"LD" = (
+/obj/machinery/atmospherics/pipe/simple/hidden/supply,
+/obj/machinery/portable_atmospherics/canister/carbon_dioxide,
+/turf/simulated/floor/tiled/tau/green,
+/area/ship/tauscoutship/command/armory)
+"LI" = (
+/obj/machinery/light/tau{
+	dir = 1
+	},
+/turf/simulated/floor/tiled/tau/orange,
+/area/ship/tauscoutship/maintenance/atmos)
+"LV" = (
+/obj/structure/table/steel,
+/obj/item/reagent_containers/food/snacks/liquidfood,
+/obj/item/reagent_containers/food/snacks/liquidfood,
+/obj/item/reagent_containers/food/snacks/liquidfood,
+/obj/item/reagent_containers/food/snacks/liquidfood,
+/turf/simulated/floor/tiled/tau/blue,
+/area/ship/tauscoutship/crew/rec)
+"LW" = (
+/obj/structure/flora/pottedplant/stoutbush,
+/obj/structure/window/reinforced{
+	dir = 1;
+	color = "grey"
+	},
+/obj/structure/window/reinforced{
+	dir = 8
+	},
+/turf/simulated/floor/tiled/tau/orange,
+/area/ship/tauscoutship/wings/starboard)
+"Mb" = (
+/obj/machinery/atmospherics/pipe/simple/hidden/supply{
+	dir = 4
+	},
+/obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
+	dir = 5
+	},
+/obj/structure/cable/yellow{
+	d1 = 4;
+	d2 = 8;
+	icon_state = "4-8"
+	},
+/turf/simulated/floor/shuttle/black,
+/area/ship/tauscoutshuttle2)
+"Mk" = (
+/obj/machinery/light/tau{
+	dir = 4
+	},
+/turf/simulated/floor/shuttle/black,
+/area/ship/tauscoutshuttle2)
+"Mm" = (
+/obj/structure/table/steel,
+/obj/machinery/reagentgrinder/juicer,
+/obj/item/reagent_containers/glass/beaker/large,
+/obj/item/material/hatchet,
+/obj/item/material/minihoe,
+/obj/item/seeds/ximikoa,
+/obj/item/seeds/ximikoa,
+/obj/item/seeds/ximikoa,
+/obj/item/seeds/okrri,
+/obj/item/seeds/okrri,
+/obj/item/seeds/okrri,
+/obj/item/seeds/qokkloa,
+/obj/item/seeds/qokkloa,
+/obj/item/seeds/qokkloa,
+/obj/item/reagent_containers/glass/bottle/eznutrient,
+/turf/simulated/floor/tiled/tau/blue,
+/area/ship/tauscoutship/crew/rec)
+"My" = (
+/obj/machinery/atmospherics/binary/pump/on{
+	dir = 8
+	},
+/obj/structure/cable/yellow{
+	d1 = 4;
+	d2 = 8;
+	icon_state = "4-8"
+	},
+/turf/simulated/floor/shuttle/black,
+/area/ship/tauscoutshuttle2)
+"MI" = (
+/obj/structure/roller_bed,
+/obj/machinery/light/tau,
+/turf/simulated/floor/tiled/tau/red,
+/area/ship/tauscoutship/crew/medbay)
+"MM" = (
+/obj/paint/sun,
+/obj/machinery/pointdefense{
+	initial_id_tag = "Tau"
+	},
+/obj/structure/cable{
+	d2 = 4;
+	icon_state = "0-4"
+	},
+/turf/simulated/wall/ocp_wall,
+/area/ship/tauscoutship/robotics)
+"MR" = (
+/obj/machinery/atmospherics/unary/vent_scrubber/on,
+/turf/simulated/floor/shuttle/black,
+/area/ship/tauscoutship/dock)
+"MS" = (
+/obj/structure/table/rack/dark,
+/turf/simulated/floor/tiled/tau/orange{
+	dir = 1
+	},
+/area/ship/tauscoutship/wings/starboard)
+"Na" = (
+/obj/catwalk_plated/dark,
+/obj/structure/cable/yellow{
+	d1 = 4;
+	d2 = 8;
+	icon_state = "4-8"
+	},
+/obj/machinery/light/tau{
+	dir = 1;
+	icon_state = "tube1"
+	},
+/turf/simulated/floor/plating,
+/area/ship/tauscoutship/maintenance/power)
+"Nf" = (
+/obj/machinery/atmospherics/pipe/manifold/hidden/supply{
+	dir = 1
+	},
+/obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
+	dir = 10
+	},
+/obj/paint/sun,
+/turf/simulated/wall/ocp_wall,
+/area/ship/tauscoutshuttle2)
+"Ng" = (
+/obj/paint/sun,
+/obj/machinery/atmospherics/pipe/simple/hidden/supply{
+	dir = 4
+	},
+/turf/simulated/wall/ocp_wall,
+/area/ship/tauscoutship/dock)
+"Nh" = (
+/obj/machinery/door/airlock{
+	name = "Shuttle Hangar"
+	},
+/obj/shuttle_landmark/tauscoutshuttle2/start,
+/turf/simulated/floor/shuttle/black,
+/area/ship/tauscoutship/wings/port)
+"No" = (
+/obj/machinery/atmospherics/pipe/manifold/visible/cyan,
+/obj/machinery/meter,
+/obj/structure/cable/yellow{
+	d1 = 2;
+	d2 = 8;
+	icon_state = "2-8"
+	},
+/turf/simulated/floor/shuttle/black,
+/area/ship/tauscoutshuttle2)
+"Nw" = (
+/obj/machinery/power/smes/buildable/preset/tau,
+/obj/structure/cable{
+	d2 = 2;
+	icon_state = "0-2"
+	},
+/turf/simulated/floor/tiled/tau/orange,
+/area/ship/tauscoutship/maintenance/power)
+"NI" = (
+/obj/paint/sun,
+/obj/structure/cable{
+	d1 = 2;
+	d2 = 4;
+	icon_state = "2-4"
+	},
+/turf/simulated/wall/ocp_wall,
+/area/ship/tauscoutship/command/bridge)
+"NK" = (
+/obj/structure/hygiene/sink/kitchen{
+	dir = 8;
+	pixel_x = 22
+	},
+/obj/machinery/light/tau{
+	dir = 4;
+	icon_state = "tube1"
+	},
+/turf/simulated/floor/tiled/tau/blue,
+/area/ship/tauscoutship/crew/rec)
+"NR" = (
+/obj/structure/table/woodentable/ebony,
+/obj/item/reagent_containers/ivbag/nanoblood,
+/obj/item/reagent_containers/ivbag/nanoblood,
+/obj/item/reagent_containers/ivbag/blood/tau/oneg,
+/obj/item/reagent_containers/ivbag/blood/tau/oneg,
+/obj/item/reagent_containers/ivbag/blood/tau/oneg,
+/obj/item/reagent_containers/ivbag/blood/tau/oneg,
+/obj/item/storage/firstaid/combat{
+	pixel_x = 1;
+	pixel_y = 8
+	},
+/obj/item/storage/firstaid/combat{
+	pixel_x = 2
+	},
+/turf/simulated/floor/tiled/tau/red,
+/area/ship/tauscoutship/crew/medbay)
+"NY" = (
+/obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
+	dir = 4
+	},
+/obj/structure/table/woodentable/ebony,
+/obj/item/reagent_containers/food/snacks/tau{
+	pixel_x = 3;
+	pixel_y = -3
+	},
+/obj/item/reagent_containers/food/snacks/tau{
+	pixel_x = -6;
+	pixel_y = 6
+	},
+/obj/item/reagent_containers/food/drinks/cans/waterbottle{
+	pixel_x = 7;
+	pixel_y = 12
+	},
+/turf/simulated/floor/tiled/tau/blue,
+/area/ship/tauscoutship/crew/rec)
+"Od" = (
+/obj/machinery/door/airlock/glass/security{
+	name = "Holding Cell"
+	},
+/obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
+	dir = 9
+	},
+/turf/simulated/floor/shuttle/black,
+/area/ship/tauscoutship/dock)
+"Oe" = (
+/obj/structure/closet/walllocker/emerglocker/north,
+/turf/simulated/floor/shuttle/black,
+/area/ship/tauscoutship/dock)
+"Oh" = (
+/obj/structure/table/rack/dark,
+/obj/item/stack/material/glass/fifty,
+/obj/item/stack/material/glass/fifty,
+/obj/machinery/light/tau{
+	dir = 1
+	},
+/obj/floor_decal/industrial/outline/yellow,
+/turf/simulated/floor/tiled/tau/green,
+/area/ship/tauscoutship/robotics)
+"Om" = (
+/obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
+	dir = 5
+	},
+/obj/machinery/atmospherics/pipe/simple/hidden/supply{
+	dir = 5
+	},
+/obj/machinery/power/apc/critical{
+	dir = 8;
+	name = "west bump";
+	pixel_x = -24;
+	req_access = list("ACCESS_TAUSCOUT")
+	},
+/obj/machinery/power/terminal{
+	dir = 8
+	},
+/obj/structure/cable,
+/turf/simulated/floor/tiled/tau/orange,
+/area/ship/tauscoutship/maintenance/atmos)
+"Oo" = (
+/obj/machinery/light/tau,
+/obj/machinery/atmospherics/unary/vent_pump/high_volume/shuttle{
+	id_tag = "xil_shuttle_pump_out_internal"
+	},
+/turf/simulated/floor/shuttle/black,
+/area/ship/tauscoutshuttle)
+"Oq" = (
+/obj/structure/cable{
+	d1 = 1;
+	d2 = 2;
+	icon_state = "1-2"
+	},
+/obj/machinery/atmospherics/pipe/simple/hidden/scrubbers,
+/obj/machinery/atmospherics/pipe/simple/hidden/supply,
+/turf/simulated/floor/tiled/tau/blue,
+/area/ship/tauscoutship/crew/quarters)
+"Or" = (
+/obj/structure/cable{
+	d1 = 4;
+	d2 = 8;
+	icon_state = "4-8"
+	},
+/turf/simulated/floor/shuttle/black,
+/area/ship/tauscoutship/command/bridge)
+"OC" = (
+/obj/structure/table/steel,
+/obj/machinery/light/tau{
+	dir = 8
+	},
+/obj/item/storage/box/glasses/pint{
+	pixel_x = -5;
+	pixel_y = 9
+	},
+/obj/item/storage/box/glasses/mug{
+	pixel_x = 4
+	},
+/turf/simulated/floor/tiled/tau/blue,
+/area/ship/tauscoutship/crew/rec)
+"OD" = (
+/obj/machinery/light/tau{
+	dir = 8
+	},
+/obj/machinery/atmospherics/pipe/simple/hidden/universal{
+	dir = 4
+	},
+/obj/structure/cable/yellow{
+	d1 = 4;
+	d2 = 8;
+	icon_state = "4-8"
+	},
+/turf/simulated/floor/shuttle/black,
+/area/ship/tauscoutshuttle2)
+"OF" = (
+/obj/machinery/computer/ship/engines{
+	dir = 4
+	},
+/turf/simulated/floor/shuttle/black,
+/area/ship/tauscoutship/command/bridge)
+"OG" = (
+/obj/structure/window/boron_reinforced,
+/obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
+	dir = 9
+	},
+/turf/simulated/floor/shuttle/black,
+/area/ship/tauscoutship/dock)
+"OH" = (
+/obj/machinery/atmospherics/pipe/simple/hidden/supply{
+	dir = 9
+	},
+/obj/machinery/light/tau,
+/turf/simulated/floor/shuttle/black,
+/area/ship/tauscoutship/wings/port)
+"OP" = (
+/obj/paint/sun,
+/turf/simulated/wall/ocp_wall,
+/area/ship/tauscoutship/wings/starboard)
+"OU" = (
+/turf/simulated/floor/tiled/tau/orange,
+/area/ship/tauscoutship/wings/starboard)
+"OY" = (
+/obj/machinery/computer/ship/navigation{
+	dir = 4
+	},
+/turf/simulated/floor/shuttle/black,
+/area/ship/tauscoutshuttle)
+"Pd" = (
+/obj/paint/sun,
+/turf/simulated/wall/ocp_wall,
+/area/ship/tauscoutship/robotics)
+"Pn" = (
+/obj/structure/cable/cyan{
+	d1 = 1;
+	d2 = 2;
+	icon_state = "1-2"
+	},
+/turf/simulated/floor/shuttle/black,
+/area/ship/tauscoutshuttle)
+"Pr" = (
+/obj/structure/flora/pottedplant/overgrown,
+/turf/simulated/floor/shuttle/black,
+/area/ship/tauscoutship/wings/starboard)
+"PC" = (
+/obj/structure/hygiene/sink{
+	dir = 8;
+	pixel_x = -7;
+	pixel_y = 2
+	},
+/obj/machinery/light/tau{
+	dir = 8;
+	icon_state = "tube1"
+	},
+/turf/simulated/floor/tiled/tau/blue,
+/area/ship/tauscoutship/crew/rec)
+"PD" = (
+/obj/machinery/power/shield_generator,
+/obj/structure/cable{
+	d2 = 2;
+	icon_state = "0-2"
+	},
+/turf/simulated/floor/shuttle/black,
+/area/ship/tauscoutship/command/bridge)
+"PG" = (
+/obj/structure/table/steel,
+/obj/machinery/button/blast_door{
+	id_tag = "main_airlock_window";
+	name = "Airlock Window Doors";
+	pixel_y = -2
+	},
+/obj/machinery/button/blast_door{
+	id_tag = "main_airlock_door";
+	name = "Airlock Blast Doors";
+	pixel_y = 7
+	},
+/turf/simulated/floor/shuttle/black,
+/area/ship/tauscoutship/dock)
+"PH" = (
+/obj/machinery/atmospherics/unary/vent_pump/high_volume/shuttle{
+	id_tag = "xil_shuttle_pump_out_internal"
+	},
+/obj/machinery/embedded_controller/radio/airlock/docking_port{
+	cycle_to_external_air = 1;
+	frequency = 1331;
+	id_tag = "xil_shuttle";
+	pixel_y = -24;
+	req_access = list("ACCESS_TAUSCOUT");
+	tag_exterior_sensor = "xil_shuttle_sensor_external"
+	},
+/turf/simulated/floor/shuttle/black,
+/area/ship/tauscoutshuttle)
+"PJ" = (
+/obj/structure/table/steel,
+/obj/machinery/recharger,
+/turf/simulated/floor/shuttle/black,
+/area/ship/tauscoutship/dock)
+"PM" = (
+/obj/machinery/computer/ship/engines{
+	dir = 4
+	},
+/obj/machinery/light/tau{
+	dir = 8
+	},
+/turf/simulated/floor/shuttle/black,
+/area/ship/tauscoutshuttle2)
+"PP" = (
+/obj/machinery/atmospherics/unary/vent_pump/high_volume/shuttle{
+	dir = 8;
+	id_tag = "xil_scoutship_fore_pumps"
+	},
+/turf/simulated/floor/shuttle/black,
+/area/ship/tauscoutship/dock)
+"PS" = (
+/obj/machinery/light/tau{
+	dir = 1
+	},
+/obj/machinery/power/shield_generator,
+/obj/structure/cable/cyan{
+	d2 = 2;
+	icon_state = "0-2"
+	},
+/turf/simulated/floor/shuttle/black,
+/area/ship/tauscoutshuttle)
+"PT" = (
+/obj/machinery/portable_atmospherics/canister/phoron,
+/turf/simulated/floor/shuttle/black,
+/area/ship/tauscoutshuttle2)
+"PW" = (
+/obj/paint/sun,
+/obj/structure/cable{
+	icon_state = "2-8"
+	},
+/turf/simulated/wall/ocp_wall,
+/area/ship/tauscoutship/dock)
+"Qb" = (
+/obj/structure/bed/chair/shuttle/blue,
+/obj/machinery/light/tau{
+	dir = 1
+	},
+/turf/simulated/floor/shuttle/black,
+/area/ship/tauscoutshuttle2)
+"Qg" = (
+/obj/machinery/shipsensors/upgraded,
+/turf/simulated/floor/plating,
+/area/ship/tauscoutshuttle)
+"Ql" = (
+/obj/machinery/artifact_analyser,
+/obj/structure/table/steel,
+/turf/simulated/floor/tiled/tau/red,
+/area/ship/tauscoutship/crew/labs)
+"Qp" = (
+/obj/machinery/alarm/tau{
+	pixel_y = 22
+	},
+/turf/simulated/floor/shuttle/black,
+/area/ship/tauscoutship/corridor)
+"Qr" = (
+/obj/structure/cable{
+	d1 = 4;
+	d2 = 8;
+	icon_state = "4-8"
+	},
+/obj/catwalk_plated/dark,
+/obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
+	dir = 9
+	},
+/obj/machinery/atmospherics/pipe/simple/hidden/supply{
+	dir = 10
+	},
+/turf/simulated/floor/plating,
+/area/ship/tauscoutship/maintenance/power)
+"QA" = (
+/obj/machinery/light/tau,
+/obj/machinery/pointdefense_control{
+	initial_id_tag = "Tau"
+	},
+/turf/simulated/floor/shuttle/black,
+/area/ship/tauscoutship/command/bridge)
+"QP" = (
+/obj/paint/sun,
+/turf/simulated/wall/ocp_wall,
+/area/ship/tauscoutship/dock)
+"QR" = (
+/obj/machinery/light/tau{
+	dir = 1;
+	icon_state = "tube1"
+	},
+/turf/simulated/floor/shuttle/black,
+/area/ship/tauscoutship/corridor)
+"Rb" = (
+/obj/machinery/atmospherics/pipe/simple/hidden/scrubbers,
+/obj/structure/cable{
+	d1 = 2;
+	d2 = 4;
+	icon_state = "2-4"
+	},
+/turf/simulated/floor/shuttle/black,
+/area/ship/tauscoutship/command/bridge)
+"Rc" = (
+/obj/machinery/power/apc/critical{
+	dir = 4;
+	name = "east bump";
+	pixel_x = 24;
+	req_access = list("ACCESS_TAUSCOUT")
+	},
+/obj/machinery/power/terminal{
+	dir = 4
+	},
+/obj/structure/cable,
+/turf/simulated/floor/shuttle/black,
+/area/ship/tauscoutship/corridor)
+"Re" = (
+/obj/machinery/atmospherics/unary/tank/air{
+	start_pressure = 4559.63
+	},
+/obj/floor_decal/industrial/outline/blue,
+/obj/machinery/light/tau{
+	dir = 1
+	},
+/turf/simulated/floor/tiled/tau/orange,
+/area/ship/tauscoutship/maintenance/atmos)
+"Rf" = (
+/obj/floor_decal/industrial/outline/blue,
+/obj/machinery/atmospherics/unary/tank/air{
+	dir = 8;
+	start_pressure = 4559.63
+	},
+/turf/simulated/floor/shuttle/black,
+/area/ship/tauscoutshuttle2)
+"Ro" = (
+/obj/structure/cable/cyan{
+	d1 = 4;
+	d2 = 8;
+	icon_state = "4-8"
+	},
+/obj/machinery/atmospherics/binary/pump{
+	dir = 4
+	},
+/turf/simulated/floor/shuttle/black,
+/area/ship/tauscoutshuttle)
+"Rs" = (
+/obj/structure/table/rack/dark,
+/obj/structure/window/reinforced{
+	dir = 8
+	},
+/turf/simulated/floor/tiled/tau/orange,
+/area/ship/tauscoutship/wings/starboard)
+"Ry" = (
+/obj/structure/largecrate/animal/mulebot,
+/turf/simulated/floor/tiled/tau/green,
+/area/ship/tauscoutship/robotics)
+"RB" = (
+/obj/structure/cable/yellow{
+	d1 = 4;
+	d2 = 8;
+	icon_state = "4-8"
+	},
+/obj/machinery/atmospherics/pipe/simple/hidden/supply{
+	dir = 4
+	},
+/obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
+	dir = 9
+	},
+/turf/simulated/floor/shuttle/black,
+/area/ship/tauscoutshuttle2)
+"RG" = (
+/obj/machinery/power/smes/buildable/max_cap_in_out,
+/obj/structure/cable/cyan{
+	d2 = 2;
+	icon_state = "0-2"
+	},
+/turf/simulated/floor/shuttle/black,
+/area/ship/tauscoutshuttle2)
+"RO" = (
+/obj/machinery/atmospherics/unary/vent_pump/on,
+/obj/structure/bed/chair/shuttle/blue,
+/obj/machinery/access_button{
+	command = "cycle_interior";
+	frequency = 1332;
+	master_tag = "xil_shuttle";
+	pixel_y = 24
+	},
+/turf/simulated/floor/shuttle/black,
+/area/ship/tauscoutshuttle2)
+"RP" = (
+/turf/simulated/floor/plating,
+/area/ship/tauscoutshuttle2)
+"Sd" = (
+/obj/machinery/embedded_controller/radio/airlock/docking_port{
+	cycle_to_external_air = 1;
+	frequency = 1331;
+	id_tag = "xil_shuttle";
+	pixel_y = 15;
+	req_access = list("ACCESS_TAUSCOUT");
+	tag_exterior_sensor = "xil_shuttle_sensor_external";
+	pixel_x = -7
+	},
+/obj/machinery/atmospherics/unary/vent_pump/high_volume/shuttle{
+	dir = 8;
+	id_tag = "xil_shuttle_pump_out_external"
+	},
+/turf/simulated/floor/shuttle/black,
+/area/ship/tauscoutshuttle)
+"Si" = (
+/obj/machinery/light/tau{
+	dir = 1
+	},
+/obj/machinery/atmospherics/unary/vent_pump/high_volume/shuttle{
+	dir = 8;
+	id_tag = "xil_scoutship_fore_pumps"
+	},
+/turf/simulated/floor/shuttle/black,
+/area/ship/tauscoutship/dock)
+"Sm" = (
+/obj/paint/sun,
+/turf/simulated/wall/ocp_wall,
+/area/ship/tauscoutshuttle)
+"So" = (
+/obj/machinery/power/terminal{
+	dir = 4
+	},
+/obj/structure/cable/yellow,
+/turf/simulated/floor/shuttle/black,
+/area/ship/tauscoutshuttle2)
+"SE" = (
+/obj/structure/bed/padded,
+/obj/item/bedsheet/hop,
+/turf/simulated/floor/shuttle/black,
+/area/ship/tauscoutship/crew/quarters)
+"SN" = (
+/obj/machinery/ion_engine{
+	dir = 8
+	},
+/turf/simulated/floor/plating,
+/area/ship/tauscoutshuttle2)
+"SQ" = (
+/obj/machinery/atmospherics/unary/vent_scrubber/on{
+	dir = 8
+	},
+/turf/simulated/floor/shuttle/black,
+/area/ship/tauscoutshuttle)
+"SS" = (
+/obj/machinery/artifact_scanpad,
+/obj/floor_decal/industrial/hatch/red,
+/turf/simulated/floor/tiled/tau/red,
+/area/ship/tauscoutship/crew/labs)
+"SY" = (
+/obj/floor_decal/industrial/outline/blue,
+/obj/machinery/atmospherics/portables_connector,
+/turf/simulated/floor/tiled/tau/orange,
+/area/ship/tauscoutship/maintenance/atmos)
+"Ta" = (
+/obj/paint/sun,
+/obj/structure/cable{
+	d1 = 1;
+	d2 = 2;
+	icon_state = "1-2"
+	},
+/turf/simulated/wall/ocp_wall,
+/area/ship/tauscoutship/externalwing/port)
+"Tb" = (
+/obj/paint/sun,
+/turf/simulated/wall/ocp_wall,
+/area/ship/tauscoutshuttle2)
+"Tj" = (
+/obj/structure/flora/pottedplant/large,
+/obj/structure/window/reinforced{
+	dir = 1;
+	color = "grey"
+	},
+/turf/simulated/floor/tiled/tau/orange,
+/area/ship/tauscoutship/wings/starboard)
+"Tm" = (
+/obj/machinery/atmospherics/pipe/simple/hidden/scrubbers,
+/obj/machinery/atmospherics/pipe/simple/hidden/supply,
+/obj/structure/cable{
+	d1 = 1;
+	d2 = 2;
+	icon_state = "1-2"
+	},
+/obj/machinery/door/airlock/glass/civilian{
+	name = "Crew Quarters"
+	},
+/obj/machinery/door/firedoor/autoset,
+/turf/simulated/floor/tiled/tau/blue,
+/area/ship/tauscoutship/crew/quarters)
+"Tz" = (
+/obj/paint/sun,
+/obj/structure/cable{
+	d1 = 1;
+	d2 = 2;
+	icon_state = "1-2"
+	},
+/turf/simulated/wall/ocp_wall,
+/area/ship/tauscoutship/crew/rec)
+"TE" = (
+/obj/catwalk_plated/dark,
+/obj/machinery/light/tau,
+/obj/structure/cable{
+	d1 = 1;
+	d2 = 8;
+	icon_state = "1-8"
+	},
+/turf/simulated/floor/plating,
+/area/ship/tauscoutship/maintenance/power)
+"TL" = (
+/obj/paint/sun,
+/obj/structure/cable{
+	d1 = 4;
+	d2 = 8;
+	icon_state = "4-8"
+	},
+/turf/simulated/wall/ocp_wall,
+/area/ship/tauscoutship/dock)
+"TO" = (
+/obj/wallframe_spawn/reinforced_phoron/hull,
+/obj/paint/sun,
+/turf/simulated/floor/shuttle/black,
+/area/ship/tauscoutship/dock)
+"TQ" = (
+/obj/paint/sun,
+/obj/machinery/atmospherics/pipe/simple/hidden/supply,
+/turf/simulated/wall/ocp_wall,
+/area/ship/tauscoutship/command/armory)
+"TX" = (
+/obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
+	dir = 5
+	},
+/obj/paint/sun,
+/turf/simulated/wall/ocp_wall,
+/area/ship/tauscoutshuttle)
+"TZ" = (
+/obj/machinery/cooker/grill,
+/turf/simulated/floor/tiled/tau/blue,
+/area/ship/tauscoutship/crew/rec)
+"Ub" = (
+/obj/paint/sun,
+/obj/structure/cable{
+	d1 = 1;
+	d2 = 2;
+	icon_state = "1-2"
+	},
+/turf/simulated/wall/ocp_wall,
+/area/ship/tauscoutship/dock)
+"Uf" = (
+/obj/machinery/atmospherics/unary/vent_scrubber/on{
+	dir = 8
+	},
+/turf/simulated/floor/tiled/tau/red,
+/area/ship/tauscoutship/crew/labs)
+"Uh" = (
+/obj/machinery/atmospherics/pipe/simple/hidden/scrubbers,
+/obj/machinery/portable_atmospherics/canister/empty/air,
+/turf/simulated/floor/shuttle/black,
+/area/ship/tauscoutshuttle2)
+"Uo" = (
+/obj/machinery/light/tau{
+	dir = 1;
+	icon_state = "tube1"
+	},
+/turf/simulated/floor/shuttle/black,
+/area/ship/tauscoutship/wings/port)
+"Uu" = (
+/obj/machinery/artifact_harvester,
+/obj/structure/table/steel,
+/turf/simulated/floor/tiled/tau/red,
+/area/ship/tauscoutship/crew/labs)
+"UD" = (
+/obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
+	dir = 5
+	},
+/obj/machinery/atmospherics/pipe/simple/hidden/supply{
+	dir = 5
+	},
+/obj/structure/cable{
+	d1 = 1;
+	d2 = 4;
+	icon_state = "1-4"
+	},
+/obj/structure/cable/yellow{
+	d1 = 1;
+	d2 = 2;
+	icon_state = "1-2"
+	},
+/obj/machinery/door/airlock{
+	name = "Shuttle Hangar"
+	},
+/turf/simulated/floor/shuttle/black,
+/area/ship/tauscoutship/wings/port)
+"UK" = (
+/obj/machinery/light/tau{
+	dir = 4
+	},
+/turf/simulated/floor/shuttle/black,
+/area/ship/tauscoutship/wings/starboard)
+"UL" = (
+/obj/floor_decal/industrial/outline/blue,
+/obj/machinery/atmospherics/portables_connector,
+/turf/simulated/floor/shuttle/black,
+/area/ship/tauscoutshuttle2)
+"UM" = (
+/obj/paint/sun,
+/turf/simulated/wall/ocp_wall,
+/area/ship/tauscoutship/externalwing/port)
+"UP" = (
+/obj/structure/cable{
+	d1 = 1;
+	d2 = 8;
+	icon_state = "1-8"
+	},
+/turf/simulated/floor/shuttle/black,
+/area/ship/tauscoutship/command/bridge)
+"UR" = (
+/obj/machinery/atmospherics/pipe/manifold/visible/red{
+	dir = 8
+	},
+/turf/simulated/floor/tiled/tau/orange,
+/area/ship/tauscoutship/maintenance/atmos)
+"UU" = (
+/obj/structure/cable/cyan{
+	d1 = 4;
+	d2 = 8;
+	icon_state = "4-8"
+	},
+/obj/machinery/atmospherics/pipe/manifold/visible/red{
+	dir = 1
+	},
+/obj/machinery/meter,
+/turf/simulated/floor/shuttle/black,
+/area/ship/tauscoutshuttle2)
+"UW" = (
+/obj/machinery/light/tau{
+	dir = 1;
+	icon_state = "tube1"
+	},
+/obj/structure/table/woodentable/ebony,
+/obj/item/reagent_containers/food/drinks/cans/waterbottle{
+	pixel_x = -3;
+	pixel_y = 4
+	},
+/obj/item/reagent_containers/food/drinks/cans/waterbottle{
+	pixel_x = 5;
+	pixel_y = 6
+	},
+/obj/item/reagent_containers/food/drinks/cans/waterbottle,
+/turf/simulated/floor/shuttle/black,
+/area/ship/tauscoutship/wings/port)
+"Va" = (
+/obj/machinery/atmospherics/unary/vent_scrubber/on{
+	dir = 1
+	},
+/obj/machinery/light/tau,
+/turf/simulated/floor/tiled/tau/green,
+/area/ship/tauscoutship/command/armory)
+"Vc" = (
+/obj/machinery/light/tau{
+	dir = 4;
+	icon_state = "tube1"
+	},
+/turf/simulated/floor/shuttle/black,
+/area/ship/tauscoutship/corridor)
+"Ve" = (
+/obj/machinery/atmospherics/unary/vent_scrubber/on{
+	dir = 8
+	},
+/turf/simulated/floor/shuttle/black,
+/area/ship/tauscoutshuttle2)
+"Vf" = (
+/obj/paint/sun,
+/obj/machinery/atmospherics/pipe/simple/hidden/supply{
+	dir = 5
+	},
+/turf/simulated/wall/ocp_wall,
+/area/ship/tauscoutshuttle2)
+"Vh" = (
+/obj/machinery/bodyscanner{
+	dir = 4
+	},
+/obj/machinery/light/tau{
+	dir = 1
+	},
+/turf/simulated/floor/tiled/tau/red,
+/area/ship/tauscoutship/crew/medbay)
+"Vy" = (
+/obj/machinery/atmospherics/unary/vent_pump/on{
+	dir = 8
+	},
+/obj/structure/hygiene/toilet{
+	pixel_y = 8
+	},
+/turf/simulated/floor/shuttle/black,
+/area/ship/tauscoutship/dock)
+"VA" = (
+/obj/structure/table/woodentable/ebony,
+/obj/item/reagent_containers/spray/sterilizine,
+/obj/item/reagent_containers/spray/cleaner{
+	pixel_x = -5
+	},
+/obj/machinery/atmospherics/unary/vent_pump/on{
+	dir = 1
+	},
+/obj/machinery/light/tau,
+/turf/simulated/floor/tiled/tau/red,
+/area/ship/tauscoutship/crew/medbay)
+"VD" = (
+/obj/machinery/computer/ship/engines{
+	dir = 4
+	},
+/obj/machinery/light/tau{
+	dir = 8
+	},
+/turf/simulated/floor/shuttle/black,
+/area/ship/tauscoutshuttle)
+"VM" = (
+/obj/machinery/atmospherics/pipe/manifold4w/hidden/supply,
+/obj/machinery/door/airlock/external/bolted_open{
+	frequency = 1332;
+	id_tag = "xil_shuttle_inner";
+	name = "Shuttle One Airlock"
+	},
+/obj/structure/cable/yellow{
+	d1 = 1;
+	d2 = 2;
+	icon_state = "1-2"
+	},
+/turf/simulated/floor/shuttle/black,
+/area/ship/tauscoutshuttle2)
+"VQ" = (
+/obj/machinery/atmospherics/unary/vent_scrubber/on,
+/obj/machinery/light/tau{
+	dir = 1
+	},
+/obj/structure/bed/chair/comfy/yellow{
+	dir = 4
+	},
+/turf/simulated/floor/shuttle/black,
+/area/ship/tauscoutship/wings/starboard)
+"VS" = (
+/obj/machinery/light/tau{
+	dir = 1
+	},
+/obj/machinery/vending/security{
+	scan_id = 0
+	},
+/turf/simulated/floor/shuttle/black,
+/area/ship/tauscoutshuttle2)
+"VZ" = (
+/obj/machinery/door/firedoor/autoset,
+/turf/simulated/floor/shuttle/black,
+/area/ship/tauscoutship/wings/port)
+"Wf" = (
+/obj/wallframe_spawn/reinforced_phoron/hull,
+/obj/paint/sun,
+/turf/simulated/floor/plating,
+/area/ship/tauscoutshuttle)
+"Wh" = (
+/obj/machinery/light/tau{
+	dir = 8
+	},
+/obj/structure/bed/chair/shuttle/blue{
+	dir = 1
+	},
+/mob/living/bot/medbot{
+	mob_size = 40;
+	name = "Anchored Medibot"
+	},
+/turf/simulated/floor/shuttle/black,
+/area/ship/tauscoutshuttle)
+"Ws" = (
+/obj/machinery/atmospherics/unary/vent_scrubber/on,
+/obj/structure/bed/chair/shuttle/blue,
+/turf/simulated/floor/shuttle/black,
+/area/ship/tauscoutshuttle)
+"Wu" = (
+/obj/structure/table/rack/dark,
+/obj/item/stack/flag/blue{
+	pixel_x = 5
+	},
+/obj/item/stack/flag/blue{
+	pixel_x = 10
+	},
+/obj/item/stack/flag/teal{
+	pixel_x = -6
+	},
+/obj/item/stack/flag/teal,
+/turf/simulated/floor/tiled/tau/green,
+/area/ship/tauscoutship/robotics)
+"WQ" = (
+/obj/structure/flora/pottedplant/aquatic,
+/obj/machinery/light/tau{
+	dir = 1;
+	icon_state = "tube1"
+	},
+/turf/simulated/floor/shuttle/black,
+/area/ship/tauscoutship/wings/port)
+"WS" = (
+/obj/paint/sun,
+/turf/simulated/wall/ocp_wall,
+/area/ship/tauscoutship/crew/quarters)
+"WZ" = (
+/obj/machinery/portable_atmospherics/hydroponics,
+/turf/simulated/floor/tiled/tau/blue,
+/area/ship/tauscoutship/crew/rec)
+"Xl" = (
+/obj/structure/bed/chair/comfy/red{
+	dir = 8
+	},
+/turf/simulated/floor/shuttle/black,
+/area/ship/tauscoutship/command/bridge)
+"Xs" = (
+/obj/structure/cable{
+	d1 = 4;
+	d2 = 8;
+	icon_state = "4-8"
+	},
+/obj/structure/table/rack/dark,
+/obj/item/cell/device/high/xenos,
+/obj/item/cell/device/high/xenos,
+/turf/simulated/floor/tiled/tau/green,
+/area/ship/tauscoutship/command/armory)
+"Xw" = (
+/obj/machinery/atmospherics/portables_connector{
+	dir = 1
+	},
+/turf/simulated/floor/tiled/tau/orange,
+/area/ship/tauscoutship/maintenance/atmos)
+"XC" = (
+/obj/machinery/power/terminal{
+	dir = 8
+	},
+/obj/structure/cable/cyan,
+/obj/machinery/power/apc/debug/skrell{
+	dir = 8;
+	pixel_x = -22
+	},
+/turf/simulated/floor/shuttle/black,
+/area/ship/tauscoutshuttle2)
+"XO" = (
+/obj/structure/cable{
+	d1 = 2;
+	d2 = 8;
+	desc = "A flexible superconducting cable for heavy-duty power transfer. It's been labeled 'chaos reigns'.";
+	icon_state = "2-8"
+	},
+/turf/simulated/floor/shuttle/black,
+/area/ship/tauscoutship/dock)
+"XU" = (
+/obj/machinery/atmospherics/pipe/manifold/hidden/scrubbers,
+/turf/simulated/floor/shuttle/black,
+/area/ship/tauscoutship/dock)
+"Ya" = (
+/obj/machinery/atmospherics/unary/vent_pump/high_volume/shuttle{
+	dir = 1;
+	id_tag = "xil_shuttle_pump"
+	},
+/turf/simulated/floor/shuttle/black,
+/area/ship/tauscoutshuttle)
+"Yh" = (
+/obj/structure/cable/cyan{
+	d1 = 4;
+	d2 = 8;
+	icon_state = "4-8"
+	},
+/obj/machinery/atmospherics/binary/pump{
+	dir = 4
+	},
+/turf/simulated/floor/shuttle/black,
+/area/ship/tauscoutshuttle2)
+"Yj" = (
+/obj/structure/bed/chair/comfy/red,
+/turf/simulated/floor/shuttle/black,
+/area/ship/tauscoutship/dock)
+"Yu" = (
+/obj/structure/bed/chair/office/comfy/black{
+	dir = 4
+	},
+/turf/simulated/floor/tiled/tau/blue,
+/area/ship/tauscoutship/crew/rec)
+"YA" = (
+/obj/structure/table/rack/dark,
+/obj/item/storage/belt/utility/full,
+/obj/item/storage/belt/utility/full,
+/obj/item/storage/belt/utility/full,
+/obj/machinery/alarm/tau{
+	pixel_y = 22
+	},
+/turf/simulated/floor/tiled/tau/green,
+/area/ship/tauscoutship/robotics)
+"YG" = (
+/obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
+	dir = 6
+	},
+/obj/machinery/atmospherics/pipe/simple/hidden/supply{
+	dir = 6
+	},
+/obj/structure/cable{
+	d1 = 2;
+	d2 = 4;
+	icon_state = "2-4"
+	},
+/obj/structure/cable/yellow{
+	d1 = 1;
+	d2 = 2;
+	icon_state = "1-2"
+	},
+/obj/machinery/door/airlock{
+	name = "Shuttle Hangar"
+	},
+/turf/simulated/floor/shuttle/black,
+/area/ship/tauscoutship/wings/starboard)
+"YN" = (
+/obj/wallframe_spawn/reinforced_phoron/hull,
+/obj/structure/cable/cyan{
+	d1 = 1;
+	d2 = 2;
+	icon_state = "1-2"
+	},
+/obj/paint/sun,
+/obj/structure/cable/yellow{
+	d1 = 4;
+	d2 = 8;
+	icon_state = "4-8"
+	},
+/turf/simulated/floor/plating,
+/area/ship/tauscoutshuttle)
+"YP" = (
+/obj/machinery/atmospherics/pipe/simple/hidden/scrubbers,
+/obj/paint/sun,
+/turf/simulated/wall/ocp_wall,
+/area/ship/tauscoutshuttle)
+"Zn" = (
+/obj/machinery/power/terminal{
+	dir = 4
+	},
+/obj/structure/cable/yellow,
+/turf/simulated/floor/shuttle/black,
+/area/ship/tauscoutshuttle)
+"Zt" = (
+/obj/machinery/atmospherics/pipe/simple/hidden/cyan{
+	dir = 5
+	},
+/turf/simulated/floor/shuttle/black,
+/area/ship/tauscoutship/dock)
+"ZC" = (
+/obj/machinery/atmospherics/unary/vent_pump/on{
+	dir = 4
+	},
+/obj/machinery/light/tau{
+	dir = 8;
+	icon_state = "tube1"
+	},
+/turf/simulated/floor/shuttle/black,
+/area/ship/tauscoutship/corridor)
+"ZF" = (
+/obj/submap_landmark/spawnpoint/tauscoutship/watercaste,
+/turf/simulated/floor/tiled/tau/blue,
+/area/ship/tauscoutship/crew/quarters)
+"ZH" = (
+/obj/paint/sun,
+/obj/structure/cable{
+	d1 = 2;
+	d2 = 4;
+	icon_state = "2-4"
+	},
+/turf/simulated/wall/ocp_wall,
+/area/ship/tauscoutship/robotics)
+"ZO" = (
+/obj/paint/sun,
+/obj/machinery/atmospherics/pipe/simple/hidden/supply{
+	dir = 6
+	},
+/turf/simulated/wall/ocp_wall,
+/area/ship/tauscoutshuttle)
+"ZP" = (
+/obj/machinery/door/firedoor/autoset,
+/turf/simulated/floor/shuttle/black,
+/area/ship/tauscoutship/wings/starboard)
+
+(1,1,1) = {"
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+"}
+(2,1,1) = {"
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+"}
+(3,1,1) = {"
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+"}
+(4,1,1) = {"
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+"}
+(5,1,1) = {"
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+"}
+(6,1,1) = {"
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+"}
+(7,1,1) = {"
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+"}
+(8,1,1) = {"
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+"}
+(9,1,1) = {"
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+"}
+(10,1,1) = {"
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+"}
+(11,1,1) = {"
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+"}
+(12,1,1) = {"
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+"}
+(13,1,1) = {"
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+kG
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+"}
+(14,1,1) = {"
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+yx
+Cm
+Cm
+Cm
+yx
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+"}
+(15,1,1) = {"
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+yx
+yx
+ii
+OF
+en
+yx
+yx
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+"}
+(16,1,1) = {"
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+yx
+yx
+ic
+sP
+Xl
+sP
+zv
+yx
+yx
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+"}
+(17,1,1) = {"
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+kE
+kd
+kd
+bH
+AQ
+sP
+sP
+sP
+sP
+QA
+NI
+kd
+yN
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+"}
+(18,1,1) = {"
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+yx
+yx
+hv
+ia
+hF
+jr
+id
+gX
+ij
+Rb
+ip
+yx
+yx
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+"}
+(19,1,1) = {"
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+yx
+yx
+yx
+yx
+sP
+Or
+vq
+ie
+sP
+Ee
+wN
+yx
+WS
+WS
+WS
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+"}
+(20,1,1) = {"
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+AU
+PC
+hl
+yx
+Eq
+Or
+EZ
+if
+pj
+Or
+kV
+yx
+zV
+SE
+WS
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+"}
+(21,1,1) = {"
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+AU
+gF
+yo
+yx
+PD
+ys
+AQ
+GL
+bQ
+Or
+sP
+fs
+qe
+zO
+WS
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+"}
+(22,1,1) = {"
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+AU
+AU
+uI
+AU
+yx
+yx
+hX
+ys
+ih
+ib
+UP
+yx
+yx
+WS
+WS
+WS
+WS
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+"}
+(23,1,1) = {"
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+AU
+AU
+hI
+gY
+li
+gF
+AU
+AU
+Eq
+ig
+nw
+CX
+CX
+CX
+CX
+qD
+Ka
+WS
+WS
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+"}
+(24,1,1) = {"
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+AU
+xj
+gF
+ha
+Yu
+gF
+hJ
+AU
+KN
+ks
+CX
+CX
+dP
+jo
+CX
+rl
+Cj
+zl
+WS
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+"}
+(25,1,1) = {"
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+AU
+Ap
+gS
+hb
+hm
+gF
+or
+AU
+QR
+kt
+CX
+cc
+dU
+jp
+CX
+Eg
+II
+zl
+WS
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+"}
+(26,1,1) = {"
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+AU
+gF
+gS
+NY
+uD
+gF
+hL
+AU
+Qp
+ku
+bP
+DB
+eZ
+jq
+CX
+pK
+zy
+jx
+WS
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+"}
+(27,1,1) = {"
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+AU
+hB
+gF
+KR
+su
+JT
+AU
+AU
+kq
+kt
+CX
+CX
+CX
+CX
+CX
+qu
+WS
+WS
+WS
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+"}
+(28,1,1) = {"
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+AU
+AU
+la
+gF
+hc
+gF
+gF
+AU
+ZC
+kq
+kt
+kA
+WS
+dh
+jn
+Ep
+pK
+An
+ee
+WS
+WS
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+"}
+(29,1,1) = {"
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+AU
+gz
+gH
+gT
+hd
+hn
+hn
+nj
+jh
+kr
+kv
+kB
+Tm
+di
+Oq
+Oq
+qm
+dA
+uU
+gi
+WS
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+"}
+(30,1,1) = {"
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+AU
+gA
+gF
+gU
+gF
+gF
+gF
+AU
+kq
+kq
+kt
+tZ
+WS
+dj
+dB
+ZF
+dB
+dB
+Ki
+dB
+WS
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+"}
+(31,1,1) = {"
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+AU
+AU
+gI
+nK
+ur
+ur
+gF
+AU
+AU
+kq
+kw
+Rc
+WS
+dk
+dC
+mt
+dC
+mt
+ee
+WS
+WS
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+"}
+(32,1,1) = {"
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+xW
+Tz
+Tz
+gV
+he
+he
+gF
+OC
+AU
+kq
+kt
+uk
+uk
+uk
+uk
+uk
+uk
+uk
+yU
+Ta
+wg
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+"}
+(33,1,1) = {"
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+AU
+gF
+gF
+gF
+gF
+LV
+AU
+kq
+kt
+uk
+qT
+dm
+dD
+dQ
+kc
+NR
+UM
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+"}
+(34,1,1) = {"
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+AU
+AU
+hf
+CA
+gF
+Mm
+AU
+kq
+kt
+uk
+cM
+dn
+dF
+KD
+ds
+Lv
+UM
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+"}
+(35,1,1) = {"
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+AU
+AU
+AU
+TZ
+gF
+WZ
+AU
+QR
+kt
+uk
+cN
+do
+dG
+dS
+uk
+uk
+UM
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+"}
+(36,1,1) = {"
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+AU
+ho
+gF
+wu
+AU
+kq
+tl
+uk
+cO
+dp
+dG
+dT
+uk
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+"}
+(37,1,1) = {"
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+AU
+xF
+NK
+hO
+AU
+kq
+kt
+uk
+cP
+dq
+dG
+dV
+uk
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+"}
+(38,1,1) = {"
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+AU
+AU
+AU
+AU
+AU
+kq
+kt
+uk
+cQ
+dr
+dG
+Ds
+uk
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+"}
+(39,1,1) = {"
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+zK
+hr
+hP
+hQ
+zK
+kq
+kx
+cp
+cR
+cR
+dH
+dX
+uk
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+"}
+(40,1,1) = {"
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+zK
+kR
+hz
+nc
+zK
+QR
+kt
+uk
+cS
+ds
+dI
+dY
+uk
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+"}
+(41,1,1) = {"
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+zK
+Al
+hz
+py
+zK
+kq
+kt
+uk
+Vh
+ds
+dI
+dZ
+uk
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+"}
+(42,1,1) = {"
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+zK
+BH
+hA
+hR
+hY
+kr
+ky
+uk
+cU
+ds
+dI
+MI
+uk
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+"}
+(43,1,1) = {"
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+zK
+hs
+Uf
+hS
+zK
+kq
+kt
+uk
+cV
+ds
+dI
+dZ
+uk
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+"}
+(44,1,1) = {"
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+uB
+gr
+gr
+gr
+uB
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+zK
+Ql
+wi
+hT
+zK
+kq
+tl
+uk
+Ak
+ds
+dI
+ea
+uk
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Tb
+gt
+gt
+gt
+Tb
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+"}
+(45,1,1) = {"
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Sm
+Sm
+OY
+cb
+mz
+Sm
+Aj
+Gw
+Gw
+Gw
+Gw
+Gw
+zK
+SS
+wi
+wi
+zK
+kq
+kt
+uk
+pY
+pY
+dJ
+uk
+uk
+Gw
+Gw
+Gw
+Gw
+Gw
+Tb
+Tb
+Fc
+rc
+JE
+Tb
+Tb
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+"}
+(46,1,1) = {"
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Sm
+VD
+aT
+cd
+aT
+Wh
+Sm
+Sm
+Gw
+Gw
+Gw
+Gw
+zK
+Uu
+wi
+hp
+zK
+kq
+kt
+uk
+cX
+ds
+dK
+VA
+uk
+Gw
+Gw
+Gw
+Gw
+Gw
+Tb
+PM
+fS
+Fo
+fS
+aI
+Tb
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+"}
+(47,1,1) = {"
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+uN
+dg
+ga
+IT
+aT
+ce
+aT
+aT
+aT
+dg
+uN
+Gw
+Gw
+Gw
+zK
+ht
+wi
+hU
+zK
+kq
+kt
+uk
+cY
+ds
+dL
+ec
+uk
+Gw
+Gw
+Gw
+RP
+Tb
+th
+Le
+fS
+FM
+fS
+PT
+Tb
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+"}
+(48,1,1) = {"
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Sm
+Sm
+Sm
+Sm
+Sm
+Sm
+sr
+aT
+go
+Sm
+Sm
+Sm
+Sm
+OP
+OP
+zK
+hu
+wi
+Lj
+zK
+QR
+kt
+uk
+mL
+ds
+dM
+ed
+Dy
+Dy
+Dy
+Tb
+Tb
+Tb
+Tb
+Qb
+fS
+Le
+fS
+Tb
+Tb
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+"}
+(49,1,1) = {"
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Sm
+aM
+dy
+gf
+hy
+Wf
+cf
+aY
+zZ
+ZO
+pz
+Oo
+yl
+Bo
+OP
+zK
+zK
+zK
+zK
+zK
+kq
+kt
+uk
+uk
+uk
+uk
+uk
+Dy
+Dy
+cK
+aS
+bN
+bI
+Vf
+RO
+EQ
+Le
+fS
+Tb
+Di
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+"}
+(50,1,1) = {"
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Sm
+PS
+Pn
+aZ
+Pn
+rv
+kZ
+kH
+ly
+It
+ot
+kI
+Ly
+aT
+mi
+Ex
+YG
+dE
+dE
+hZ
+kr
+kz
+JI
+im
+im
+im
+UD
+FX
+Nh
+fS
+oa
+uP
+aV
+VM
+mR
+Hu
+uP
+js
+Tb
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+"}
+(51,1,1) = {"
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Sm
+aO
+aU
+gn
+Kh
+YN
+Ws
+ba
+JX
+uK
+Ya
+PH
+yl
+Sd
+OP
+OP
+vP
+FQ
+dl
+ZP
+Vc
+kt
+VZ
+il
+il
+qG
+qM
+Dy
+Dy
+xA
+aS
+CH
+ni
+Ce
+IO
+Mb
+Le
+lq
+Tb
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+"}
+(52,1,1) = {"
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Sm
+Sm
+Sm
+bn
+xL
+cm
+aR
+cE
+YP
+TX
+Sm
+Sm
+Sm
+OP
+OP
+OP
+vP
+dl
+dl
+mI
+mI
+nr
+mI
+mI
+il
+il
+iv
+Dy
+Dy
+Dy
+Tb
+Tb
+Tb
+gj
+Uh
+RB
+Mk
+lq
+Tb
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+"}
+(53,1,1) = {"
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Qg
+Sm
+kQ
+aT
+aX
+aT
+cF
+Ii
+SQ
+Sm
+uN
+Gw
+Gw
+OP
+OP
+FY
+dl
+oj
+mI
+bV
+bS
+cq
+mI
+Uo
+il
+iv
+Dy
+Dy
+Dy
+Gw
+RP
+Tb
+Nf
+BK
+zX
+bp
+IC
+kj
+Hv
+Tb
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+"}
+(54,1,1) = {"
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Sm
+Sm
+EO
+fZ
+aT
+Ro
+Av
+Sm
+Sm
+Gw
+Gw
+OP
+OP
+Lr
+gy
+dl
+Pr
+mI
+bw
+bT
+cr
+mI
+il
+il
+iv
+il
+Dy
+Dy
+Gw
+Gw
+Tb
+BR
+fS
+OD
+fS
+yS
+XC
+Ve
+Tb
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+"}
+(55,1,1) = {"
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+tN
+Sm
+fR
+wb
+Zn
+pa
+nD
+Sm
+sG
+Gw
+Gw
+OP
+Lz
+dl
+gy
+dl
+mI
+mI
+bx
+bT
+IQ
+mI
+mI
+il
+iv
+il
+qG
+Dy
+Gw
+Gw
+Tb
+Tb
+VS
+My
+fS
+Yh
+yc
+Tb
+Tb
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+"}
+(56,1,1) = {"
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Sm
+Sm
+bO
+mn
+cl
+Sm
+Sm
+Gw
+Gw
+OP
+OP
+GN
+dl
+gy
+oj
+mI
+bh
+by
+Qr
+Lw
+da
+mI
+UW
+iv
+il
+il
+Dy
+Dy
+Gw
+Gw
+Tb
+UL
+No
+So
+UU
+HR
+Tb
+SN
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+"}
+(57,1,1) = {"
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+gO
+QP
+tN
+Sm
+Sm
+Sm
+Sm
+Sm
+tN
+Gw
+Gw
+OP
+dl
+dl
+dl
+gy
+mI
+mI
+bi
+bz
+bW
+bz
+db
+mI
+mI
+iv
+il
+il
+il
+Dy
+Dy
+Gw
+SN
+Tb
+Rf
+RG
+cw
+Tb
+Tb
+Pd
+Pd
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+"}
+(58,1,1) = {"
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+QP
+PW
+Ub
+bv
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+OP
+gB
+gK
+dE
+dE
+gM
+mI
+Ji
+bj
+bA
+bX
+cs
+bj
+pe
+mI
+ix
+im
+im
+iu
+iR
+Dy
+Gw
+Gw
+Tb
+Tb
+Tb
+Tb
+Tb
+SN
+Pd
+Pd
+MM
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+"}
+(59,1,1) = {"
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+QP
+bm
+bm
+TL
+QP
+QP
+Gw
+Gw
+Gw
+Gw
+OP
+OP
+Hf
+gL
+dl
+dl
+oj
+mI
+Nw
+bk
+bB
+bY
+cu
+dc
+dv
+mI
+xa
+il
+il
+iL
+OH
+Dy
+Dy
+Gw
+Gw
+SN
+SN
+SN
+Gw
+Pd
+ke
+ke
+hx
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+"}
+(60,1,1) = {"
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+QP
+fP
+pb
+uJ
+Zt
+QP
+Gw
+Gw
+Gw
+OP
+OP
+ft
+gQ
+gy
+dl
+LW
+Rs
+mI
+mI
+bl
+bD
+bZ
+cv
+va
+mI
+mI
+iz
+il
+il
+iv
+il
+iW
+Dy
+Dy
+Gw
+Gw
+Gw
+Pd
+Pd
+jW
+bC
+mx
+hx
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+"}
+(61,1,1) = {"
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+QP
+QP
+QP
+TL
+ye
+QP
+QP
+Gw
+Gw
+OP
+bR
+gd
+dl
+gy
+dl
+OU
+OU
+MS
+mI
+Na
+bE
+HG
+bz
+TE
+mI
+bF
+il
+il
+iG
+iN
+iT
+iT
+IS
+Dy
+iE
+Gw
+ZH
+Iu
+jP
+vx
+vx
+fy
+eo
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+"}
+(62,1,1) = {"
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+QP
+JZ
+xo
+PW
+pm
+qs
+bv
+QP
+QP
+QP
+VQ
+gp
+dl
+gy
+dl
+hi
+OU
+uZ
+mI
+mI
+mI
+mI
+mI
+mI
+mI
+WQ
+il
+il
+iG
+iO
+iV
+iV
+iY
+Dy
+Dy
+Dy
+hx
+Ry
+jQ
+bC
+bC
+bC
+Pd
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+"}
+(63,1,1) = {"
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+hk
+er
+fe
+fg
+fp
+jg
+XO
+sD
+fC
+QP
+gE
+gw
+dl
+gy
+dl
+JN
+lQ
+OP
+mI
+Gw
+Gw
+Gw
+Gw
+Gw
+mI
+Dy
+il
+il
+iH
+iv
+il
+il
+il
+Pd
+YA
+fH
+qC
+bC
+jQ
+yF
+kh
+kh
+Pd
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+"}
+(64,1,1) = {"
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+QP
+Si
+PP
+QP
+fq
+fu
+fD
+fD
+fL
+lc
+dE
+gx
+dE
+gM
+dl
+Tj
+OP
+OP
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Dy
+Dy
+yr
+il
+iv
+il
+il
+il
+wk
+bC
+bC
+jd
+Kn
+bC
+bC
+Pd
+Pd
+Pd
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+"}
+(65,1,1) = {"
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+QP
+Ac
+Ac
+QP
+kn
+fv
+jg
+jg
+xI
+uX
+dl
+gy
+dl
+dl
+dl
+OP
+OP
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Dy
+Dy
+iJ
+iQ
+im
+im
+iZ
+Cv
+tY
+tY
+jf
+ji
+bC
+bC
+Pd
+Pd
+Pd
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+"}
+(66,1,1) = {"
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+QP
+PG
+PJ
+TO
+fr
+DD
+jg
+KV
+fN
+QP
+UK
+gy
+dl
+UK
+OP
+OP
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Dy
+Dy
+is
+ir
+yr
+iv
+Pd
+fw
+fx
+km
+fM
+Cd
+Wu
+Pd
+Pd
+Pd
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+"}
+(67,1,1) = {"
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+QP
+ng
+Yj
+QP
+QP
+Ng
+my
+QP
+vI
+vI
+vI
+rx
+vI
+vI
+vI
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Fl
+Fl
+Fl
+Fl
+ey
+Fl
+Fl
+Fl
+nG
+fM
+ry
+Pd
+Pd
+Pd
+Pd
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+"}
+(68,1,1) = {"
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+QP
+Oe
+jg
+fj
+zT
+ju
+IJ
+vI
+ab
+Kr
+ac
+at
+Om
+vI
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+TQ
+aa
+LD
+ez
+eG
+eN
+Fl
+jB
+fM
+eV
+Pd
+Pd
+Pd
+Pd
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+"}
+(69,1,1) = {"
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+QP
+fa
+sQ
+fk
+AT
+sQ
+wy
+vI
+LI
+aj
+ac
+ac
+ay
+vI
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Fl
+Gq
+ev
+eA
+eH
+Va
+Fl
+eW
+fM
+fh
+Pd
+Pd
+Pd
+Pd
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+"}
+(70,1,1) = {"
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+QP
+QP
+MR
+OG
+AT
+MR
+XU
+vI
+ad
+ak
+ac
+aw
+az
+vI
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Fl
+Gq
+eu
+Xs
+eu
+eP
+Fl
+jD
+fM
+jF
+Pd
+Pd
+Pd
+Pd
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+"}
+(71,1,1) = {"
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+QP
+QP
+QP
+QP
+wo
+fA
+Od
+vI
+Ax
+al
+ac
+au
+aA
+vI
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Fl
+ep
+eu
+Xs
+eu
+eQ
+Fl
+Oh
+fM
+rz
+Pd
+Pd
+Pd
+Pd
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+"}
+(72,1,1) = {"
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+QP
+QP
+QP
+Vy
+fB
+jg
+vI
+Re
+uQ
+am
+av
+aB
+vI
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Fl
+eq
+ew
+eC
+eu
+gP
+Fl
+jE
+fM
+jU
+Pd
+Pd
+Pd
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+"}
+(73,1,1) = {"
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+QP
+QP
+yf
+jg
+jg
+vI
+SY
+ag
+an
+oB
+aC
+vI
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Fl
+es
+eu
+eL
+eu
+eS
+Fl
+fb
+fM
+jV
+Pd
+Pd
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+"}
+(74,1,1) = {"
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+QP
+QP
+lG
+fE
+vI
+ah
+UR
+ao
+Xw
+aD
+vI
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Fl
+Gq
+eu
+eD
+eu
+eT
+Fl
+jG
+jO
+Pd
+Pd
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+"}
+(75,1,1) = {"
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+QP
+QP
+QP
+vI
+ah
+EY
+ao
+av
+aE
+vI
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Fl
+Gq
+eu
+eu
+eu
+eu
+Fl
+Pd
+Pd
+Pd
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+"}
+(76,1,1) = {"
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+QP
+QP
+vI
+ah
+ar
+ac
+wL
+aF
+vI
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Fl
+Aq
+eI
+eF
+vh
+eU
+Fl
+Pd
+Pd
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+"}
+(77,1,1) = {"
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+vI
+vI
+vI
+vI
+vI
+vI
+vI
+vI
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Fl
+Fl
+Fl
+Fl
+Fl
+Fl
+Fl
+Fl
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+"}
+(78,1,1) = {"
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+fF
+fF
+fF
+fF
+fF
+fF
+vI
+vI
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Fl
+Fl
+kF
+kF
+kF
+kF
+kF
+kF
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+"}
+(79,1,1) = {"
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+vI
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Fl
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+"}
+(80,1,1) = {"
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+"}
+(81,1,1) = {"
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+"}
+(82,1,1) = {"
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+"}
+(83,1,1) = {"
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+"}
+(84,1,1) = {"
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+"}
+(85,1,1) = {"
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+"}
+(86,1,1) = {"
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+"}
+(87,1,1) = {"
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+"}
+(88,1,1) = {"
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+"}
+(89,1,1) = {"
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+"}
+(90,1,1) = {"
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+"}
+(91,1,1) = {"
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+"}
+(92,1,1) = {"
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+"}
+(93,1,1) = {"
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+"}
+(94,1,1) = {"
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+"}
+(95,1,1) = {"
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+"}
+(96,1,1) = {"
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+"}
+(97,1,1) = {"
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+"}
+(98,1,1) = {"
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+"}
+(99,1,1) = {"
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+"}
+(100,1,1) = {"
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+Gw
+"}

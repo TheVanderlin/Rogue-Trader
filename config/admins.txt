@@ -1,0 +1,50 @@
+######################################################################
+# Basically, ckey goes first. Rank goes after the "-"                #
+# Case is not important for ckey.                                    #
+# Case IS important for the rank. However punctuation/spaces are not #
+# Ranks can be anything defined in admin_ranks.txt           ~Carn   #
+######################################################################
+
+TheBananaBunch - Suzerain
+Alanii - Saintess
+WoodenTucker - Archon
+
+Somenerd - RetiredAdmin
+Rushodan - RetiredAdmin
+okithedoki - RetiredAdmin
+blankcat - RetiredAdmin
+Alexeivichi - RetiredAdmin
+budgetcommander - RetiredAdmin
+Daelso - Magos
+
+Koshi Kaiser - Librarian
+Lord inquisitor plasmaman - Librarian
+
+#Fauxvail - Librarian
+
+Atomic Galaxy - Librarian
+
+Antifort - Librarian
+
+Invyicta - Librarian
+
+EclipseNutellabrot - Librarian
+
+Mwhite11 - RetiredAdmin
+
+Magisterium - Magos
+
+Oprime - Inquisitor
+
+
+Schwimmbadpommes - Castellan
+
+Mamuliano - Castellan
+
+Yacobpo157 - Castellan
+
+Blackwombat - Enforcer
+
+Gruesomeborg68915 - Arbitrator
+Mishuliny - Castellan
+PlagueOfTime - Enforcer

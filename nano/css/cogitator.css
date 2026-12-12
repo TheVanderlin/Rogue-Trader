@@ -1,0 +1,15 @@
+/* Shipboard cogitator interfaces only. Keep status colours distinct. */
+body {
+    background: #201e1a;
+    color: #e6dcc4;
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 14px;
+}
+#uiTitleWrapper { background: #29241e; border-bottom: 1px solid #826641; }
+#uiTitleText { color: #d9ad69; font-family: Georgia, serif; }
+hr { background-color: #826641; }
+.link { background: #3c3023; color: #eee0c5; border-color: #796042; }
+a:hover, .zoomLink:hover, .linkActive:hover { background: #685039; }
+.linkPending, .linkPending:hover { background: #685039; }
+.linkOn, .selected { border-color: #9b8051; }
+input, textarea, select { background: #28241e; color: #e6dcc4; border: 1px solid #796042; font-family: inherit; }

@@ -1,0 +1,145 @@
+/* Shared by character setup, skill selection, and the lobby. */
+.uiTitle {
+	background: #282522;
+	border-bottom-color: #6c5840;
+	color: #dfbc81;
+}
+.uiTitle tt, .uiContent {
+	font-family: "Segoe UI", Verdana, sans-serif;
+}
+.uiContent { color: #e7decf; }
+.character-toolbar, .character-layout { color: #e7decf; }
+.character-toolbar {
+	margin: 12px 12px 16px;
+	padding: 12px;
+	background: #282522;
+	border-bottom: 1px solid #6c5840;
+}
+.character-actions {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	gap: 6px;
+}
+.character-actions strong { margin-right: 6px; }
+.character-tabs { margin-top: 12px; }
+.character-toolbar a, .character-section a:where(:not(.linkOn, .linkOff, .white, .Points, .Current)) {
+	display: inline-block;
+	margin: 1px 0;
+	padding: 2px 6px;
+	border: 1px solid #655646;
+	background: #37302a;
+	color: #f0e3cf;
+	cursor: pointer;
+}
+.character-toolbar a:hover, .character-section a:where(:not(.linkOn, .linkOff, .white, .Points, .Current)):hover,
+.character-toolbar a:focus-visible, .character-section a:where(:not(.linkOn, .linkOff, .white, .Points, .Current)):focus-visible {
+	color: #fff8e9;
+	border-color: #ceaa68;
+	background: #56432d;
+}
+.character-toolbar .character-save, .character-active-tab,
+.character-section a.character-primary:not(.linkOn) {
+	padding: 2px 6px;
+	border: 1px solid #9f7e45;
+	background: #695231;
+	color: #fff4dc;
+}
+.character-layout {
+	display: grid;
+	grid-template-columns: minmax(0, 1fr) minmax(260px, 42%);
+	align-items: start;
+	gap: 16px;
+	margin: 0 12px 16px;
+}
+.character-section {
+	padding: 14px;
+	border: 1px solid #514538;
+	background: #24211e;
+	line-height: 1.5;
+}
+.character-tab-content { margin: 0 12px 16px; overflow-x: auto; }
+.character-fields .character-section + .character-section { margin-top: 12px; }
+.character-section h2 {
+	margin: 0 0 8px;
+	font-size: 1em;
+	color: #dfbc81;
+}
+.character-preview { position: sticky; top: 12px; }
+.character-portrait {
+	margin-bottom: 12px;
+	padding: 8px;
+	background: #141210;
+	border: 1px solid #514538;
+	text-align: center;
+}
+.character-portrait img {
+	display: block;
+	max-width: 100%;
+	height: auto;
+	margin: auto;
+	image-rendering: pixelated;
+}
+.character-lobby, .character-skills { margin: 12px; }
+.character-lobby .character-actions { margin-bottom: 12px; }
+.character-lobby .character-actions:last-child { margin-bottom: 0; }
+.character-lobby .character-section + .character-section,
+.character-skills .character-section + .character-section { margin-top: 12px; }
+.character-lobby .lobby-briefing p { margin: 0 0 8px; }
+.skill-budget {
+	position: sticky;
+	top: 38px;
+	z-index: 1;
+	margin-bottom: 12px;
+	color: #dfbc81;
+}
+.skill-row {
+	display: grid;
+	grid-template-columns: minmax(140px, 30%) minmax(0, 1fr);
+	align-items: baseline;
+	gap: 8px;
+	padding: 6px 0;
+	border-top: 1px solid #40372e;
+}
+.skill-options { flex: 1; }
+.skill-options > span, .character-section .skill-options > a.Current {
+	display: inline-block;
+	padding: 2px 6px;
+	border: 1px solid #655646;
+	color: #e7decf;
+	white-space: nowrap;
+}
+.character-section .skill-options > .Current {
+	background: #314632;
+	border-color: #648062;
+	color: #e9f2dd;
+}
+.skill-options > .Unavailable, .skill-options > .Toohigh {
+	background: #2e2a26;
+	color: #bcb0a0;
+}
+@media (max-width: 680px) {
+	.character-layout { grid-template-columns: minmax(0, 1fr); }
+	.character-preview { position: static; grid-row: 1; }
+}
+@media (max-width: 540px) {
+	.skill-row { grid-template-columns: minmax(0, 1fr); }
+}
+
+.character-window-title {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	cursor: move;
+	user-select: none;
+	touch-action: none;
+}
+.character-window-close {
+	background: transparent;
+	border: 0;
+	color: #dfbc81;
+	font: inherit;
+	cursor: pointer;
+	padding: 0 12px;
+}
+.character-window-close:hover { background: #56432d; color: #fff4dc; }
